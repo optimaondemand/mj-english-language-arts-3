@@ -1,0 +1,462 @@
+{
+ "version": 1,
+ "module": "The Lottery",
+ "made": "2026-12-03",
+ "lessons": [
+  {
+   "page": "w1-lesson1-one-morning-in-june.html",
+   "week": 1,
+   "lesson": 1,
+   "title": "One Morning in June",
+   "folder": "Week 1/Lesson 1 - Morning",
+   "combined": {
+    "path": "Week 1/Lesson 1 - Morning/All cards.pdf",
+    "bytes": 1516882
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 1 - Morning/Order/01 - Woman on the path.pdf",
+     "thumb": "thumbs/W1L1-01.jpg",
+     "activity": "The Morning in Order",
+     "label": "A woman with a sweater over her shoulders hurries along the path into the back of the crowd",
+     "bytes": 315116
+    },
+    {
+     "path": "Week 1/Lesson 1 - Morning/Order/02 - Box on the stool.pdf",
+     "thumb": "thumbs/W1L1-02.jpg",
+     "activity": "The Morning in Order",
+     "label": "A worn black wooden box sits on a three-legged stool in the middle of the square",
+     "bytes": 251666
+    },
+    {
+     "path": "Week 1/Lesson 1 - Morning/Order/03 - Children in the square.pdf",
+     "thumb": "thumbs/W1L1-03.jpg",
+     "activity": "The Morning in Order",
+     "label": "girls talk in small groups while three boys, seen from behind, stack smooth stones into a pile in the corner",
+     "bytes": 316252
+    },
+    {
+     "path": "Week 1/Lesson 1 - Morning/Order/04 - Men and women.pdf",
+     "thumb": "thumbs/W1L1-04.jpg",
+     "activity": "The Morning in Order",
+     "label": "Men in work shirts stand talking by the bank steps while women in house dresses walk over to join them",
+     "bytes": 317945
+    },
+    {
+     "path": "Week 1/Lesson 1 - Morning/Order/05 - Hands with papers.pdf",
+     "thumb": "thumbs/W1L1-05.jpg",
+     "activity": "The Morning in Order",
+     "label": "Several men's hands, each holding a small folded paper closed, in the middle of a quiet crowd",
+     "bytes": 190869
+    },
+    {
+     "path": "Week 1/Lesson 1 - Morning/Order/06 - Slips in the breeze.pdf",
+     "thumb": "thumbs/W1L1-06.jpg",
+     "activity": "The Morning in Order",
+     "label": "Small paper slips lift off the grass in a breeze beside the stool",
+     "bytes": 226628
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson2-what-the-story-never-says.html",
+   "week": 1,
+   "lesson": 2,
+   "title": "What the Story Never Says",
+   "folder": "Week 1/Lesson 2 - Never Says",
+   "combined": {
+    "path": "Week 1/Lesson 2 - Never Says/All cards.pdf",
+    "bytes": 29465
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 2 - Never Says/Told/01 - Told.pdf",
+     "thumb": "thumbs/W1L2-01.jpg",
+     "activity": "Explained or Left Blank",
+     "label": "TOLD",
+     "bytes": 17346
+    },
+    {
+     "path": "Week 1/Lesson 2 - Never Says/Told/02 - Left Blank.pdf",
+     "thumb": "thumbs/W1L2-02.jpg",
+     "activity": "Explained or Left Blank",
+     "label": "LEFT BLANK",
+     "bytes": 17356
+    },
+    {
+     "path": "Week 1/Lesson 2 - Never Says/Walk/01 - Post office.pdf",
+     "thumb": "thumbs/W1L2-03.jpg",
+     "activity": "Walk the Square",
+     "label": "Post office",
+     "bytes": 17291
+    },
+    {
+     "path": "Week 1/Lesson 2 - Never Says/Walk/02 - Bank.pdf",
+     "thumb": "thumbs/W1L2-04.jpg",
+     "activity": "Walk the Square",
+     "label": "Bank",
+     "bytes": 17013
+    },
+    {
+     "path": "Week 1/Lesson 2 - Never Says/Walk/03 - Stool and black box.pdf",
+     "thumb": "thumbs/W1L2-05.jpg",
+     "activity": "Walk the Square",
+     "label": "Stool and black box",
+     "bytes": 18307
+    },
+    {
+     "path": "Week 1/Lesson 2 - Never Says/Walk/04 - Pile of stones.pdf",
+     "thumb": "thumbs/W1L2-06.jpg",
+     "activity": "Walk the Square",
+     "label": "Pile of stones",
+     "bytes": 17156
+    },
+    {
+     "path": "Week 1/Lesson 2 - Never Says/Walk/05 - Wooden steps.pdf",
+     "thumb": "thumbs/W1L2-07.jpg",
+     "activity": "Walk the Square",
+     "label": "Wooden steps",
+     "bytes": 16970
+    },
+    {
+     "path": "Week 1/Lesson 2 - Never Says/Walk/06 - Path in from the west.pdf",
+     "thumb": "thumbs/W1L2-08.jpg",
+     "activity": "Walk the Square",
+     "label": "Path in from the west",
+     "bytes": 18413
+    },
+    {
+     "path": "Week 1/Lesson 2 - Never Says/Walk/07 - Hint.pdf",
+     "thumb": "thumbs/W1L2-09.jpg",
+     "activity": "Walk the Square",
+     "label": "HINT",
+     "bytes": 16702
+    },
+    {
+     "path": "Week 1/Lesson 2 - Never Says/Walk/08 - Blank.pdf",
+     "thumb": "thumbs/W1L2-10.jpg",
+     "activity": "Walk the Square",
+     "label": "BLANK",
+     "bytes": 16888
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson3-writers-bench.html",
+   "week": 1,
+   "lesson": 3,
+   "title": "The Writer's Bench",
+   "folder": "Week 1/Lesson 3 - Writers Bench",
+   "combined": {
+    "path": "Week 1/Lesson 3 - Writers Bench/All cards.pdf",
+    "bytes": 23880
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 3 - Writers Bench/Find/01 - Buried hint.pdf",
+     "thumb": "thumbs/W1L3-01.jpg",
+     "activity": "Style: Find",
+     "label": "Buried hint",
+     "bytes": 17366
+    },
+    {
+     "path": "Week 1/Lesson 3 - Writers Bench/Find/02 - Open announcement.pdf",
+     "thumb": "thumbs/W1L3-02.jpg",
+     "activity": "Style: Find",
+     "label": "Open announcement",
+     "bytes": 18199
+    },
+    {
+     "path": "Week 1/Lesson 3 - Writers Bench/Find/03 - Verbal irony.pdf",
+     "thumb": "thumbs/W1L3-03.jpg",
+     "activity": "Style: Find",
+     "label": "Verbal irony",
+     "bytes": 17448
+    },
+    {
+     "path": "Week 1/Lesson 3 - Writers Bench/Find/04 - Dramatic irony.pdf",
+     "thumb": "thumbs/W1L3-04.jpg",
+     "activity": "Style: Find",
+     "label": "Dramatic irony",
+     "bytes": 17406
+    },
+    {
+     "path": "Week 1/Lesson 3 - Writers Bench/Slip/01 - Plain statement.pdf",
+     "thumb": "thumbs/W1L3-05.jpg",
+     "activity": "Style: Draw a Slip",
+     "label": "Plain statement",
+     "bytes": 17613
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-why-keep-it.html",
+   "week": 1,
+   "lesson": 4,
+   "title": "Why Keep It?",
+   "folder": "Week 1/Lesson 4 - Why Keep It",
+   "combined": {
+    "path": "Week 1/Lesson 4 - Why Keep It/All cards.pdf",
+    "bytes": 24318
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 4 - Why Keep It/Scales/01 - Reasons To Keep It.pdf",
+     "thumb": "thumbs/W1L4-01.jpg",
+     "activity": "The Scales of the Argument",
+     "label": "REASONS TO KEEP IT",
+     "bytes": 18191
+    },
+    {
+     "path": "Week 1/Lesson 4 - Why Keep It/Scales/02 - What Weighs.pdf",
+     "thumb": "thumbs/W1L4-02.jpg",
+     "activity": "The Scales of the Argument",
+     "label": "WHAT WEIGHS AGAINST THEM",
+     "bytes": 17591
+    },
+    {
+     "path": "Week 1/Lesson 4 - Why Keep It/Name/01 - Appeal to tradition.pdf",
+     "thumb": "thumbs/W1L4-03.jpg",
+     "activity": "Name the Reasoning",
+     "label": "Appeal to tradition",
+     "bytes": 18283
+    },
+    {
+     "path": "Week 1/Lesson 4 - Why Keep It/Name/02 - False cause.pdf",
+     "thumb": "thumbs/W1L4-04.jpg",
+     "activity": "Name the Reasoning",
+     "label": "False cause",
+     "bytes": 18227
+    },
+    {
+     "path": "Week 1/Lesson 4 - Why Keep It/Name/03 - Attack the person.pdf",
+     "thumb": "thumbs/W1L4-05.jpg",
+     "activity": "Name the Reasoning",
+     "label": "Attack the person",
+     "bytes": 17756
+    },
+    {
+     "path": "Week 1/Lesson 4 - Why Keep It/Name/04 - Fairness.pdf",
+     "thumb": "thumbs/W1L4-06.jpg",
+     "activity": "Name the Reasoning",
+     "label": "Fairness",
+     "bytes": 17590
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson1-start-late.html",
+   "week": 2,
+   "lesson": 1,
+   "title": "Start Late",
+   "folder": "Week 2/Lesson 1 - Start Late",
+   "combined": {
+    "path": "Week 2/Lesson 1 - Start Late/All cards.pdf",
+    "bytes": 1287864
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 1 - Start Late/Slow/01 - Starts slow.pdf",
+     "thumb": "thumbs/W2L1-01.jpg",
+     "activity": "Slow or Late?",
+     "label": "Starts slow",
+     "bytes": 16453
+    },
+    {
+     "path": "Week 2/Lesson 1 - Start Late/Slow/02 - Starts late.pdf",
+     "thumb": "thumbs/W2L1-02.jpg",
+     "activity": "Slow or Late?",
+     "label": "Starts late",
+     "bytes": 15955
+    },
+    {
+     "path": "Week 2/Lesson 1 - Start Late/Line/01 - Linear.pdf",
+     "thumb": "thumbs/W2L1-03.jpg",
+     "activity": "The Story Line",
+     "label": "Linear",
+     "bytes": 16607
+    },
+    {
+     "path": "Week 2/Lesson 1 - Start Late/Line/02 - Flashback.pdf",
+     "thumb": "thumbs/W2L1-04.jpg",
+     "activity": "The Story Line",
+     "label": "Flashback",
+     "bytes": 17523
+    },
+    {
+     "path": "Week 2/Lesson 1 - Start Late/Line/03 - Starts in the middle.pdf",
+     "thumb": "thumbs/W2L1-05.jpg",
+     "activity": "The Story Line",
+     "label": "Starts in the middle",
+     "bytes": 17665
+    },
+    {
+     "path": "Week 2/Lesson 1 - Start Late/Line/04 - Subplot.pdf",
+     "thumb": "thumbs/W2L1-06.jpg",
+     "activity": "The Story Line",
+     "label": "Subplot",
+     "bytes": 17260
+    },
+    {
+     "path": "Week 2/Lesson 1 - Start Late/Line/05 - Parallel plot.pdf",
+     "thumb": "thumbs/W2L1-07.jpg",
+     "activity": "The Story Line",
+     "label": "Parallel plot",
+     "bytes": 17213
+    },
+    {
+     "path": "Week 2/Lesson 1 - Start Late/Line/06 - Foreshadowing.pdf",
+     "thumb": "thumbs/W2L1-08.jpg",
+     "activity": "The Story Line",
+     "label": "Foreshadowing",
+     "bytes": 18288
+    },
+    {
+     "path": "Week 2/Lesson 1 - Start Late/Places/01 - The harbor dock.pdf",
+     "thumb": "thumbs/W2L1-09.jpg",
+     "activity": "Pick a Place Card",
+     "label": "The harbor dock",
+     "bytes": 232390
+    },
+    {
+     "path": "Week 2/Lesson 1 - Start Late/Places/02 - The old community.pdf",
+     "thumb": "thumbs/W2L1-10.jpg",
+     "activity": "Pick a Place Card",
+     "label": "The old community hall",
+     "bytes": 191666
+    },
+    {
+     "path": "Week 2/Lesson 1 - Start Late/Places/03 - The orchard.pdf",
+     "thumb": "thumbs/W2L1-11.jpg",
+     "activity": "Pick a Place Card",
+     "label": "The orchard",
+     "bytes": 358544
+    },
+    {
+     "path": "Week 2/Lesson 1 - Start Late/Places/04 - The public library.pdf",
+     "thumb": "thumbs/W2L1-12.jpg",
+     "activity": "Pick a Place Card",
+     "label": "The public library",
+     "bytes": 193594
+    },
+    {
+     "path": "Week 2/Lesson 1 - Start Late/Places/05 - The school gymnasium.pdf",
+     "thumb": "thumbs/W2L1-13.jpg",
+     "activity": "Pick a Place Card",
+     "label": "The school gymnasium",
+     "bytes": 160096
+    },
+    {
+     "path": "Week 2/Lesson 1 - Start Late/Places/06 - The train platform.pdf",
+     "thumb": "thumbs/W2L1-14.jpg",
+     "activity": "Pick a Place Card",
+     "label": "The train platform",
+     "bytes": 235625
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson2-one-quiet-hint.html",
+   "week": 2,
+   "lesson": 2,
+   "title": "One Quiet Hint",
+   "folder": "Week 2/Lesson 2 - Quiet Hint",
+   "combined": {
+    "path": "Week 2/Lesson 2 - Quiet Hint/All cards.pdf",
+    "bytes": 24656
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 2 - Quiet Hint/Green/01 - The lemonade table.pdf",
+     "thumb": "thumbs/W2L2-01.jpg",
+     "activity": "The Fair Green",
+     "label": "The lemonade table",
+     "bytes": 17517
+    },
+    {
+     "path": "Week 2/Lesson 2 - Quiet Hint/Green/02 - The bandstand.pdf",
+     "thumb": "thumbs/W2L2-02.jpg",
+     "activity": "The Fair Green",
+     "label": "The bandstand",
+     "bytes": 16833
+    },
+    {
+     "path": "Week 2/Lesson 2 - Quiet Hint/Green/03 - The pie table.pdf",
+     "thumb": "thumbs/W2L2-03.jpg",
+     "activity": "The Fair Green",
+     "label": "The pie table",
+     "bytes": 17286
+    },
+    {
+     "path": "Week 2/Lesson 2 - Quiet Hint/Green/04 - The crates by the.pdf",
+     "thumb": "thumbs/W2L2-04.jpg",
+     "activity": "The Fair Green",
+     "label": "The crates by the gate",
+     "bytes": 17242
+    },
+    {
+     "path": "Week 2/Lesson 2 - Quiet Hint/Green/05 - The notice board.pdf",
+     "thumb": "thumbs/W2L2-05.jpg",
+     "activity": "The Fair Green",
+     "label": "The notice board",
+     "bytes": 17361
+    },
+    {
+     "path": "Week 2/Lesson 2 - Quiet Hint/Layers/01 - The Surface.pdf",
+     "thumb": "thumbs/W2L2-06.jpg",
+     "activity": "The Surface and the Wire",
+     "label": "THE SURFACE",
+     "bytes": 16714
+    },
+    {
+     "path": "Week 2/Lesson 2 - Quiet Hint/Layers/02 - The Wire.pdf",
+     "thumb": "thumbs/W2L2-07.jpg",
+     "activity": "The Surface and the Wire",
+     "label": "THE WIRE",
+     "bytes": 16706
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson4-read-like-a-stranger.html",
+   "week": 2,
+   "lesson": 4,
+   "title": "Read Like a Stranger",
+   "folder": "Week 2/Lesson 4 - Stranger",
+   "combined": {
+    "path": "Week 2/Lesson 4 - Stranger/All cards.pdf",
+    "bytes": 21052
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 4 - Stranger/Bookmark/01 - Turn.pdf",
+     "thumb": "thumbs/W2L4-01.jpg",
+     "activity": "The Stranger's Bookmark",
+     "label": "TURN",
+     "bytes": 17776
+    },
+    {
+     "path": "Week 2/Lesson 4 - Stranger/Proof/01 - Run-On.pdf",
+     "thumb": "thumbs/W2L4-02.jpg",
+     "activity": "The Proof Sheet",
+     "label": "RUN-ON",
+     "bytes": 16359
+    },
+    {
+     "path": "Week 2/Lesson 4 - Stranger/Proof/02 - Splice.pdf",
+     "thumb": "thumbs/W2L4-03.jpg",
+     "activity": "The Proof Sheet",
+     "label": "SPLICE",
+     "bytes": 16091
+    },
+    {
+     "path": "Week 2/Lesson 4 - Stranger/Proof/03 - Fragment.pdf",
+     "thumb": "thumbs/W2L4-04.jpg",
+     "activity": "The Proof Sheet",
+     "label": "FRAGMENT",
+     "bytes": 16968
+    }
+   ]
+  }
+ ]
+}

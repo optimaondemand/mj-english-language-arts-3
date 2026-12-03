@@ -1,0 +1,393 @@
+{
+ "module": "The Lottery",
+ "note": "Weeks 1-2. Word signs and picture cards. The story is in copyright, so no sentence or quotation from it appears on any card: signs are the names, categories and sorting places a class stands beside or sorts under, and picture cards show the lessons' AI illustrations with neutral labels. Week 1 Lesson 1 cards name nothing about the ending. A sign is carded once, in the first lesson that uses it.",
+ "path_base": 174,
+ "path_max": 240,
+ "lessons": [
+  {
+   "page": "w1-lesson1-one-morning-in-june.html",
+   "title": "One Morning in June",
+   "short": "Morning",
+   "week": 1,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "The Morning in Order",
+     "folder": "Order",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "ord-late-arrival",
+       "label": "A woman with a sweater over her shoulders hurries along the path into the back of the crowd",
+       "credit": "Illustrations made with AI.",
+       "file": "Woman on the path"
+      },
+      {
+       "type": "picture",
+       "img": "ord-box-arrives",
+       "label": "A worn black wooden box sits on a three-legged stool in the middle of the square",
+       "credit": "Illustrations made with AI.",
+       "file": "Box on the stool"
+      },
+      {
+       "type": "picture",
+       "img": "ord-square-morning",
+       "label": "girls talk in small groups while three boys, seen from behind, stack smooth stones into a pile in the corner",
+       "credit": "Illustrations made with AI.",
+       "file": "Children in the square"
+      },
+      {
+       "type": "picture",
+       "img": "ord-men-gather",
+       "label": "Men in work shirts stand talking by the bank steps while women in house dresses walk over to join them",
+       "credit": "Illustrations made with AI.",
+       "file": "Men and women"
+      },
+      {
+       "type": "picture",
+       "img": "ord-folded-papers",
+       "label": "Several men's hands, each holding a small folded paper closed, in the middle of a quiet crowd",
+       "credit": "Illustrations made with AI.",
+       "file": "Hands with papers"
+      },
+      {
+       "type": "picture",
+       "img": "ord-slips-blow",
+       "label": "Small paper slips lift off the grass in a breeze beside the stool",
+       "credit": "Illustrations made with AI.",
+       "file": "Slips in the breeze"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson2-what-the-story-never-says.html",
+   "title": "What the Story Never Says",
+   "week": 1,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Explained or Left Blank",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "TOLD"
+      },
+      {
+       "type": "sign",
+       "label": "LEFT BLANK"
+      }
+     ],
+     "folder": "Told"
+    },
+    {
+     "name": "Walk the Square",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Post office"
+      },
+      {
+       "type": "sign",
+       "label": "Bank"
+      },
+      {
+       "type": "sign",
+       "label": "Stool and black box"
+      },
+      {
+       "type": "sign",
+       "label": "Pile of stones"
+      },
+      {
+       "type": "sign",
+       "label": "Wooden steps"
+      },
+      {
+       "type": "sign",
+       "label": "Path in from the west"
+      },
+      {
+       "type": "sign",
+       "label": "HINT"
+      },
+      {
+       "type": "sign",
+       "label": "BLANK"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ],
+   "short": "Never Says"
+  },
+  {
+   "page": "w1-lesson3-writers-bench.html",
+   "title": "The Writer's Bench",
+   "week": 1,
+   "lesson": 3,
+   "activities": [
+    {
+     "name": "Style: Find",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Buried hint"
+      },
+      {
+       "type": "sign",
+       "label": "Open announcement"
+      },
+      {
+       "type": "sign",
+       "label": "Verbal irony"
+      },
+      {
+       "type": "sign",
+       "label": "Dramatic irony"
+      }
+     ],
+     "folder": "Find"
+    },
+    {
+     "name": "Style: Draw a Slip",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Plain statement"
+      }
+     ],
+     "folder": "Slip"
+    }
+   ],
+   "short": "Writers Bench"
+  },
+  {
+   "page": "w1-lesson4-why-keep-it.html",
+   "title": "Why Keep It?",
+   "week": 1,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "The Scales of the Argument",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "REASONS TO KEEP IT"
+      },
+      {
+       "type": "sign",
+       "label": "WHAT WEIGHS AGAINST THEM"
+      }
+     ],
+     "folder": "Scales"
+    },
+    {
+     "name": "Name the Reasoning",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Appeal to tradition"
+      },
+      {
+       "type": "sign",
+       "label": "False cause"
+      },
+      {
+       "type": "sign",
+       "label": "Attack the person"
+      },
+      {
+       "type": "sign",
+       "label": "Fairness"
+      }
+     ],
+     "folder": "Name"
+    }
+   ],
+   "short": "Why Keep It"
+  },
+  {
+   "page": "w2-lesson1-start-late.html",
+   "title": "Start Late",
+   "week": 2,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Slow or Late?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Starts slow"
+      },
+      {
+       "type": "sign",
+       "label": "Starts late"
+      }
+     ],
+     "folder": "Slow"
+    },
+    {
+     "name": "The Story Line",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Linear"
+      },
+      {
+       "type": "sign",
+       "label": "Flashback"
+      },
+      {
+       "type": "sign",
+       "label": "Starts in the middle"
+      },
+      {
+       "type": "sign",
+       "label": "Subplot"
+      },
+      {
+       "type": "sign",
+       "label": "Parallel plot"
+      },
+      {
+       "type": "sign",
+       "label": "Foreshadowing"
+      }
+     ],
+     "folder": "Line"
+    },
+    {
+     "name": "Pick a Place Card",
+     "folder": "Places",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "w2-place-harbor",
+       "label": "The harbor dock",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "w2-place-hall",
+       "label": "The old community hall",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "w2-place-orchard",
+       "label": "The orchard",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "w2-place-library",
+       "label": "The public library",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "w2-place-gym",
+       "label": "The school gymnasium",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "w2-place-station",
+       "label": "The train platform",
+       "credit": "Illustrations made with AI."
+      }
+     ]
+    }
+   ],
+   "short": "Start Late"
+  },
+  {
+   "page": "w2-lesson2-one-quiet-hint.html",
+   "title": "One Quiet Hint",
+   "week": 2,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "The Fair Green",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The lemonade table"
+      },
+      {
+       "type": "sign",
+       "label": "The bandstand"
+      },
+      {
+       "type": "sign",
+       "label": "The pie table"
+      },
+      {
+       "type": "sign",
+       "label": "The crates by the gate"
+      },
+      {
+       "type": "sign",
+       "label": "The notice board"
+      }
+     ],
+     "folder": "Green"
+    },
+    {
+     "name": "The Surface and the Wire",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "THE SURFACE"
+      },
+      {
+       "type": "sign",
+       "label": "THE WIRE"
+      }
+     ],
+     "folder": "Layers"
+    }
+   ],
+   "short": "Quiet Hint"
+  },
+  {
+   "page": "w2-lesson4-read-like-a-stranger.html",
+   "title": "Read Like a Stranger",
+   "week": 2,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "The Stranger's Bookmark",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "TURN"
+      }
+     ],
+     "folder": "Bookmark"
+    },
+    {
+     "name": "The Proof Sheet",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "RUN-ON"
+      },
+      {
+       "type": "sign",
+       "label": "SPLICE"
+      },
+      {
+       "type": "sign",
+       "label": "FRAGMENT"
+      }
+     ],
+     "folder": "Proof"
+    }
+   ],
+   "short": "Stranger"
+  }
+ ]
+}
