@@ -1,0 +1,2097 @@
+{
+ "version": 1,
+ "module": "To Kill a Mockingbird",
+ "made": "2026-12-07",
+ "lessons": [
+  {
+   "page": "w0-lesson1-meet-the-speaker.html",
+   "week": 0,
+   "lesson": 1,
+   "title": "Meet the Speaker",
+   "folder": "Week 0/Lesson 1 - Speaker",
+   "combined": {
+    "path": "Week 0/Lesson 1 - Speaker/All cards.pdf",
+    "bytes": 23606
+   },
+   "files": [
+    {
+     "path": "Week 0/Lesson 1 - Speaker/Stones/01 - Night.pdf",
+     "thumb": "thumbs/W0L1-01.jpg",
+     "activity": "The Four Milestones: each stanza in plain words and one stanza in my own words",
+     "label": "NIGHT",
+     "bytes": 20900
+    },
+    {
+     "path": "Week 0/Lesson 1 - Speaker/Stones/02 - Clutch.pdf",
+     "thumb": "thumbs/W0L1-02.jpg",
+     "activity": "The Four Milestones: each stanza in plain words and one stanza in my own words",
+     "label": "CLUTCH",
+     "bytes": 20555
+    },
+    {
+     "path": "Week 0/Lesson 1 - Speaker/Stones/03 - Shade.pdf",
+     "thumb": "thumbs/W0L1-03.jpg",
+     "activity": "The Four Milestones: each stanza in plain words and one stanza in my own words",
+     "label": "SHADE",
+     "bytes": 20552
+    },
+    {
+     "path": "Week 0/Lesson 1 - Speaker/Stones/04 - Gate.pdf",
+     "thumb": "thumbs/W0L1-04.jpg",
+     "activity": "The Four Milestones: each stanza in plain words and one stanza in my own words",
+     "label": "GATE",
+     "bytes": 20898
+    }
+   ]
+  },
+  {
+   "page": "w0-lesson2-the-night-and-the-clutch.html",
+   "week": 0,
+   "lesson": 2,
+   "title": "The Night and the Clutch",
+   "folder": "Week 0/Lesson 2 - Clutch",
+   "combined": {
+    "path": "Week 0/Lesson 2 - Clutch/All cards.pdf",
+    "bytes": 22596
+   },
+   "files": [
+    {
+     "path": "Week 0/Lesson 2 - Clutch/Slides/01 - The dark.pdf",
+     "thumb": "thumbs/W0L2-01.jpg",
+     "activity": "Lantern Slides: six matches, six meanings, two notes",
+     "label": "The dark",
+     "bytes": 20277
+    },
+    {
+     "path": "Week 0/Lesson 2 - Clutch/Slides/02 - The clutch.pdf",
+     "thumb": "thumbs/W0L2-02.jpg",
+     "activity": "Lantern Slides: six matches, six meanings, two notes",
+     "label": "The clutch",
+     "bytes": 20898
+    },
+    {
+     "path": "Week 0/Lesson 2 - Clutch/Slides/03 - The gate.pdf",
+     "thumb": "thumbs/W0L2-03.jpg",
+     "activity": "Lantern Slides: six matches, six meanings, two notes",
+     "label": "The gate",
+     "bytes": 20504
+    }
+   ]
+  },
+  {
+   "page": "w0-lesson3-writers-bench.html",
+   "week": 0,
+   "lesson": 3,
+   "title": "The Writer's Bench",
+   "folder": "Week 0/Lesson 3 - Bench",
+   "combined": {
+    "path": "Week 0/Lesson 3 - Bench/All cards.pdf",
+    "bytes": 22453
+   },
+   "files": [
+    {
+     "path": "Week 0/Lesson 3 - Bench/Tools/01 - Metaphor.pdf",
+     "thumb": "thumbs/W0L3-01.jpg",
+     "activity": "Find: the main tool in four lines",
+     "label": "Metaphor",
+     "bytes": 20360
+    },
+    {
+     "path": "Week 0/Lesson 3 - Bench/Tools/02 - Simile.pdf",
+     "thumb": "thumbs/W0L3-02.jpg",
+     "activity": "Find: the main tool in four lines",
+     "label": "Simile",
+     "bytes": 19903
+    },
+    {
+     "path": "Week 0/Lesson 3 - Bench/Tools/03 - Alliteration.pdf",
+     "thumb": "thumbs/W0L3-03.jpg",
+     "activity": "Find: the main tool in four lines",
+     "label": "Alliteration",
+     "bytes": 19669
+    }
+   ]
+  },
+  {
+   "page": "w0-lesson4-the-last-stanza.html",
+   "week": 0,
+   "lesson": 4,
+   "title": "The Last Stanza",
+   "folder": "Week 0/Lesson 4 - Stanza",
+   "combined": {
+    "path": "Week 0/Lesson 4 - Stanza/All cards.pdf",
+    "bytes": 29153
+   },
+   "files": [
+    {
+     "path": "Week 0/Lesson 4 - Stanza/Walk/01 - The open field.pdf",
+     "thumb": "thumbs/W0L4-01.jpg",
+     "activity": "Walk the Poem: four places, four dial settings, four lines, one closing answer",
+     "label": "The open field",
+     "bytes": 21418
+    },
+    {
+     "path": "Week 0/Lesson 4 - Stanza/Walk/02 - The narrow.pdf",
+     "thumb": "thumbs/W0L4-02.jpg",
+     "activity": "Walk the Poem: four places, four dial settings, four lines, one closing answer",
+     "label": "The narrow hollow",
+     "bytes": 21268
+    },
+    {
+     "path": "Week 0/Lesson 4 - Stanza/Walk/03 - The crossroads.pdf",
+     "thumb": "thumbs/W0L4-03.jpg",
+     "activity": "Walk the Poem: four places, four dial settings, four lines, one closing answer",
+     "label": "The crossroads in the rain",
+     "bytes": 20998
+    },
+    {
+     "path": "Week 0/Lesson 4 - Stanza/Walk/04 - The narrow gate.pdf",
+     "thumb": "thumbs/W0L4-04.jpg",
+     "activity": "Walk the Poem: four places, four dial settings, four lines, one closing answer",
+     "label": "The narrow gate",
+     "bytes": 21473
+    },
+    {
+     "path": "Week 0/Lesson 4 - Stanza/Walk/05 - Quiet.pdf",
+     "thumb": "thumbs/W0L4-05.jpg",
+     "activity": "Walk the Poem: four places, four dial settings, four lines, one closing answer",
+     "label": "QUIET",
+     "bytes": 20694
+    },
+    {
+     "path": "Week 0/Lesson 4 - Stanza/Walk/06 - Steady.pdf",
+     "thumb": "thumbs/W0L4-06.jpg",
+     "activity": "Walk the Poem: four places, four dial settings, four lines, one closing answer",
+     "label": "STEADY",
+     "bytes": 20836
+    },
+    {
+     "path": "Week 0/Lesson 4 - Stanza/Walk/07 - Strong.pdf",
+     "thumb": "thumbs/W0L4-07.jpg",
+     "activity": "Walk the Poem: four places, four dial settings, four lines, one closing answer",
+     "label": "STRONG",
+     "bytes": 20436
+    },
+    {
+     "path": "Week 0/Lesson 4 - Stanza/Walk/08 - Strongest.pdf",
+     "thumb": "thumbs/W0L4-08.jpg",
+     "activity": "Walk the Poem: four places, four dial settings, four lines, one closing answer",
+     "label": "STRONGEST",
+     "bytes": 20440
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson1-who-is-telling-this.html",
+   "week": 1,
+   "lesson": 1,
+   "title": "Who Is Telling This?",
+   "folder": "Week 1/Lesson 1 - Telling",
+   "combined": {
+    "path": "Week 1/Lesson 1 - Telling/All cards.pdf",
+    "bytes": 1807922
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 1 - Telling/Cards/01 - Scout Then.pdf",
+     "thumb": "thumbs/W1L1-01.jpg",
+     "activity": "Postcards from Maycomb: six in order, six captions, five lines seated, one sentence of my own",
+     "label": "SCOUT THEN",
+     "bytes": 21393
+    },
+    {
+     "path": "Week 1/Lesson 1 - Telling/Cards/02 - Scout Now.pdf",
+     "thumb": "thumbs/W1L1-02.jpg",
+     "activity": "Postcards from Maycomb: six in order, six captions, five lines seated, one sentence of my own",
+     "label": "SCOUT NOW",
+     "bytes": 21102
+    },
+    {
+     "path": "Week 1/Lesson 1 - Telling/Cards/03 - A low.pdf",
+     "thumb": "thumbs/W1L1-03.jpg",
+     "activity": "Postcards from Maycomb: six in order, six captions, five lines seated, one sentence of my own",
+     "label": "A low, weathered gray house with closed shutters, shaded",
+     "bytes": 328425
+    },
+    {
+     "path": "Week 1/Lesson 1 - Telling/Cards/04 - A plank.pdf",
+     "thumb": "thumbs/W1L1-04.jpg",
+     "activity": "Postcards from Maycomb: six in order, six captions, five lines seated, one sentence of my own",
+     "label": "A plank treehouse between two big trees, with a rope",
+     "bytes": 322394
+    },
+    {
+     "path": "Week 1/Lesson 1 - Telling/Cards/05 - A quiet.pdf",
+     "thumb": "thumbs/W1L1-05.jpg",
+     "activity": "Postcards from Maycomb: six in order, six captions, five lines seated, one sentence of my own",
+     "label": "A quiet street of old houses with deep porches",
+     "bytes": 331467
+    },
+    {
+     "path": "Week 1/Lesson 1 - Telling/Cards/06 - A small.pdf",
+     "thumb": "thumbs/W1L1-06.jpg",
+     "activity": "Postcards from Maycomb: six in order, six captions, five lines seated, one sentence of my own",
+     "label": "A small white-haired boy, seen from behind, sits among tall",
+     "bytes": 294521
+    },
+    {
+     "path": "Week 1/Lesson 1 - Telling/Cards/07 - An old.pdf",
+     "thumb": "thumbs/W1L1-07.jpg",
+     "activity": "Postcards from Maycomb: six in order, six captions, five lines seated, one sentence of my own",
+     "label": "An old courthouse in a sleepy town square in the heat",
+     "bytes": 324758
+    },
+    {
+     "path": "Week 1/Lesson 1 - Telling/Cards/08 - Three.pdf",
+     "thumb": "thumbs/W1L1-08.jpg",
+     "activity": "Postcards from Maycomb: six in order, six captions, five lines seated, one sentence of my own",
+     "label": "Three children, seen from behind and far off, stand",
+     "bytes": 316363
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson2-the-street-she-knows.html",
+   "week": 1,
+   "lesson": 2,
+   "title": "The Street She Knows",
+   "folder": "Week 1/Lesson 2 - Street",
+   "combined": {
+    "path": "Week 1/Lesson 2 - Street/All cards.pdf",
+    "bytes": 31995
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 2 - Street/Roll/01 - Point Of View.pdf",
+     "thumb": "thumbs/W1L2-01.jpg",
+     "activity": "The Roll-Book: five slips, one perspective, one row of your own",
+     "label": "POINT OF VIEW",
+     "bytes": 20598
+    },
+    {
+     "path": "Week 1/Lesson 2 - Street/Roll/02 - Perspective.pdf",
+     "thumb": "thumbs/W1L2-02.jpg",
+     "activity": "The Roll-Book: five slips, one perspective, one row of your own",
+     "label": "PERSPECTIVE",
+     "bytes": 20598
+    },
+    {
+     "path": "Week 1/Lesson 2 - Street/Roll/03 - What Miss.pdf",
+     "thumb": "thumbs/W1L2-03.jpg",
+     "activity": "The Roll-Book: five slips, one perspective, one row of your own",
+     "label": "WHAT MISS CAROLINE SEES",
+     "bytes": 20969
+    },
+    {
+     "path": "Week 1/Lesson 2 - Street/Roll/04 - What Maycomb.pdf",
+     "thumb": "thumbs/W1L2-04.jpg",
+     "activity": "The Roll-Book: five slips, one perspective, one row of your own",
+     "label": "WHAT MAYCOMB KNOWS",
+     "bytes": 20961
+    },
+    {
+     "path": "Week 1/Lesson 2 - Street/Walk/01 - Finch porch.pdf",
+     "thumb": "thumbs/W1L2-05.jpg",
+     "activity": "Walk the Street: six places, six lines, one closing answer",
+     "label": "Finch porch",
+     "bytes": 20861
+    },
+    {
+     "path": "Week 1/Lesson 2 - Street/Walk/02 - Back yard.pdf",
+     "thumb": "thumbs/W1L2-06.jpg",
+     "activity": "Walk the Street: six places, six lines, one closing answer",
+     "label": "Back yard",
+     "bytes": 20776
+    },
+    {
+     "path": "Week 1/Lesson 2 - Street/Walk/03 - Radley Place.pdf",
+     "thumb": "thumbs/W1L2-07.jpg",
+     "activity": "Walk the Street: six places, six lines, one closing answer",
+     "label": "Radley Place",
+     "bytes": 20349
+    },
+    {
+     "path": "Week 1/Lesson 2 - Street/Walk/04 - Schoolyard fence.pdf",
+     "thumb": "thumbs/W1L2-08.jpg",
+     "activity": "Walk the Street: six places, six lines, one closing answer",
+     "label": "Schoolyard fence",
+     "bytes": 20940
+    },
+    {
+     "path": "Week 1/Lesson 2 - Street/Walk/05 - Seen.pdf",
+     "thumb": "thumbs/W1L2-09.jpg",
+     "activity": "Walk the Street: six places, six lines, one closing answer",
+     "label": "SEEN",
+     "bytes": 19875
+    },
+    {
+     "path": "Week 1/Lesson 2 - Street/Walk/06 - Town Talk.pdf",
+     "thumb": "thumbs/W1L2-10.jpg",
+     "activity": "Walk the Street: six places, six lines, one closing answer",
+     "label": "TOWN TALK",
+     "bytes": 19883
+    },
+    {
+     "path": "Week 1/Lesson 2 - Street/Walk/07 - Invention.pdf",
+     "thumb": "thumbs/W1L2-11.jpg",
+     "activity": "Walk the Street: six places, six lines, one closing answer",
+     "label": "INVENTION",
+     "bytes": 20186
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson3-writers-bench.html",
+   "week": 1,
+   "lesson": 3,
+   "title": "The Writer's Bench",
+   "folder": "Week 1/Lesson 3 - Bench",
+   "combined": {
+    "path": "Week 1/Lesson 3 - Bench/All cards.pdf",
+    "bytes": 23044
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 3 - Bench/Drill/01 - First person.pdf",
+     "thumb": "thumbs/W1L3-01.jpg",
+     "activity": "Flash-Card Drill: twelve practice sentences",
+     "label": "First person",
+     "bytes": 20425
+    },
+    {
+     "path": "Week 1/Lesson 3 - Bench/Drill/02 - Third person.pdf",
+     "thumb": "thumbs/W1L3-02.jpg",
+     "activity": "Flash-Card Drill: twelve practice sentences",
+     "label": "Third person",
+     "bytes": 20485
+    },
+    {
+     "path": "Week 1/Lesson 3 - Bench/Drill/03 - Third person.pdf",
+     "thumb": "thumbs/W1L3-03.jpg",
+     "activity": "Flash-Card Drill: twelve practice sentences",
+     "label": "Third person, all-knowing",
+     "bytes": 21170
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-from-his-point-of-view.html",
+   "week": 1,
+   "lesson": 4,
+   "title": "From His Point of View",
+   "folder": "Week 1/Lesson 4 - Shoes",
+   "combined": {
+    "path": "Week 1/Lesson 4 - Shoes/All cards.pdf",
+    "bytes": 29192
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 4 - Shoes/Sort/01 - Trying to.pdf",
+     "thumb": "thumbs/W1L4-01.jpg",
+     "activity": "Before you step in: three situations sorted",
+     "label": "Trying to understand",
+     "bytes": 21358
+    },
+    {
+     "path": "Week 1/Lesson 4 - Shoes/Sort/02 - Just reacting.pdf",
+     "thumb": "thumbs/W1L4-02.jpg",
+     "activity": "Before you step in: three situations sorted",
+     "label": "Just reacting",
+     "bytes": 21205
+    },
+    {
+     "path": "Week 1/Lesson 4 - Shoes/Shoes/01 - Miss Caroline.pdf",
+     "thumb": "thumbs/W1L4-03.jpg",
+     "activity": "The Shoe Rack: four pairs stepped into",
+     "label": "Miss Caroline",
+     "bytes": 19808
+    },
+    {
+     "path": "Week 1/Lesson 4 - Shoes/Shoes/02 - Walter.pdf",
+     "thumb": "thumbs/W1L4-04.jpg",
+     "activity": "The Shoe Rack: four pairs stepped into",
+     "label": "Walter Cunningham",
+     "bytes": 21193
+    },
+    {
+     "path": "Week 1/Lesson 4 - Shoes/Shoes/03 - Calpurnia.pdf",
+     "thumb": "thumbs/W1L4-05.jpg",
+     "activity": "The Shoe Rack: four pairs stepped into",
+     "label": "Calpurnia",
+     "bytes": 20627
+    },
+    {
+     "path": "Week 1/Lesson 4 - Shoes/Shoes/04 - Mr. Cunningham.pdf",
+     "thumb": "thumbs/W1L4-06.jpg",
+     "activity": "The Shoe Rack: four pairs stepped into",
+     "label": "Mr. Cunningham",
+     "bytes": 21004
+    },
+    {
+     "path": "Week 1/Lesson 4 - Shoes/Ledger/01 - Who did the.pdf",
+     "thumb": "thumbs/W1L4-07.jpg",
+     "activity": "The Justice Ledger: two rows and the costliest",
+     "label": "Who did the right thing",
+     "bytes": 20425
+    },
+    {
+     "path": "Week 1/Lesson 4 - Shoes/Ledger/02 - What it cost.pdf",
+     "thumb": "thumbs/W1L4-08.jpg",
+     "activity": "The Justice Ledger: two rows and the costliest",
+     "label": "What it cost them",
+     "bytes": 20906
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson1-a-place-that-acts.html",
+   "week": 2,
+   "lesson": 1,
+   "title": "A Place That Acts",
+   "folder": "Week 2/Lesson 1 - Place",
+   "combined": {
+    "path": "Week 2/Lesson 1 - Place/All cards.pdf",
+    "bytes": 1463691
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 1 - Place/Porches/01 - Miss Maudie'S.pdf",
+     "thumb": "thumbs/W2L1-01.jpg",
+     "activity": "Two Front Porches: eight cards, two checks, one answer",
+     "label": "MISS MAUDIE’S PORCH",
+     "bytes": 20574
+    },
+    {
+     "path": "Week 2/Lesson 1 - Place/Porches/02 - The Radley.pdf",
+     "thumb": "thumbs/W2L1-02.jpg",
+     "activity": "Two Front Porches: eight cards, two checks, one answer",
+     "label": "THE RADLEY PLACE",
+     "bytes": 20397
+    },
+    {
+     "path": "Week 2/Lesson 1 - Place/Porches/03 - Detail.pdf",
+     "thumb": "thumbs/W2L1-03.jpg",
+     "activity": "Two Front Porches: eight cards, two checks, one answer",
+     "label": "DETAIL",
+     "bytes": 19976
+    },
+    {
+     "path": "Week 2/Lesson 1 - Place/Porches/04 - Feeling.pdf",
+     "thumb": "thumbs/W2L1-04.jpg",
+     "activity": "Two Front Porches: eight cards, two checks, one answer",
+     "label": "FEELING",
+     "bytes": 19976
+    },
+    {
+     "path": "Week 2/Lesson 1 - Place/Porches/05 - What It Does.pdf",
+     "thumb": "thumbs/W2L1-05.jpg",
+     "activity": "Two Front Porches: eight cards, two checks, one answer",
+     "label": "WHAT IT DOES TO PEOPLE",
+     "bytes": 20002
+    },
+    {
+     "path": "Week 2/Lesson 1 - Place/Summer/01 - Last Day Of.pdf",
+     "thumb": "thumbs/W2L1-06.jpg",
+     "activity": "The Summer Scrapbook: pictures, captions, one answer",
+     "label": "LAST DAY OF SCHOOL",
+     "bytes": 20857
+    },
+    {
+     "path": "Week 2/Lesson 1 - Place/Summer/02 - Later That.pdf",
+     "thumb": "thumbs/W2L1-07.jpg",
+     "activity": "The Summer Scrapbook: pictures, captions, one answer",
+     "label": "LATER THAT SUMMER",
+     "bytes": 19840
+    },
+    {
+     "path": "Week 2/Lesson 1 - Place/Summer/03 - A long bamboo.pdf",
+     "thumb": "thumbs/W2L1-08.jpg",
+     "activity": "The Summer Scrapbook: pictures, captions, one answer",
+     "label": "A long bamboo fishing pole and a small silver dinner bell",
+     "bytes": 304236
+    },
+    {
+     "path": "Week 2/Lesson 1 - Place/Summer/04 - A pitcher of.pdf",
+     "thumb": "thumbs/W2L1-09.jpg",
+     "activity": "The Summer Scrapbook: pictures, captions, one answer",
+     "label": "A pitcher of lemonade and three glasses on a sunny porch",
+     "bytes": 260195
+    },
+    {
+     "path": "Week 2/Lesson 1 - Place/Summer/05 - A rocking.pdf",
+     "thumb": "thumbs/W2L1-10.jpg",
+     "activity": "The Summer Scrapbook: pictures, captions, one answer",
+     "label": "A rocking chair on a flower-lined porch at twilight",
+     "bytes": 276292
+    },
+    {
+     "path": "Week 2/Lesson 1 - Place/Summer/06 - An old car.pdf",
+     "thumb": "thumbs/W2L1-11.jpg",
+     "activity": "The Summer Scrapbook: pictures, captions, one answer",
+     "label": "An old car tire lies at the bottom of worn wooden steps",
+     "bytes": 344967
+    },
+    {
+     "path": "Week 2/Lesson 1 - Place/Summer/07 - Two live oaks.pdf",
+     "thumb": "thumbs/W2L1-12.jpg",
+     "activity": "The Summer Scrapbook: pictures, captions, one answer",
+     "label": "Two live oaks at the edge of a lot, roots pushing up through",
+     "bytes": 358023
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson2-what-the-senses-catch.html",
+   "week": 2,
+   "lesson": 2,
+   "title": "What the Senses Catch",
+   "folder": "Week 2/Lesson 2 - Senses",
+   "combined": {
+    "path": "Week 2/Lesson 2 - Senses/All cards.pdf",
+    "bytes": 26023
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 2 - Senses/Dusk/01 - Sight.pdf",
+     "thumb": "thumbs/W2L2-01.jpg",
+     "activity": "The Porch at Dusk: six stops, six details, one closing answer",
+     "label": "Sight",
+     "bytes": 20913
+    },
+    {
+     "path": "Week 2/Lesson 2 - Senses/Dusk/02 - Sound.pdf",
+     "thumb": "thumbs/W2L2-02.jpg",
+     "activity": "The Porch at Dusk: six stops, six details, one closing answer",
+     "label": "Sound",
+     "bytes": 20814
+    },
+    {
+     "path": "Week 2/Lesson 2 - Senses/Dusk/03 - Smell.pdf",
+     "thumb": "thumbs/W2L2-03.jpg",
+     "activity": "The Porch at Dusk: six stops, six details, one closing answer",
+     "label": "Smell",
+     "bytes": 20883
+    },
+    {
+     "path": "Week 2/Lesson 2 - Senses/Dusk/04 - Touch.pdf",
+     "thumb": "thumbs/W2L2-04.jpg",
+     "activity": "The Porch at Dusk: six stops, six details, one closing answer",
+     "label": "Touch",
+     "bytes": 21082
+    },
+    {
+     "path": "Week 2/Lesson 2 - Senses/Map/01 - Slow Time.pdf",
+     "thumb": "thumbs/W2L2-05.jpg",
+     "activity": "The Sense Map: six spots, two answers",
+     "label": "SLOW TIME",
+     "bytes": 19000
+    },
+    {
+     "path": "Week 2/Lesson 2 - Senses/Map/02 - Short Sentence.pdf",
+     "thumb": "thumbs/W2L2-06.jpg",
+     "activity": "The Sense Map: six spots, two answers",
+     "label": "SHORT SENTENCE",
+     "bytes": 19306
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson4-shown-or-invented.html",
+   "week": 2,
+   "lesson": 4,
+   "title": "Shown or Invented",
+   "folder": "Week 2/Lesson 4 - Invented",
+   "combined": {
+    "path": "Week 2/Lesson 4 - Invented/All cards.pdf",
+    "bytes": 29883
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 4 - Invented/Fence/01 - Miss.pdf",
+     "thumb": "thumbs/W2L4-01.jpg",
+     "activity": "Back-Fence Accounts: nine notes tacked up",
+     "label": "Miss Stephanie’s tale",
+     "bytes": 20963
+    },
+    {
+     "path": "Week 2/Lesson 4 - Invented/Fence/02 - The.pdf",
+     "thumb": "thumbs/W2L4-02.jpg",
+     "activity": "Back-Fence Accounts: nine notes tacked up",
+     "label": "The children’s play",
+     "bytes": 21176
+    },
+    {
+     "path": "Week 2/Lesson 4 - Invented/Fence/03 - Miss.pdf",
+     "thumb": "thumbs/W2L4-03.jpg",
+     "activity": "Back-Fence Accounts: nine notes tacked up",
+     "label": "Miss Maudie’s word",
+     "bytes": 20965
+    },
+    {
+     "path": "Week 2/Lesson 4 - Invented/Fence/04 - What Scout.pdf",
+     "thumb": "thumbs/W2L4-04.jpg",
+     "activity": "Back-Fence Accounts: nine notes tacked up",
+     "label": "What Scout sees or hears",
+     "bytes": 20755
+    },
+    {
+     "path": "Week 2/Lesson 4 - Invented/Weigh/01 - Saw it.pdf",
+     "thumb": "thumbs/W2L4-05.jpg",
+     "activity": "Weigh the accounts: three checks",
+     "label": "Saw it",
+     "bytes": 20070
+    },
+    {
+     "path": "Week 2/Lesson 4 - Invented/Weigh/02 - Heard it.pdf",
+     "thumb": "thumbs/W2L4-06.jpg",
+     "activity": "Weigh the accounts: three checks",
+     "label": "Heard it from someone who saw",
+     "bytes": 21168
+    },
+    {
+     "path": "Week 2/Lesson 4 - Invented/Weigh/03 - Heard it.pdf",
+     "thumb": "thumbs/W2L4-07.jpg",
+     "activity": "Weigh the accounts: three checks",
+     "label": "Heard it from someone who heard",
+     "bytes": 21167
+    },
+    {
+     "path": "Week 2/Lesson 4 - Invented/Ledger/01 - The person.pdf",
+     "thumb": "thumbs/W2L4-08.jpg",
+     "activity": "Justice Ledger: two rows and an answer",
+     "label": "The person who paid",
+     "bytes": 20891
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson1-reasons-no-one-gives.html",
+   "week": 3,
+   "lesson": 1,
+   "title": "Reasons No One Gives",
+   "folder": "Week 3/Lesson 1 - Reasons",
+   "combined": {
+    "path": "Week 3/Lesson 1 - Reasons/All cards.pdf",
+    "bytes": 1237360
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 1 - Reasons/Things/01 - Twine.pdf",
+     "thumb": "thumbs/W3L1-01.jpg",
+     "activity": "Small Things: five objects and the last question",
+     "label": "Twine",
+     "bytes": 21516
+    },
+    {
+     "path": "Week 3/Lesson 1 - Reasons/Things/02 - Soap figures.pdf",
+     "thumb": "thumbs/W3L1-02.jpg",
+     "activity": "Small Things: five objects and the last question",
+     "label": "Soap figures",
+     "bytes": 22076
+    },
+    {
+     "path": "Week 3/Lesson 1 - Reasons/Things/03 - Gum.pdf",
+     "thumb": "thumbs/W3L1-03.jpg",
+     "activity": "Small Things: five objects and the last question",
+     "label": "Gum",
+     "bytes": 21856
+    },
+    {
+     "path": "Week 3/Lesson 1 - Reasons/Things/04 - Medal.pdf",
+     "thumb": "thumbs/W3L1-04.jpg",
+     "activity": "Small Things: five objects and the last question",
+     "label": "Medal",
+     "bytes": 21039
+    },
+    {
+     "path": "Week 3/Lesson 1 - Reasons/Things/05 - Pocket watch.pdf",
+     "thumb": "thumbs/W3L1-05.jpg",
+     "activity": "Small Things: five objects and the last question",
+     "label": "Pocket watch",
+     "bytes": 22238
+    },
+    {
+     "path": "Week 3/Lesson 1 - Reasons/Things/06 - Gum.pdf",
+     "thumb": "thumbs/W3L1-06.jpg",
+     "activity": "Small Things: five objects and the last question",
+     "label": "Gum",
+     "bytes": 184562
+    },
+    {
+     "path": "Week 3/Lesson 1 - Reasons/Things/07 - Medal.pdf",
+     "thumb": "thumbs/W3L1-07.jpg",
+     "activity": "Small Things: five objects and the last question",
+     "label": "Medal",
+     "bytes": 193932
+    },
+    {
+     "path": "Week 3/Lesson 1 - Reasons/Things/08 - Pocket watch.pdf",
+     "thumb": "thumbs/W3L1-08.jpg",
+     "activity": "Small Things: five objects and the last question",
+     "label": "Pocket watch",
+     "bytes": 221781
+    },
+    {
+     "path": "Week 3/Lesson 1 - Reasons/Things/09 - Soap figures.pdf",
+     "thumb": "thumbs/W3L1-09.jpg",
+     "activity": "Small Things: five objects and the last question",
+     "label": "Soap figures",
+     "bytes": 222464
+    },
+    {
+     "path": "Week 3/Lesson 1 - Reasons/Things/10 - The last.pdf",
+     "thumb": "thumbs/W3L1-10.jpg",
+     "activity": "Small Things: five objects and the last question",
+     "label": "The last compartment",
+     "bytes": 313048
+    },
+    {
+     "path": "Week 3/Lesson 1 - Reasons/Things/11 - Twine.pdf",
+     "thumb": "thumbs/W3L1-11.jpg",
+     "activity": "Small Things: five objects and the last question",
+     "label": "Twine",
+     "bytes": 203942
+    },
+    {
+     "path": "Week 3/Lesson 1 - Reasons/Morning/01 - The Radley.pdf",
+     "thumb": "thumbs/W3L1-12.jpg",
+     "activity": "The Morning After: five stops, five answers",
+     "label": "The Radley gate",
+     "bytes": 20807
+    },
+    {
+     "path": "Week 3/Lesson 1 - Reasons/Morning/02 - Miss.pdf",
+     "thumb": "thumbs/W3L1-13.jpg",
+     "activity": "The Morning After: five stops, five answers",
+     "label": "Miss Maudie’s lot",
+     "bytes": 20690
+    },
+    {
+     "path": "Week 3/Lesson 1 - Reasons/Morning/03 - The Finch.pdf",
+     "thumb": "thumbs/W3L1-14.jpg",
+     "activity": "The Morning After: five stops, five answers",
+     "label": "The Finch front yard",
+     "bytes": 21103
+    },
+    {
+     "path": "Week 3/Lesson 1 - Reasons/Morning/04 - The corner.pdf",
+     "thumb": "thumbs/W3L1-15.jpg",
+     "activity": "The Morning After: five stops, five answers",
+     "label": "The corner tree",
+     "bytes": 20366
+    },
+    {
+     "path": "Week 3/Lesson 1 - Reasons/Morning/05 - The.pdf",
+     "thumb": "thumbs/W3L1-16.jpg",
+     "activity": "The Morning After: five stops, five answers",
+     "label": "The courthouse clock",
+     "bytes": 20761
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson2-a-characters-mirror.html",
+   "week": 3,
+   "lesson": 2,
+   "title": "A Character’s Mirror",
+   "folder": "Week 3/Lesson 2 - Mirror",
+   "combined": {
+    "path": "Week 3/Lesson 2 - Mirror/All cards.pdf",
+    "bytes": 20185
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 2 - Mirror/Tables/01 - The big table.pdf",
+     "thumb": "thumbs/W3L2-01.jpg",
+     "activity": "Two Tables: seat the three pairs",
+     "label": "The big table",
+     "bytes": 19384
+    },
+    {
+     "path": "Week 3/Lesson 2 - Mirror/Tables/02 - The little.pdf",
+     "thumb": "thumbs/W3L2-02.jpg",
+     "activity": "Two Tables: seat the three pairs",
+     "label": "The little table",
+     "bytes": 19388
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson4-what-doing-right-costs.html",
+   "week": 3,
+   "lesson": 4,
+   "title": "What Doing Right Costs",
+   "folder": "Week 3/Lesson 4 - Costs",
+   "combined": {
+    "path": "Week 3/Lesson 4 - Costs/All cards.pdf",
+    "bytes": 25352
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 4 - Costs/Pad/01 - Reason.pdf",
+     "thumb": "thumbs/W3L4-01.jpg",
+     "activity": "The Legal Pad: six cards sorted, costs paid",
+     "label": "REASON",
+     "bytes": 20422
+    },
+    {
+     "path": "Week 3/Lesson 4 - Costs/Pad/02 - Cost.pdf",
+     "thumb": "thumbs/W3L4-02.jpg",
+     "activity": "The Legal Pad: six cards sorted, costs paid",
+     "label": "COST",
+     "bytes": 20110
+    },
+    {
+     "path": "Week 3/Lesson 4 - Costs/Pad/03 - Who Pays.pdf",
+     "thumb": "thumbs/W3L4-03.jpg",
+     "activity": "The Legal Pad: six cards sorted, costs paid",
+     "label": "WHO PAYS",
+     "bytes": 20496
+    },
+    {
+     "path": "Week 3/Lesson 4 - Costs/Lens/01 - Character.pdf",
+     "thumb": "thumbs/W3L4-04.jpg",
+     "activity": "Choose a Chapter: chapter, lens, three marked places",
+     "label": "CHARACTER",
+     "bytes": 19338
+    },
+    {
+     "path": "Week 3/Lesson 4 - Costs/Lens/02 - Setting.pdf",
+     "thumb": "thumbs/W3L4-05.jpg",
+     "activity": "Choose a Chapter: chapter, lens, three marked places",
+     "label": "SETTING",
+     "bytes": 19901
+    },
+    {
+     "path": "Week 3/Lesson 4 - Costs/Lens/03 - Moral Argument.pdf",
+     "thumb": "thumbs/W3L4-06.jpg",
+     "activity": "Choose a Chapter: chapter, lens, three marked places",
+     "label": "MORAL ARGUMENT",
+     "bytes": 20058
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson1-what-maycomb-admires.html",
+   "week": 4,
+   "lesson": 1,
+   "title": "What Maycomb Admires",
+   "folder": "Week 4/Lesson 1 - Admires",
+   "combined": {
+    "path": "Week 4/Lesson 1 - Admires/All cards.pdf",
+    "bytes": 1535639
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 1 - Admires/Tablet/01 - At the.pdf",
+     "thumb": "thumbs/W4L1-01.jpg",
+     "activity": "Scout's Tablet: pictures, captions, the street, thinks or learns",
+     "label": "At the start, Scout thinks",
+     "bytes": 20929
+    },
+    {
+     "path": "Week 4/Lesson 1 - Admires/Tablet/02 - By the end.pdf",
+     "thumb": "thumbs/W4L1-02.jpg",
+     "activity": "Scout's Tablet: pictures, captions, the street, thinks or learns",
+     "label": "By the end, Scout learns",
+     "bytes": 21350
+    },
+    {
+     "path": "Week 4/Lesson 1 - Admires/Tablet/03 - A child's.pdf",
+     "thumb": "thumbs/W4L1-03.jpg",
+     "activity": "Scout's Tablet: pictures, captions, the street, thinks or learns",
+     "label": "A child's fort by a porch, made of a tire, an orange crate",
+     "bytes": 262878
+    },
+    {
+     "path": "Week 4/Lesson 1 - Admires/Tablet/04 - A yard with.pdf",
+     "thumb": "thumbs/W4L1-04.jpg",
+     "activity": "Scout's Tablet: pictures, captions, the street, thinks or learns",
+     "label": "A yard with a new house frame going up and a gardener",
+     "bytes": 338579
+    },
+    {
+     "path": "Week 4/Lesson 1 - Admires/Tablet/05 - An armchair.pdf",
+     "thumb": "thumbs/W4L1-05.jpg",
+     "activity": "Scout's Tablet: pictures, captions, the street, thinks or learns",
+     "label": "an armchair with a newspaper and reading glasses on its arm",
+     "bytes": 201513
+    },
+    {
+     "path": "Week 4/Lesson 1 - Admires/Tablet/06 - An empty.pdf",
+     "thumb": "thumbs/W4L1-06.jpg",
+     "activity": "Scout's Tablet: pictures, captions, the street, thinks or learns",
+     "label": "An empty street in winter, every front door shut",
+     "bytes": 316094
+    },
+    {
+     "path": "Week 4/Lesson 1 - Admires/Tablet/07 - Men play.pdf",
+     "thumb": "thumbs/W4L1-07.jpg",
+     "activity": "Scout's Tablet: pictures, captions, the street, thinks or learns",
+     "label": "Men play touch football on a dusty field while a man",
+     "bytes": 261678
+    },
+    {
+     "path": "Week 4/Lesson 1 - Admires/Tablet/08 - Two children.pdf",
+     "thumb": "thumbs/W4L1-08.jpg",
+     "activity": "Scout's Tablet: pictures, captions, the street, thinks or learns",
+     "label": "Two children sit on a neighbor's front steps",
+     "bytes": 263975
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson2-a-harder-courage.html",
+   "week": 4,
+   "lesson": 2,
+   "title": "A Harder Courage",
+   "folder": "Week 4/Lesson 2 - Courage",
+   "combined": {
+    "path": "Week 4/Lesson 2 - Courage/All cards.pdf",
+    "bytes": 27085
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 2 - Courage/Tags/01 - Free.pdf",
+     "thumb": "thumbs/W4L2-01.jpg",
+     "activity": "The Price Tags: eight tags, four payers, one highest price",
+     "label": "FREE",
+     "bytes": 20479
+    },
+    {
+     "path": "Week 4/Lesson 2 - Courage/Tags/02 - A Dime.pdf",
+     "thumb": "thumbs/W4L2-02.jpg",
+     "activity": "The Price Tags: eight tags, four payers, one highest price",
+     "label": "A DIME",
+     "bytes": 20804
+    },
+    {
+     "path": "Week 4/Lesson 2 - Courage/Tags/03 - An Evening.pdf",
+     "thumb": "thumbs/W4L2-03.jpg",
+     "activity": "The Price Tags: eight tags, four payers, one highest price",
+     "label": "AN EVENING",
+     "bytes": 20787
+    },
+    {
+     "path": "Week 4/Lesson 2 - Courage/Tags/04 - A Month.pdf",
+     "thumb": "thumbs/W4L2-04.jpg",
+     "activity": "The Price Tags: eight tags, four payers, one highest price",
+     "label": "A MONTH",
+     "bytes": 20485
+    },
+    {
+     "path": "Week 4/Lesson 2 - Courage/Tags/05 - Your Peace.pdf",
+     "thumb": "thumbs/W4L2-05.jpg",
+     "activity": "The Price Tags: eight tags, four payers, one highest price",
+     "label": "YOUR PEACE",
+     "bytes": 20490
+    },
+    {
+     "path": "Week 4/Lesson 2 - Courage/Tags/06 - Your Good Name.pdf",
+     "thumb": "thumbs/W4L2-06.jpg",
+     "activity": "The Price Tags: eight tags, four payers, one highest price",
+     "label": "YOUR GOOD NAME",
+     "bytes": 20816
+    },
+    {
+     "path": "Week 4/Lesson 2 - Courage/Tags/07 - Costs Little.pdf",
+     "thumb": "thumbs/W4L2-07.jpg",
+     "activity": "The Price Tags: eight tags, four payers, one highest price",
+     "label": "COSTS LITTLE",
+     "bytes": 20491
+    },
+    {
+     "path": "Week 4/Lesson 2 - Courage/Tags/08 - Costs.pdf",
+     "thumb": "thumbs/W4L2-08.jpg",
+     "activity": "The Price Tags: eight tags, four payers, one highest price",
+     "label": "COSTS SOMETHING REAL",
+     "bytes": 20512
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson4-seeing-it-through.html",
+   "week": 4,
+   "lesson": 4,
+   "title": "Seeing It Through",
+   "folder": "Week 4/Lesson 4 - Through",
+   "combined": {
+    "path": "Week 4/Lesson 4 - Through/All cards.pdf",
+    "bytes": 26314
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 4 - Through/Test/01 - Begin anyway.pdf",
+     "thumb": "thumbs/W4L4-01.jpg",
+     "activity": "The Camellia Test: four acts, twelve petals",
+     "label": "Begin anyway",
+     "bytes": 20817
+    },
+    {
+     "path": "Week 4/Lesson 4 - Through/Test/02 - See it.pdf",
+     "thumb": "thumbs/W4L4-02.jpg",
+     "activity": "The Camellia Test: four acts, twelve petals",
+     "label": "See it through, no matter what",
+     "bytes": 21355
+    },
+    {
+     "path": "Week 4/Lesson 4 - Through/Ledger/01 - Mrs. Dubose.pdf",
+     "thumb": "thumbs/W4L4-03.jpg",
+     "activity": "The Justice Ledger: three rows",
+     "label": "Mrs. Dubose",
+     "bytes": 19429
+    },
+    {
+     "path": "Week 4/Lesson 4 - Through/Ledger/02 - Helen.pdf",
+     "thumb": "thumbs/W4L4-04.jpg",
+     "activity": "The Justice Ledger: three rows",
+     "label": "Helen Robinson",
+     "bytes": 19014
+    },
+    {
+     "path": "Week 4/Lesson 4 - Through/Ledger/03 - The First.pdf",
+     "thumb": "thumbs/W4L4-05.jpg",
+     "activity": "The Justice Ledger: three rows",
+     "label": "The First Purchase congregation",
+     "bytes": 20446
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson1-what-a-name-is-worth.html",
+   "week": 5,
+   "lesson": 1,
+   "title": "What a Name Is Worth",
+   "folder": "Week 5/Lesson 1 - Name",
+   "combined": {
+    "path": "Week 5/Lesson 1 - Name/All cards.pdf",
+    "bytes": 1210743
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 1 - Name/Views/01 - How Long On The.pdf",
+     "thumb": "thumbs/W5L1-01.jpg",
+     "activity": "The Stereoscope: view cards in order, captions, calling cards, one answer",
+     "label": "HOW LONG ON THE LAND",
+     "bytes": 20250
+    },
+    {
+     "path": "Week 5/Lesson 1 - Name/Views/02 - Which Weighs More.pdf",
+     "thumb": "thumbs/W5L1-02.jpg",
+     "activity": "The Stereoscope: view cards in order, captions, calling cards, one answer",
+     "label": "WHICH WEIGHS MORE?",
+     "bytes": 20575
+    },
+    {
+     "path": "Week 5/Lesson 1 - Name/Views/03 - Doing The Best.pdf",
+     "thumb": "thumbs/W5L1-03.jpg",
+     "activity": "The Stereoscope: view cards in order, captions, calling cards, one answer",
+     "label": "DOING THE BEST YOU CAN",
+     "bytes": 21416
+    },
+    {
+     "path": "Week 5/Lesson 1 - Name/Views/04 - The chapters.pdf",
+     "thumb": "thumbs/W5L1-04.jpg",
+     "activity": "The Stereoscope: view cards in order, captions, calling cards, one answer",
+     "label": "The chapters show it",
+     "bytes": 21640
+    },
+    {
+     "path": "Week 5/Lesson 1 - Name/Views/05 - The chapters.pdf",
+     "thumb": "thumbs/W5L1-05.jpg",
+     "activity": "The Stereoscope: view cards in order, captions, calling cards, one answer",
+     "label": "The chapters show otherwise",
+     "bytes": 21654
+    },
+    {
+     "path": "Week 5/Lesson 1 - Name/Views/06 - A heavy suitcase.pdf",
+     "thumb": "thumbs/W5L1-06.jpg",
+     "activity": "The Stereoscope: view cards in order, captions, calling cards, one answer",
+     "label": "A heavy suitcase sits on the floor of a front bedroom",
+     "bytes": 244030
+    },
+    {
+     "path": "Week 5/Lesson 1 - Name/Views/07 - At night, a boy.pdf",
+     "thumb": "thumbs/W5L1-07.jpg",
+     "activity": "The Stereoscope: view cards in order, captions, calling cards, one answer",
+     "label": "At night, a boy pushes a broom under an iron bed",
+     "bytes": 168901
+    },
+    {
+     "path": "Week 5/Lesson 1 - Name/Views/08 - At night, a.pdf",
+     "thumb": "thumbs/W5L1-08.jpg",
+     "activity": "The Stereoscope: view cards in order, captions, calling cards, one answer",
+     "label": "At night, a small boy carries a wooden office chair",
+     "bytes": 233808
+    },
+    {
+     "path": "Week 5/Lesson 1 - Name/Views/09 - At night, one.pdf",
+     "thumb": "thumbs/W5L1-09.jpg",
+     "activity": "The Stereoscope: view cards in order, captions, calling cards, one answer",
+     "label": "At night, one bare bulb on a long cord lights the door",
+     "bytes": 207454
+    },
+    {
+     "path": "Week 5/Lesson 1 - Name/Views/10 - Men in their.pdf",
+     "thumb": "thumbs/W5L1-10.jpg",
+     "activity": "The Stereoscope: view cards in order, captions, calling cards, one answer",
+     "label": "Men in their best suits stand talking under a live oak",
+     "bytes": 292122
+    },
+    {
+     "path": "Week 5/Lesson 1 - Name/Views/11 - Seen from a.pdf",
+     "thumb": "thumbs/W5L1-11.jpg",
+     "activity": "The Stereoscope: view cards in order, captions, calling cards, one answer",
+     "label": "Seen from a doorway, women in summer dresses sit in a living",
+     "bytes": 168482
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson2-the-room-before-a-word.html",
+   "week": 5,
+   "lesson": 2,
+   "title": "The Room Before a Word",
+   "folder": "Week 5/Lesson 2 - Room",
+   "combined": {
+    "path": "Week 5/Lesson 2 - Room/All cards.pdf",
+    "bytes": 30590
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 2 - Room/Court/01 - Bench.pdf",
+     "thumb": "thumbs/W5L2-01.jpg",
+     "activity": "The Courtroom: seven places, seven lines, one closing answer",
+     "label": "BENCH",
+     "bytes": 20727
+    },
+    {
+     "path": "Week 5/Lesson 2 - Room/Court/02 - Witness Chair.pdf",
+     "thumb": "thumbs/W5L2-02.jpg",
+     "activity": "The Courtroom: seven places, seven lines, one closing answer",
+     "label": "WITNESS CHAIR",
+     "bytes": 20290
+    },
+    {
+     "path": "Week 5/Lesson 2 - Room/Court/03 - Jury Box.pdf",
+     "thumb": "thumbs/W5L2-03.jpg",
+     "activity": "The Courtroom: seven places, seven lines, one closing answer",
+     "label": "JURY BOX",
+     "bytes": 21815
+    },
+    {
+     "path": "Week 5/Lesson 2 - Room/Court/04 - Tables.pdf",
+     "thumb": "thumbs/W5L2-04.jpg",
+     "activity": "The Courtroom: seven places, seven lines, one closing answer",
+     "label": "TABLES",
+     "bytes": 20727
+    },
+    {
+     "path": "Week 5/Lesson 2 - Room/Court/05 - Railing.pdf",
+     "thumb": "thumbs/W5L2-05.jpg",
+     "activity": "The Courtroom: seven places, seven lines, one closing answer",
+     "label": "RAILING",
+     "bytes": 20281
+    },
+    {
+     "path": "Week 5/Lesson 2 - Room/Court/06 - Main Floor.pdf",
+     "thumb": "thumbs/W5L2-06.jpg",
+     "activity": "The Courtroom: seven places, seven lines, one closing answer",
+     "label": "MAIN FLOOR",
+     "bytes": 20579
+    },
+    {
+     "path": "Week 5/Lesson 2 - Room/Court/07 - Balcony.pdf",
+     "thumb": "thumbs/W5L2-07.jpg",
+     "activity": "The Courtroom: seven places, seven lines, one closing answer",
+     "label": "BALCONY",
+     "bytes": 21117
+    },
+    {
+     "path": "Week 5/Lesson 2 - Room/Pad/01 - Said In Court.pdf",
+     "thumb": "thumbs/W5L2-08.jpg",
+     "activity": "The Reporter’s Pad: eight lines stamped, one answer",
+     "label": "SAID IN COURT",
+     "bytes": 20525
+    },
+    {
+     "path": "Week 5/Lesson 2 - Room/Pad/02 - Someone'S Guess.pdf",
+     "thumb": "thumbs/W5L2-09.jpg",
+     "activity": "The Reporter’s Pad: eight lines stamped, one answer",
+     "label": "SOMEONE’S GUESS",
+     "bytes": 20239
+    },
+    {
+     "path": "Week 5/Lesson 2 - Room/Pad/03 - Not Yet Asked.pdf",
+     "thumb": "thumbs/W5L2-10.jpg",
+     "activity": "The Reporter’s Pad: eight lines stamped, one answer",
+     "label": "NOT YET ASKED",
+     "bytes": 20259
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson4-a-scene-in-scouts-voice.html",
+   "week": 5,
+   "lesson": 4,
+   "title": "A Scene in Scout’s Voice",
+   "folder": "Week 5/Lesson 4 - Voice",
+   "combined": {
+    "path": "Week 5/Lesson 4 - Voice/All cards.pdf",
+    "bytes": 29190
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 4 - Voice/Hoop/01 - Too grown-up.pdf",
+     "thumb": "thumbs/W5L4-01.jpg",
+     "activity": "The Embroidery Hoop: ten lines",
+     "label": "Too grown-up",
+     "bytes": 20955
+    },
+    {
+     "path": "Week 5/Lesson 4 - Voice/Hoop/02 - Wrong time.pdf",
+     "thumb": "thumbs/W5L4-02.jpg",
+     "activity": "The Embroidery Hoop: ten lines",
+     "label": "Wrong time",
+     "bytes": 20182
+    },
+    {
+     "path": "Week 5/Lesson 4 - Voice/Hoop/03 - Plain words.pdf",
+     "thumb": "thumbs/W5L4-03.jpg",
+     "activity": "The Embroidery Hoop: ten lines",
+     "label": "Plain words",
+     "bytes": 20010
+    },
+    {
+     "path": "Week 5/Lesson 4 - Voice/Hoop/04 - Small, exact.pdf",
+     "thumb": "thumbs/W5L4-04.jpg",
+     "activity": "The Embroidery Hoop: ten lines",
+     "label": "Small, exact details",
+     "bytes": 20895
+    },
+    {
+     "path": "Week 5/Lesson 4 - Voice/Hoop/05 - Sees more than.pdf",
+     "thumb": "thumbs/W5L4-05.jpg",
+     "activity": "The Embroidery Hoop: ten lines",
+     "label": "Sees more than she names",
+     "bytes": 20515
+    },
+    {
+     "path": "Week 5/Lesson 4 - Voice/Ledger/01 - Mr. Underwood.pdf",
+     "thumb": "thumbs/W5L4-06.jpg",
+     "activity": "The Justice Ledger: two rows",
+     "label": "Mr. Underwood",
+     "bytes": 19967
+    },
+    {
+     "path": "Week 5/Lesson 4 - Voice/Ledger/02 - Reverend Sykes.pdf",
+     "thumb": "thumbs/W5L4-07.jpg",
+     "activity": "The Justice Ledger: two rows",
+     "label": "Reverend Sykes",
+     "bytes": 20141
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson1-two-accounts.html",
+   "week": 6,
+   "lesson": 1,
+   "title": "Two Accounts",
+   "folder": "Week 6/Lesson 1 - Accounts",
+   "combined": {
+    "path": "Week 6/Lesson 1 - Accounts/All cards.pdf",
+    "bytes": 1082560
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 1 - Accounts/Witness/01 - Heck Tate.pdf",
+     "thumb": "thumbs/W6L1-01.jpg",
+     "activity": "The Long Afternoon: five pictures, five captions, one retell",
+     "label": "HECK TATE",
+     "bytes": 20431
+    },
+    {
+     "path": "Week 6/Lesson 1 - Accounts/Witness/02 - Bob Ewell.pdf",
+     "thumb": "thumbs/W6L1-02.jpg",
+     "activity": "The Long Afternoon: five pictures, five captions, one retell",
+     "label": "BOB EWELL",
+     "bytes": 20862
+    },
+    {
+     "path": "Week 6/Lesson 1 - Accounts/Witness/03 - Defense.pdf",
+     "thumb": "thumbs/W6L1-03.jpg",
+     "activity": "The Long Afternoon: five pictures, five captions, one retell",
+     "label": "DEFENSE WITNESS",
+     "bytes": 20762
+    },
+    {
+     "path": "Week 6/Lesson 1 - Accounts/Witness/04 - A Bible on.pdf",
+     "thumb": "thumbs/W6L1-04.jpg",
+     "activity": "The Long Afternoon: five pictures, five captions, one retell",
+     "label": "A Bible on a clerk's table in an old courtroom",
+     "bytes": 191982
+    },
+    {
+     "path": "Week 6/Lesson 1 - Accounts/Witness/05 - A county.pdf",
+     "thumb": "thumbs/W6L1-05.jpg",
+     "activity": "The Long Afternoon: five pictures, five captions, one retell",
+     "label": "A county courthouse with a clock tower on a hot afternoon",
+     "bytes": 306039
+    },
+    {
+     "path": "Week 6/Lesson 1 - Accounts/Witness/06 - A long.pdf",
+     "thumb": "thumbs/W6L1-06.jpg",
+     "activity": "The Long Afternoon: five pictures, five captions, one retell",
+     "label": "A long wooden balcony bench with a hat and a paper fan",
+     "bytes": 187310
+    },
+    {
+     "path": "Week 6/Lesson 1 - Accounts/Witness/07 - Globe.pdf",
+     "thumb": "thumbs/W6L1-07.jpg",
+     "activity": "The Long Afternoon: five pictures, five captions, one retell",
+     "label": "Globe lamps lit under a high courtroom ceiling as the window",
+     "bytes": 183924
+    },
+    {
+     "path": "Week 6/Lesson 1 - Accounts/Witness/08 - Two.pdf",
+     "thumb": "thumbs/W6L1-08.jpg",
+     "activity": "The Long Afternoon: five pictures, five captions, one retell",
+     "label": "Two children seen from behind, sitting under a great live",
+     "bytes": 291891
+    },
+    {
+     "path": "Week 6/Lesson 1 - Accounts/Sort/01 - Mayella'S.pdf",
+     "thumb": "thumbs/W6L1-09.jpg",
+     "activity": "Two Accounts: six cards sorted, one fact weighed, one answer on Atticus's questions",
+     "label": "MAYELLA’S ACCOUNT",
+     "bytes": 21731
+    },
+    {
+     "path": "Week 6/Lesson 1 - Accounts/Sort/02 - Tom'S Account.pdf",
+     "thumb": "thumbs/W6L1-10.jpg",
+     "activity": "Two Accounts: six cards sorted, one fact weighed, one answer on Atticus's questions",
+     "label": "TOM’S ACCOUNT",
+     "bytes": 21375
+    },
+    {
+     "path": "Week 6/Lesson 1 - Accounts/Sort/03 - Both Say.pdf",
+     "thumb": "thumbs/W6L1-11.jpg",
+     "activity": "Two Accounts: six cards sorted, one fact weighed, one answer on Atticus's questions",
+     "label": "BOTH SAY",
+     "bytes": 21932
+    },
+    {
+     "path": "Week 6/Lesson 1 - Accounts/Sort/04 - Which Side.pdf",
+     "thumb": "thumbs/W6L1-12.jpg",
+     "activity": "Two Accounts: six cards sorted, one fact weighed, one answer on Atticus's questions",
+     "label": "WHICH SIDE",
+     "bytes": 21183
+    },
+    {
+     "path": "Week 6/Lesson 1 - Accounts/Sort/05 - No Doctor.pdf",
+     "thumb": "thumbs/W6L1-13.jpg",
+     "activity": "Two Accounts: six cards sorted, one fact weighed, one answer on Atticus's questions",
+     "label": "NO DOCTOR",
+     "bytes": 21181
+    },
+    {
+     "path": "Week 6/Lesson 1 - Accounts/Sort/06 - Tom'S Left Arm.pdf",
+     "thumb": "thumbs/W6L1-14.jpg",
+     "activity": "Two Accounts: six cards sorted, one fact weighed, one answer on Atticus's questions",
+     "label": "TOM’S LEFT ARM",
+     "bytes": 21378
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson2-a-plain-case.html",
+   "week": 6,
+   "lesson": 2,
+   "title": "A Plain Case, Plainly Made",
+   "folder": "Week 6/Lesson 2 - Plain Case",
+   "combined": {
+    "path": "Week 6/Lesson 2 - Plain Case/All cards.pdf",
+    "bytes": 23218
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 2 - Plain Case/Appeals/01 - Strong.pdf",
+     "thumb": "thumbs/W6L2-01.jpg",
+     "activity": "Check-in: what wins me over",
+     "label": "Strong reasons",
+     "bytes": 19371
+    },
+    {
+     "path": "Week 6/Lesson 2 - Plain Case/Appeals/02 - A.pdf",
+     "thumb": "thumbs/W6L2-02.jpg",
+     "activity": "Check-in: what wins me over",
+     "label": "A speaker you trust",
+     "bytes": 20588
+    },
+    {
+     "path": "Week 6/Lesson 2 - Plain Case/Appeals/03 - A story.pdf",
+     "thumb": "thumbs/W6L2-03.jpg",
+     "activity": "Check-in: what wins me over",
+     "label": "A story that moves you",
+     "bytes": 21214
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson1-a-lawyers-child.html",
+   "week": 7,
+   "lesson": 1,
+   "title": "A Lawyer’s Child",
+   "folder": "Week 7/Lesson 1 - Lawyers Child",
+   "combined": {
+    "path": "Week 7/Lesson 1 - Lawyers Child/All cards.pdf",
+    "bytes": 35269
+   },
+   "files": [
+    {
+     "path": "Week 7/Lesson 1 - Lawyers Child/Rail/01 - Afternoon.pdf",
+     "thumb": "thumbs/W7L1-01.jpg",
+     "activity": "The Balcony Rail: seven cards in order, two lines read, one answer",
+     "label": "AFTERNOON",
+     "bytes": 20522
+    },
+    {
+     "path": "Week 7/Lesson 1 - Lawyers Child/Rail/02 - Supper.pdf",
+     "thumb": "thumbs/W7L1-02.jpg",
+     "activity": "The Balcony Rail: seven cards in order, two lines read, one answer",
+     "label": "SUPPER",
+     "bytes": 20853
+    },
+    {
+     "path": "Week 7/Lesson 1 - Lawyers Child/Rail/03 - Eight.pdf",
+     "thumb": "thumbs/W7L1-03.jpg",
+     "activity": "The Balcony Rail: seven cards in order, two lines read, one answer",
+     "label": "EIGHT",
+     "bytes": 20592
+    },
+    {
+     "path": "Week 7/Lesson 1 - Lawyers Child/Rail/04 - Eleven.pdf",
+     "thumb": "thumbs/W7L1-04.jpg",
+     "activity": "The Balcony Rail: seven cards in order, two lines read, one answer",
+     "label": "ELEVEN",
+     "bytes": 20217
+    },
+    {
+     "path": "Week 7/Lesson 1 - Lawyers Child/Rail/05 - Late.pdf",
+     "thumb": "thumbs/W7L1-05.jpg",
+     "activity": "The Balcony Rail: seven cards in order, two lines read, one answer",
+     "label": "LATE",
+     "bytes": 20216
+    },
+    {
+     "path": "Week 7/Lesson 1 - Lawyers Child/Kitchen/01 - Atticu.pdf",
+     "thumb": "thumbs/W7L1-06.jpg",
+     "activity": "The Kitchen the Next Morning: seven stops, six choices, six lines, the close",
+     "label": "Atticus’s breakfast plate",
+     "bytes": 21769
+    },
+    {
+     "path": "Week 7/Lesson 1 - Lawyers Child/Kitchen/02 - A.pdf",
+     "thumb": "thumbs/W7L1-07.jpg",
+     "activity": "The Kitchen the Next Morning: seven stops, six choices, six lines, the close",
+     "label": "A basket of rolls",
+     "bytes": 20780
+    },
+    {
+     "path": "Week 7/Lesson 1 - Lawyers Child/Kitchen/03 - The.pdf",
+     "thumb": "thumbs/W7L1-08.jpg",
+     "activity": "The Kitchen the Next Morning: seven stops, six choices, six lines, the close",
+     "label": "The loaded kitchen table",
+     "bytes": 20405
+    },
+    {
+     "path": "Week 7/Lesson 1 - Lawyers Child/Kitchen/04 - A.pdf",
+     "thumb": "thumbs/W7L1-09.jpg",
+     "activity": "The Kitchen the Next Morning: seven stops, six choices, six lines, the close",
+     "label": "A bowl of scuppernongs",
+     "bytes": 21823
+    },
+    {
+     "path": "Week 7/Lesson 1 - Lawyers Child/Kitchen/05 - A jar.pdf",
+     "thumb": "thumbs/W7L1-10.jpg",
+     "activity": "The Kitchen the Next Morning: seven stops, six choices, six lines, the close",
+     "label": "A jar of pickled pigs’ knuckles",
+     "bytes": 21821
+    },
+    {
+     "path": "Week 7/Lesson 1 - Lawyers Child/Kitchen/06 - The.pdf",
+     "thumb": "thumbs/W7L1-11.jpg",
+     "activity": "The Kitchen the Next Morning: seven stops, six choices, six lines, the close",
+     "label": "The back door and steps",
+     "bytes": 20825
+    },
+    {
+     "path": "Week 7/Lesson 1 - Lawyers Child/Kitchen/07 - Atticu.pdf",
+     "thumb": "thumbs/W7L1-12.jpg",
+     "activity": "The Kitchen the Next Morning: seven stops, six choices, six lines, the close",
+     "label": "Atticus’s empty chair",
+     "bytes": 22548
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson2-twelve-reasonable-men.html",
+   "week": 7,
+   "lesson": 2,
+   "title": "Twelve Reasonable Men",
+   "folder": "Week 7/Lesson 2 - Twelve Men",
+   "combined": {
+    "path": "Week 7/Lesson 2 - Twelve Men/All cards.pdf",
+    "bytes": 1151319
+   },
+   "files": [
+    {
+     "path": "Week 7/Lesson 2 - Twelve Men/Rooms/01 - Dining Room.pdf",
+     "thumb": "thumbs/W7L2-01.jpg",
+     "activity": "The Two Rooms: place six pictures and caption them",
+     "label": "DINING ROOM",
+     "bytes": 20494
+    },
+    {
+     "path": "Week 7/Lesson 2 - Twelve Men/Rooms/02 - Swinging.pdf",
+     "thumb": "thumbs/W7L2-02.jpg",
+     "activity": "The Two Rooms: place six pictures and caption them",
+     "label": "SWINGING DOOR",
+     "bytes": 20495
+    },
+    {
+     "path": "Week 7/Lesson 2 - Twelve Men/Rooms/03 - Kitchen.pdf",
+     "thumb": "thumbs/W7L2-03.jpg",
+     "activity": "The Two Rooms: place six pictures and caption them",
+     "label": "KITCHEN",
+     "bytes": 20130
+    },
+    {
+     "path": "Week 7/Lesson 2 - Twelve Men/Rooms/04 - A girl in.pdf",
+     "thumb": "thumbs/W7L2-04.jpg",
+     "activity": "The Two Rooms: place six pictures and caption them",
+     "label": "A girl in a pink dress, seen from behind, carefully carries",
+     "bytes": 181888
+    },
+    {
+     "path": "Week 7/Lesson 2 - Twelve Men/Rooms/05 - A man's.pdf",
+     "thumb": "thumbs/W7L2-05.jpg",
+     "activity": "The Two Rooms: place six pictures and caption them",
+     "label": "A man’s grey felt hat lies on a bare kitchen table near",
+     "bytes": 211685
+    },
+    {
+     "path": "Week 7/Lesson 2 - Twelve Men/Rooms/06 - A silver.pdf",
+     "thumb": "thumbs/W7L2-06.jpg",
+     "activity": "The Two Rooms: place six pictures and caption them",
+     "label": "A silver tray on a lace tablecloth holds a tall molded",
+     "bytes": 240377
+    },
+    {
+     "path": "Week 7/Lesson 2 - Twelve Men/Rooms/07 - A starched.pdf",
+     "thumb": "thumbs/W7L2-07.jpg",
+     "activity": "The Two Rooms: place six pictures and caption them",
+     "label": "A starched white apron lies folded over the back of a plain",
+     "bytes": 187936
+    },
+    {
+     "path": "Week 7/Lesson 2 - Twelve Men/Rooms/08 - An old.pdf",
+     "thumb": "thumbs/W7L2-08.jpg",
+     "activity": "The Two Rooms: place six pictures and caption them",
+     "label": "An old silver coffee pitcher stands at the end of a set",
+     "bytes": 196467
+    },
+    {
+     "path": "Week 7/Lesson 2 - Twelve Men/Rooms/09 - Women in.pdf",
+     "thumb": "thumbs/W7L2-09.jpg",
+     "activity": "The Two Rooms: place six pictures and caption them",
+     "label": "Women in pastel dresses and small hats sit in a circle",
+     "bytes": 240964
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson4-who-pays.html",
+   "week": 7,
+   "lesson": 4,
+   "title": "Who Pays",
+   "folder": "Week 7/Lesson 4 - Who Pays",
+   "combined": {
+    "path": "Week 7/Lesson 4 - Who Pays/All cards.pdf",
+    "bytes": 25860
+   },
+   "files": [
+    {
+     "path": "Week 7/Lesson 4 - Who Pays/Bill/01 - On the page.pdf",
+     "thumb": "thumbs/W7L4-01.jpg",
+     "activity": "Shown or implied?",
+     "label": "On the page",
+     "bytes": 19585
+    },
+    {
+     "path": "Week 7/Lesson 4 - Who Pays/Bill/02 - Between the.pdf",
+     "thumb": "thumbs/W7L4-02.jpg",
+     "activity": "Shown or implied?",
+     "label": "Between the lines",
+     "bytes": 20116
+    },
+    {
+     "path": "Week 7/Lesson 4 - Who Pays/Strike/01 - Fair.pdf",
+     "thumb": "thumbs/W7L4-03.jpg",
+     "activity": "Strike or Keep: six lines stamped, one answer",
+     "label": "Fair",
+     "bytes": 19555
+    },
+    {
+     "path": "Week 7/Lesson 4 - Who Pays/Strike/02 - Off the.pdf",
+     "thumb": "thumbs/W7L4-04.jpg",
+     "activity": "Strike or Keep: six lines stamped, one answer",
+     "label": "Off the point",
+     "bytes": 20500
+    },
+    {
+     "path": "Week 7/Lesson 4 - Who Pays/Strike/03 - Not true.pdf",
+     "thumb": "thumbs/W7L4-05.jpg",
+     "activity": "Strike or Keep: six lines stamped, one answer",
+     "label": "Not true",
+     "bytes": 19909
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson1-what-the-town-says.html",
+   "week": 8,
+   "lesson": 1,
+   "title": "What the Town Says",
+   "folder": "Week 8/Lesson 1 - Town",
+   "combined": {
+    "path": "Week 8/Lesson 1 - Town/All cards.pdf",
+    "bytes": 29715
+   },
+   "files": [
+    {
+     "path": "Week 8/Lesson 1 - Town/Stops/01 - Current-events.pdf",
+     "thumb": "thumbs/W8L1-01.jpg",
+     "activity": "Miss Gates's Classroom: five stops",
+     "label": "Current-events table",
+     "bytes": 20583
+    },
+    {
+     "path": "Week 8/Lesson 1 - Town/Stops/02 - Corner desk.pdf",
+     "thumb": "thumbs/W8L1-02.jpg",
+     "activity": "Miss Gates's Classroom: five stops",
+     "label": "Corner desk",
+     "bytes": 19502
+    },
+    {
+     "path": "Week 8/Lesson 1 - Town/Stops/03 - Blackboard.pdf",
+     "thumb": "thumbs/W8L1-03.jpg",
+     "activity": "Miss Gates's Classroom: five stops",
+     "label": "Blackboard",
+     "bytes": 19910
+    },
+    {
+     "path": "Week 8/Lesson 1 - Town/Stops/04 - Window.pdf",
+     "thumb": "thumbs/W8L1-04.jpg",
+     "activity": "Miss Gates's Classroom: five stops",
+     "label": "Window",
+     "bytes": 19992
+    },
+    {
+     "path": "Week 8/Lesson 1 - Town/Stops/05 - Scout's desk.pdf",
+     "thumb": "thumbs/W8L1-05.jpg",
+     "activity": "Miss Gates's Classroom: five stops",
+     "label": "Scout’s desk",
+     "bytes": 20323
+    },
+    {
+     "path": "Week 8/Lesson 1 - Town/Board/01 - Said Aloud.pdf",
+     "thumb": "thumbs/W8L1-06.jpg",
+     "activity": "The Current Events Board: pairs, the gap, the check",
+     "label": "SAID ALOUD",
+     "bytes": 20955
+    },
+    {
+     "path": "Week 8/Lesson 1 - Town/Board/02 - Done Or Meant.pdf",
+     "thumb": "thumbs/W8L1-07.jpg",
+     "activity": "The Current Events Board: pairs, the gap, the check",
+     "label": "DONE OR MEANT",
+     "bytes": 20955
+    },
+    {
+     "path": "Week 8/Lesson 1 - Town/Board/03 - Classroom.pdf",
+     "thumb": "thumbs/W8L1-08.jpg",
+     "activity": "The Current Events Board: pairs, the gap, the check",
+     "label": "CLASSROOM",
+     "bytes": 20953
+    },
+    {
+     "path": "Week 8/Lesson 1 - Town/Board/04 - Courthouse Steps.pdf",
+     "thumb": "thumbs/W8L1-09.jpg",
+     "activity": "The Current Events Board: pairs, the gap, the check",
+     "label": "COURTHOUSE STEPS",
+     "bytes": 20969
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson2-ordinary-days.html",
+   "week": 8,
+   "lesson": 2,
+   "title": "Ordinary Days",
+   "folder": "Week 8/Lesson 2 - Days",
+   "combined": {
+    "path": "Week 8/Lesson 2 - Days/All cards.pdf",
+    "bytes": 1379292
+   },
+   "files": [
+    {
+     "path": "Week 8/Lesson 2 - Days/Pageant/01 - Settled.pdf",
+     "thumb": "thumbs/W8L2-01.jpg",
+     "activity": "The Pageant Program: pictures, captions, four rulings, one reason",
+     "label": "SETTLED",
+     "bytes": 20641
+    },
+    {
+     "path": "Week 8/Lesson 2 - Days/Pageant/02 - Not Settled.pdf",
+     "thumb": "thumbs/W8L2-02.jpg",
+     "activity": "The Pageant Program: pictures, captions, four rulings, one reason",
+     "label": "NOT SETTLED",
+     "bytes": 20644
+    },
+    {
+     "path": "Week 8/Lesson 2 - Days/Pageant/03 - A big house at.pdf",
+     "thumb": "thumbs/W8L2-03.jpg",
+     "activity": "The Pageant Program: pictures, captions, four rulings, one reason",
+     "label": "A big house at night with one lit window and a screen door",
+     "bytes": 267459
+    },
+    {
+     "path": "Week 8/Lesson 2 - Days/Pageant/04 - A cellar door.pdf",
+     "thumb": "thumbs/W8L2-04.jpg",
+     "activity": "The Pageant Program: pictures, captions, four rulings, one reason",
+     "label": "A cellar door open, with parlor furniture piled inside",
+     "bytes": 283279
+    },
+    {
+     "path": "Week 8/Lesson 2 - Days/Pageant/05 - A country.pdf",
+     "thumb": "thumbs/W8L2-05.jpg",
+     "activity": "The Pageant Program: pictures, captions, four rulings, one reason",
+     "label": "A country store with a closed sign in the door",
+     "bytes": 287028
+    },
+    {
+     "path": "Week 8/Lesson 2 - Days/Pageant/06 - A homemade.pdf",
+     "thumb": "thumbs/W8L2-06.jpg",
+     "activity": "The Pageant Program: pictures, captions, four rulings, one reason",
+     "label": "A homemade ham-shaped costume on an armchair",
+     "bytes": 195093
+    },
+    {
+     "path": "Week 8/Lesson 2 - Days/Pageant/07 - A school.pdf",
+     "thumb": "thumbs/W8L2-07.jpg",
+     "activity": "The Pageant Program: pictures, captions, four rulings, one reason",
+     "label": "A school hallway set up with Halloween booths",
+     "bytes": 243678
+    },
+    {
+     "path": "Week 8/Lesson 2 - Days/Pageant/08 - A shop window.pdf",
+     "thumb": "thumbs/W8L2-08.jpg",
+     "activity": "The Pageant Program: pictures, captions, four rulings, one reason",
+     "label": "A shop window sticker half peeled off",
+     "bytes": 210883
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson4-what-conscience-asks.html",
+   "week": 8,
+   "lesson": 4,
+   "title": "What Conscience Asks",
+   "folder": "Week 8/Lesson 4 - Conscience",
+   "combined": {
+    "path": "Week 8/Lesson 4 - Conscience/All cards.pdf",
+    "bytes": 23416
+   },
+   "files": [
+    {
+     "path": "Week 8/Lesson 4 - Conscience/Way/01 - The Short Way.pdf",
+     "thumb": "thumbs/W8L4-01.jpg",
+     "activity": "The Short Way Home: eight people placed",
+     "label": "THE SHORT WAY",
+     "bytes": 19842
+    },
+    {
+     "path": "Week 8/Lesson 4 - Conscience/Way/02 - The Long Way.pdf",
+     "thumb": "thumbs/W8L4-02.jpg",
+     "activity": "The Short Way Home: eight people placed",
+     "label": "THE LONG WAY ROUND",
+     "bytes": 20524
+    },
+    {
+     "path": "Week 8/Lesson 4 - Conscience/Ruling/01 - Grounded.pdf",
+     "thumb": "thumbs/W8L4-03.jpg",
+     "activity": "Grounded or Beyond: eight statements",
+     "label": "GROUNDED",
+     "bytes": 20386
+    },
+    {
+     "path": "Week 8/Lesson 4 - Conscience/Ruling/02 - Beyond.pdf",
+     "thumb": "thumbs/W8L4-04.jpg",
+     "activity": "Grounded or Beyond: eight statements",
+     "label": "BEYOND",
+     "bytes": 20381
+    }
+   ]
+  },
+  {
+   "page": "w9-lesson1-where-the-story-ends.html",
+   "week": 9,
+   "lesson": 1,
+   "title": "Where the Story Ends",
+   "folder": "Week 9/Lesson 1 - Ends",
+   "combined": {
+    "path": "Week 9/Lesson 1 - Ends/All cards.pdf",
+    "bytes": 1408058
+   },
+   "files": [
+    {
+     "path": "Week 9/Lesson 1 - Ends/Pockets/01 - Atticus.pdf",
+     "thumb": "thumbs/W9L1-01.jpg",
+     "activity": "The Two Pockets: whose reason, what kind, which is stronger",
+     "label": "ATTICUS",
+     "bytes": 20127
+    },
+    {
+     "path": "Week 9/Lesson 1 - Ends/Pockets/02 - Mr. Tate.pdf",
+     "thumb": "thumbs/W9L1-02.jpg",
+     "activity": "The Two Pockets: whose reason, what kind, which is stronger",
+     "label": "MR. TATE",
+     "bytes": 19764
+    },
+    {
+     "path": "Week 9/Lesson 1 - Ends/Pockets/03 - A Principle.pdf",
+     "thumb": "thumbs/W9L1-03.jpg",
+     "activity": "The Two Pockets: whose reason, what kind, which is stronger",
+     "label": "A PRINCIPLE",
+     "bytes": 19766
+    },
+    {
+     "path": "Week 9/Lesson 1 - Ends/Pockets/04 - The Facts.pdf",
+     "thumb": "thumbs/W9L1-04.jpg",
+     "activity": "The Two Pockets: whose reason, what kind, which is stronger",
+     "label": "THE FACTS",
+     "bytes": 20020
+    },
+    {
+     "path": "Week 9/Lesson 1 - Ends/Pockets/05 - What Will.pdf",
+     "thumb": "thumbs/W9L1-05.jpg",
+     "activity": "The Two Pockets: whose reason, what kind, which is stronger",
+     "label": "WHAT WILL HAPPEN",
+     "bytes": 19776
+    },
+    {
+     "path": "Week 9/Lesson 1 - Ends/Pockets/06 - Who Decides.pdf",
+     "thumb": "thumbs/W9L1-06.jpg",
+     "activity": "The Two Pockets: whose reason, what kind, which is stronger",
+     "label": "WHO DECIDES",
+     "bytes": 19764
+    },
+    {
+     "path": "Week 9/Lesson 1 - Ends/Night pictures/01 - A dim.pdf",
+     "thumb": "thumbs/W9L1-07.jpg",
+     "activity": "The Last Night in Order",
+     "label": "A dim hallway at night with a half-open bedroom door",
+     "bytes": 148709
+    },
+    {
+     "path": "Week 9/Lesson 1 - Ends/Night pictures/02 - A lamp.pdf",
+     "thumb": "thumbs/W9L1-08.jpg",
+     "activity": "The Last Night in Order",
+     "label": "A lamp glowing beside a bed at night, a closed book",
+     "bytes": 208345
+    },
+    {
+     "path": "Week 9/Lesson 1 - Ends/Night pictures/03 - A.pdf",
+     "thumb": "thumbs/W9L1-09.jpg",
+     "activity": "The Last Night in Order",
+     "label": "A lamplit front porch at night, a swing in the light",
+     "bytes": 194268
+    },
+    {
+     "path": "Week 9/Lesson 1 - Ends/Night pictures/04 - A man's.pdf",
+     "thumb": "thumbs/W9L1-10.jpg",
+     "activity": "The Last Night in Order",
+     "label": "A man's felt hat left lying on a porch swing in lamplight",
+     "bytes": 189796
+    },
+    {
+     "path": "Week 9/Lesson 1 - Ends/Night pictures/05 - A quiet.pdf",
+     "thumb": "thumbs/W9L1-11.jpg",
+     "activity": "The Last Night in Order",
+     "label": "A quiet street at night seen from a porch, houses in a row",
+     "bytes": 233867
+    },
+    {
+     "path": "Week 9/Lesson 1 - Ends/Night pictures/06 - A.pdf",
+     "thumb": "thumbs/W9L1-12.jpg",
+     "activity": "The Last Night in Order",
+     "label": "A street light on a corner at night, with fine rain shining",
+     "bytes": 281306
+    },
+    {
+     "path": "Week 9/Lesson 1 - Ends/Night pictures/07 - The.pdf",
+     "thumb": "thumbs/W9L1-13.jpg",
+     "activity": "The Last Night in Order",
+     "label": "The closed brown front door of an old dark house, a long",
+     "bytes": 271394
+    }
+   ]
+  },
+  {
+   "page": "w9-lesson2-in-anothers-shoes.html",
+   "week": 9,
+   "lesson": 2,
+   "title": "In Another’s Shoes",
+   "folder": "Week 9/Lesson 2 - Shoes",
+   "combined": {
+    "path": "Week 9/Lesson 2 - Shoes/All cards.pdf",
+    "bytes": 30630
+   },
+   "files": [
+    {
+     "path": "Week 9/Lesson 2 - Shoes/Porch/01 - The sidewalk.pdf",
+     "thumb": "thumbs/W9L2-01.jpg",
+     "activity": "From the Radley Porch: six places, six sentences, one closing sentence",
+     "label": "The sidewalk toward town",
+     "bytes": 22066
+    },
+    {
+     "path": "Week 9/Lesson 2 - Shoes/Porch/02 - The street.pdf",
+     "thumb": "thumbs/W9L2-02.jpg",
+     "activity": "From the Radley Porch: six places, six sentences, one closing sentence",
+     "label": "The street light on the corner",
+     "bytes": 21566
+    },
+    {
+     "path": "Week 9/Lesson 2 - Shoes/Porch/03 - In front of.pdf",
+     "thumb": "thumbs/W9L2-03.jpg",
+     "activity": "From the Radley Porch: six places, six sentences, one closing sentence",
+     "label": "In front of Mrs. Dubose’s",
+     "bytes": 22173
+    },
+    {
+     "path": "Week 9/Lesson 2 - Shoes/Porch/04 - The oak at the.pdf",
+     "thumb": "thumbs/W9L2-04.jpg",
+     "activity": "From the Radley Porch: six places, six sentences, one closing sentence",
+     "label": "The oak at the edge of the lot",
+     "bytes": 21833
+    },
+    {
+     "path": "Week 9/Lesson 2 - Shoes/Porch/05 - The Radley.pdf",
+     "thumb": "thumbs/W9L2-05.jpg",
+     "activity": "From the Radley Porch: six places, six sentences, one closing sentence",
+     "label": "The Radley front gate",
+     "bytes": 22246
+    },
+    {
+     "path": "Week 9/Lesson 2 - Shoes/Jars/01 - What Justice Cost.pdf",
+     "thumb": "thumbs/W9L2-06.jpg",
+     "activity": "The Two Mason Jars: ten slips sorted",
+     "label": "WHAT JUSTICE COST",
+     "bytes": 19920
+    },
+    {
+     "path": "Week 9/Lesson 2 - Shoes/Jars/02 - What It Gave.pdf",
+     "thumb": "thumbs/W9L2-07.jpg",
+     "activity": "The Two Mason Jars: ten slips sorted",
+     "label": "WHAT IT GAVE",
+     "bytes": 19914
+    },
+    {
+     "path": "Week 9/Lesson 2 - Shoes/Jars/03 - Not True To The.pdf",
+     "thumb": "thumbs/W9L2-08.jpg",
+     "activity": "The Two Mason Jars: ten slips sorted",
+     "label": "NOT TRUE TO THE BOOK",
+     "bytes": 20020
+    }
+   ]
+  },
+  {
+   "page": "w9-lesson4-the-last-word.html",
+   "week": 9,
+   "lesson": 4,
+   "title": "The Last Word",
+   "folder": "Week 9/Lesson 4 - Last Word",
+   "combined": {
+    "path": "Week 9/Lesson 4 - Last Word/All cards.pdf",
+    "bytes": 29996
+   },
+   "files": [
+    {
+     "path": "Week 9/Lesson 4 - Last Word/Proof/01 - Comma.pdf",
+     "thumb": "thumbs/W9L4-01.jpg",
+     "activity": "The Final Read-Through: every lens run, every row lit",
+     "label": "Comma splices",
+     "bytes": 21851
+    },
+    {
+     "path": "Week 9/Lesson 4 - Last Word/Proof/02 - Run-ons.pdf",
+     "thumb": "thumbs/W9L4-02.jpg",
+     "activity": "The Final Read-Through: every lens run, every row lit",
+     "label": "Run-ons",
+     "bytes": 21108
+    },
+    {
+     "path": "Week 9/Lesson 4 - Last Word/Proof/03 - Agreement.pdf",
+     "thumb": "thumbs/W9L4-03.jpg",
+     "activity": "The Final Read-Through: every lens run, every row lit",
+     "label": "Agreement",
+     "bytes": 21405
+    },
+    {
+     "path": "Week 9/Lesson 4 - Last Word/Proof/04 - Apostrophes.pdf",
+     "thumb": "thumbs/W9L4-04.jpg",
+     "activity": "The Final Read-Through: every lens run, every row lit",
+     "label": "Apostrophes",
+     "bytes": 21608
+    },
+    {
+     "path": "Week 9/Lesson 4 - Last Word/Proof/05 - Capitals.pdf",
+     "thumb": "thumbs/W9L4-05.jpg",
+     "activity": "The Final Read-Through: every lens run, every row lit",
+     "label": "Capitals and end marks",
+     "bytes": 22089
+    },
+    {
+     "path": "Week 9/Lesson 4 - Last Word/Proof/06 - Citations.pdf",
+     "thumb": "thumbs/W9L4-06.jpg",
+     "activity": "The Final Read-Through: every lens run, every row lit",
+     "label": "Citations",
+     "bytes": 21238
+    },
+    {
+     "path": "Week 9/Lesson 4 - Last Word/Lectern/01 - Sheet Up.pdf",
+     "thumb": "thumbs/W9L4-07.jpg",
+     "activity": "The Lectern Sheet: passage chosen, marked and practised",
+     "label": "SHEET UP",
+     "bytes": 20194
+    },
+    {
+     "path": "Week 9/Lesson 4 - Last Word/Lectern/02 - Sheet Over.pdf",
+     "thumb": "thumbs/W9L4-08.jpg",
+     "activity": "The Lectern Sheet: passage chosen, marked and practised",
+     "label": "SHEET OVER",
+     "bytes": 20130
+    },
+    {
+     "path": "Week 9/Lesson 4 - Last Word/Lectern/03 - No Sheet.pdf",
+     "thumb": "thumbs/W9L4-09.jpg",
+     "activity": "The Lectern Sheet: passage chosen, marked and practised",
+     "label": "NO SHEET",
+     "bytes": 19824
+    }
+   ]
+  }
+ ]
+}

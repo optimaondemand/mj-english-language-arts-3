@@ -1,0 +1,1663 @@
+{
+ "module": "To Kill a Mockingbird",
+ "note": "Weeks 0-9. Word signs only (picture cards come when the lessons' AI illustrations exist). The novel is in copyright, so no sentence or quotation from it appears on any card: signs are the names, categories and sorting places a class stands beside or sorts under, each word for word from the built lesson page. No card names anything first met after its own week's last chapter. A sign is carded once, in the first lesson that uses it.",
+ "path_base": 184,
+ "path_max": 240,
+ "lessons": [
+  {
+   "page": "w0-lesson1-meet-the-speaker.html",
+   "title": "Meet the Speaker",
+   "short": "Speaker",
+   "week": 0,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "The Four Milestones: each stanza in plain words and one stanza in my own words",
+     "folder": "Stones",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "NIGHT"
+      },
+      {
+       "type": "sign",
+       "label": "CLUTCH"
+      },
+      {
+       "type": "sign",
+       "label": "SHADE"
+      },
+      {
+       "type": "sign",
+       "label": "GATE"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w0-lesson2-the-night-and-the-clutch.html",
+   "title": "The Night and the Clutch",
+   "short": "Clutch",
+   "week": 0,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Lantern Slides: six matches, six meanings, two notes",
+     "folder": "Slides",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The dark"
+      },
+      {
+       "type": "sign",
+       "label": "The clutch"
+      },
+      {
+       "type": "sign",
+       "label": "The gate"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w0-lesson3-writers-bench.html",
+   "title": "The Writer's Bench",
+   "short": "Bench",
+   "week": 0,
+   "lesson": 3,
+   "activities": [
+    {
+     "name": "Find: the main tool in four lines",
+     "folder": "Tools",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Metaphor"
+      },
+      {
+       "type": "sign",
+       "label": "Simile"
+      },
+      {
+       "type": "sign",
+       "label": "Alliteration"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w0-lesson4-the-last-stanza.html",
+   "title": "The Last Stanza",
+   "short": "Stanza",
+   "week": 0,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Walk the Poem: four places, four dial settings, four lines, one closing answer",
+     "folder": "Walk",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The open field"
+      },
+      {
+       "type": "sign",
+       "label": "The narrow hollow"
+      },
+      {
+       "type": "sign",
+       "label": "The crossroads in the rain"
+      },
+      {
+       "type": "sign",
+       "label": "The narrow gate"
+      },
+      {
+       "type": "sign",
+       "label": "QUIET"
+      },
+      {
+       "type": "sign",
+       "label": "STEADY"
+      },
+      {
+       "type": "sign",
+       "label": "STRONG"
+      },
+      {
+       "type": "sign",
+       "label": "STRONGEST"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson1-who-is-telling-this.html",
+   "title": "Who Is Telling This?",
+   "short": "Telling",
+   "week": 1,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Postcards from Maycomb: six in order, six captions, five lines seated, one sentence of my own",
+     "folder": "Cards",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "SCOUT THEN"
+      },
+      {
+       "type": "sign",
+       "label": "SCOUT NOW"
+      },
+      {
+       "type": "picture",
+       "label": "A low, weathered gray house with closed shutters, shaded",
+       "img": "post-radley-place",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "A plank treehouse between two big trees, with a rope",
+       "img": "post-treehouse",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "A quiet street of old houses with deep porches",
+       "img": "post-home-street",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "A small white-haired boy, seen from behind, sits among tall",
+       "img": "post-collard-patch",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "An old courthouse in a sleepy town square in the heat",
+       "img": "post-square-heat",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "Three children, seen from behind and far off, stand",
+       "img": "post-light-pole",
+       "credit": "Illustrations made with AI."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson2-the-street-she-knows.html",
+   "title": "The Street She Knows",
+   "short": "Street",
+   "week": 1,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "The Roll-Book: five slips, one perspective, one row of your own",
+     "folder": "Roll",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "POINT OF VIEW"
+      },
+      {
+       "type": "sign",
+       "label": "PERSPECTIVE"
+      },
+      {
+       "type": "sign",
+       "label": "WHAT MISS CAROLINE SEES"
+      },
+      {
+       "type": "sign",
+       "label": "WHAT MAYCOMB KNOWS"
+      }
+     ]
+    },
+    {
+     "name": "Walk the Street: six places, six lines, one closing answer",
+     "folder": "Walk",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Finch porch"
+      },
+      {
+       "type": "sign",
+       "label": "Back yard"
+      },
+      {
+       "type": "sign",
+       "label": "Radley Place"
+      },
+      {
+       "type": "sign",
+       "label": "Schoolyard fence"
+      },
+      {
+       "type": "sign",
+       "label": "SEEN"
+      },
+      {
+       "type": "sign",
+       "label": "TOWN TALK"
+      },
+      {
+       "type": "sign",
+       "label": "INVENTION"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson3-writers-bench.html",
+   "title": "The Writer's Bench",
+   "short": "Bench",
+   "week": 1,
+   "lesson": 3,
+   "activities": [
+    {
+     "name": "Flash-Card Drill: twelve practice sentences",
+     "folder": "Drill",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "First person"
+      },
+      {
+       "type": "sign",
+       "label": "Third person"
+      },
+      {
+       "type": "sign",
+       "label": "Third person, all-knowing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-from-his-point-of-view.html",
+   "title": "From His Point of View",
+   "short": "Shoes",
+   "week": 1,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Before you step in: three situations sorted",
+     "folder": "Sort",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Trying to understand"
+      },
+      {
+       "type": "sign",
+       "label": "Just reacting"
+      }
+     ]
+    },
+    {
+     "name": "The Shoe Rack: four pairs stepped into",
+     "folder": "Shoes",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Miss Caroline"
+      },
+      {
+       "type": "sign",
+       "label": "Walter Cunningham"
+      },
+      {
+       "type": "sign",
+       "label": "Calpurnia"
+      },
+      {
+       "type": "sign",
+       "label": "Mr. Cunningham"
+      }
+     ]
+    },
+    {
+     "name": "The Justice Ledger: two rows and the costliest",
+     "folder": "Ledger",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Who did the right thing"
+      },
+      {
+       "type": "sign",
+       "label": "What it cost them"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson1-a-place-that-acts.html",
+   "title": "A Place That Acts",
+   "short": "Place",
+   "week": 2,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Two Front Porches: eight cards, two checks, one answer",
+     "folder": "Porches",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "MISS MAUDIE’S PORCH"
+      },
+      {
+       "type": "sign",
+       "label": "THE RADLEY PLACE"
+      },
+      {
+       "type": "sign",
+       "label": "DETAIL"
+      },
+      {
+       "type": "sign",
+       "label": "FEELING"
+      },
+      {
+       "type": "sign",
+       "label": "WHAT IT DOES TO PEOPLE"
+      }
+     ]
+    },
+    {
+     "name": "The Summer Scrapbook: pictures, captions, one answer",
+     "folder": "Summer",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "LAST DAY OF SCHOOL"
+      },
+      {
+       "type": "sign",
+       "label": "LATER THAT SUMMER"
+      },
+      {
+       "type": "picture",
+       "label": "A long bamboo fishing pole and a small silver dinner bell",
+       "img": "scrap-pole-and-bell",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "A pitcher of lemonade and three glasses on a sunny porch",
+       "img": "scrap-lemonade",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "A rocking chair on a flower-lined porch at twilight",
+       "img": "scrap-twilight-porch",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "An old car tire lies at the bottom of worn wooden steps",
+       "img": "scrap-tire",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "Two live oaks at the edge of a lot, roots pushing up through",
+       "img": "scrap-knot-hole",
+       "credit": "Illustrations made with AI."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson2-what-the-senses-catch.html",
+   "title": "What the Senses Catch",
+   "short": "Senses",
+   "week": 2,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "The Porch at Dusk: six stops, six details, one closing answer",
+     "folder": "Dusk",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Sight"
+      },
+      {
+       "type": "sign",
+       "label": "Sound"
+      },
+      {
+       "type": "sign",
+       "label": "Smell"
+      },
+      {
+       "type": "sign",
+       "label": "Touch"
+      }
+     ]
+    },
+    {
+     "name": "The Sense Map: six spots, two answers",
+     "folder": "Map",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "SLOW TIME"
+      },
+      {
+       "type": "sign",
+       "label": "SHORT SENTENCE"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson4-shown-or-invented.html",
+   "title": "Shown or Invented",
+   "short": "Invented",
+   "week": 2,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Back-Fence Accounts: nine notes tacked up",
+     "folder": "Fence",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Miss Stephanie’s tale"
+      },
+      {
+       "type": "sign",
+       "label": "The children’s play"
+      },
+      {
+       "type": "sign",
+       "label": "Miss Maudie’s word"
+      },
+      {
+       "type": "sign",
+       "label": "What Scout sees or hears"
+      }
+     ]
+    },
+    {
+     "name": "Weigh the accounts: three checks",
+     "folder": "Weigh",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Saw it"
+      },
+      {
+       "type": "sign",
+       "label": "Heard it from someone who saw"
+      },
+      {
+       "type": "sign",
+       "label": "Heard it from someone who heard"
+      }
+     ]
+    },
+    {
+     "name": "Justice Ledger: two rows and an answer",
+     "folder": "Ledger",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The person who paid"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson1-reasons-no-one-gives.html",
+   "title": "Reasons No One Gives",
+   "short": "Reasons",
+   "week": 3,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Small Things: five objects and the last question",
+     "folder": "Things",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Twine"
+      },
+      {
+       "type": "sign",
+       "label": "Soap figures"
+      },
+      {
+       "type": "sign",
+       "label": "Gum"
+      },
+      {
+       "type": "sign",
+       "label": "Medal"
+      },
+      {
+       "type": "sign",
+       "label": "Pocket watch"
+      },
+      {
+       "type": "picture",
+       "label": "Gum",
+       "img": "trunk-gum",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "Medal",
+       "img": "trunk-medal",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "Pocket watch",
+       "img": "trunk-watch",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "Soap figures",
+       "img": "trunk-soap-figures",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "The last compartment",
+       "img": "trunk-cement",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "Twine",
+       "img": "trunk-twine",
+       "credit": "Illustrations made with AI."
+      }
+     ]
+    },
+    {
+     "name": "The Morning After: five stops, five answers",
+     "folder": "Morning",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The Radley gate"
+      },
+      {
+       "type": "sign",
+       "label": "Miss Maudie’s lot"
+      },
+      {
+       "type": "sign",
+       "label": "The Finch front yard"
+      },
+      {
+       "type": "sign",
+       "label": "The corner tree"
+      },
+      {
+       "type": "sign",
+       "label": "The courthouse clock"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson2-a-characters-mirror.html",
+   "title": "A Character’s Mirror",
+   "short": "Mirror",
+   "week": 3,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Two Tables: seat the three pairs",
+     "folder": "Tables",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The big table"
+      },
+      {
+       "type": "sign",
+       "label": "The little table"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson4-what-doing-right-costs.html",
+   "title": "What Doing Right Costs",
+   "short": "Costs",
+   "week": 3,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "The Legal Pad: six cards sorted, costs paid",
+     "folder": "Pad",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "REASON"
+      },
+      {
+       "type": "sign",
+       "label": "COST"
+      },
+      {
+       "type": "sign",
+       "label": "WHO PAYS"
+      }
+     ]
+    },
+    {
+     "name": "Choose a Chapter: chapter, lens, three marked places",
+     "folder": "Lens",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "CHARACTER"
+      },
+      {
+       "type": "sign",
+       "label": "SETTING"
+      },
+      {
+       "type": "sign",
+       "label": "MORAL ARGUMENT"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson1-what-maycomb-admires.html",
+   "title": "What Maycomb Admires",
+   "short": "Admires",
+   "week": 4,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Scout's Tablet: pictures, captions, the street, thinks or learns",
+     "folder": "Tablet",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "At the start, Scout thinks"
+      },
+      {
+       "type": "sign",
+       "label": "By the end, Scout learns"
+      },
+      {
+       "type": "picture",
+       "label": "A child's fort by a porch, made of a tire, an orange crate",
+       "img": "tab-breastworks",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "A yard with a new house frame going up and a gardener",
+       "img": "tab-maudie-yard",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "an armchair with a newspaper and reading glasses on its arm",
+       "img": "tab-reading-chair",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "An empty street in winter, every front door shut",
+       "img": "tab-empty-street",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "Men play touch football on a dusty field while a man",
+       "img": "tab-football",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "Two children sit on a neighbor's front steps",
+       "img": "tab-steps",
+       "credit": "Illustrations made with AI."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson2-a-harder-courage.html",
+   "title": "A Harder Courage",
+   "short": "Courage",
+   "week": 4,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "The Price Tags: eight tags, four payers, one highest price",
+     "folder": "Tags",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "FREE"
+      },
+      {
+       "type": "sign",
+       "label": "A DIME"
+      },
+      {
+       "type": "sign",
+       "label": "AN EVENING"
+      },
+      {
+       "type": "sign",
+       "label": "A MONTH"
+      },
+      {
+       "type": "sign",
+       "label": "YOUR PEACE"
+      },
+      {
+       "type": "sign",
+       "label": "YOUR GOOD NAME"
+      },
+      {
+       "type": "sign",
+       "label": "COSTS LITTLE"
+      },
+      {
+       "type": "sign",
+       "label": "COSTS SOMETHING REAL"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson4-seeing-it-through.html",
+   "title": "Seeing It Through",
+   "short": "Through",
+   "week": 4,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "The Camellia Test: four acts, twelve petals",
+     "folder": "Test",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Begin anyway"
+      },
+      {
+       "type": "sign",
+       "label": "See it through, no matter what"
+      }
+     ]
+    },
+    {
+     "name": "The Justice Ledger: three rows",
+     "folder": "Ledger",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Mrs. Dubose"
+      },
+      {
+       "type": "sign",
+       "label": "Helen Robinson"
+      },
+      {
+       "type": "sign",
+       "label": "The First Purchase congregation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson1-what-a-name-is-worth.html",
+   "title": "What a Name Is Worth",
+   "short": "Name",
+   "week": 5,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "The Stereoscope: view cards in order, captions, calling cards, one answer",
+     "folder": "Views",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "HOW LONG ON THE LAND"
+      },
+      {
+       "type": "sign",
+       "label": "WHICH WEIGHS MORE?"
+      },
+      {
+       "type": "sign",
+       "label": "DOING THE BEST YOU CAN"
+      },
+      {
+       "type": "sign",
+       "label": "The chapters show it"
+      },
+      {
+       "type": "sign",
+       "label": "The chapters show otherwise"
+      },
+      {
+       "type": "picture",
+       "label": "A heavy suitcase sits on the floor of a front bedroom",
+       "img": "alb-suitcase",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "At night, a boy pushes a broom under an iron bed",
+       "img": "alb-broom",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "At night, a small boy carries a wooden office chair",
+       "img": "alb-chair-home",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "At night, one bare bulb on a long cord lights the door",
+       "img": "alb-jail-light",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "Men in their best suits stand talking under a live oak",
+       "img": "alb-churchyard",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "Seen from a doorway, women in summer dresses sit in a living",
+       "img": "alb-ladies",
+       "credit": "Illustrations made with AI."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson2-the-room-before-a-word.html",
+   "title": "The Room Before a Word",
+   "short": "Room",
+   "week": 5,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "The Courtroom: seven places, seven lines, one closing answer",
+     "folder": "Court",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "BENCH"
+      },
+      {
+       "type": "sign",
+       "label": "WITNESS CHAIR"
+      },
+      {
+       "type": "sign",
+       "label": "JURY BOX"
+      },
+      {
+       "type": "sign",
+       "label": "TABLES"
+      },
+      {
+       "type": "sign",
+       "label": "RAILING"
+      },
+      {
+       "type": "sign",
+       "label": "MAIN FLOOR"
+      },
+      {
+       "type": "sign",
+       "label": "BALCONY"
+      }
+     ]
+    },
+    {
+     "name": "The Reporter’s Pad: eight lines stamped, one answer",
+     "folder": "Pad",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "SAID IN COURT"
+      },
+      {
+       "type": "sign",
+       "label": "SOMEONE’S GUESS"
+      },
+      {
+       "type": "sign",
+       "label": "NOT YET ASKED"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson4-a-scene-in-scouts-voice.html",
+   "title": "A Scene in Scout’s Voice",
+   "short": "Voice",
+   "week": 5,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "The Embroidery Hoop: ten lines",
+     "folder": "Hoop",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Too grown-up"
+      },
+      {
+       "type": "sign",
+       "label": "Wrong time"
+      },
+      {
+       "type": "sign",
+       "label": "Plain words"
+      },
+      {
+       "type": "sign",
+       "label": "Small, exact details"
+      },
+      {
+       "type": "sign",
+       "label": "Sees more than she names"
+      }
+     ]
+    },
+    {
+     "name": "The Justice Ledger: two rows",
+     "folder": "Ledger",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Mr. Underwood"
+      },
+      {
+       "type": "sign",
+       "label": "Reverend Sykes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson1-two-accounts.html",
+   "title": "Two Accounts",
+   "short": "Accounts",
+   "week": 6,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "The Long Afternoon: five pictures, five captions, one retell",
+     "folder": "Witness",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "HECK TATE"
+      },
+      {
+       "type": "sign",
+       "label": "BOB EWELL"
+      },
+      {
+       "type": "sign",
+       "label": "DEFENSE WITNESS"
+      },
+      {
+       "type": "picture",
+       "label": "A Bible on a clerk's table in an old courtroom",
+       "img": "aft-clerk-bible",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "A county courthouse with a clock tower on a hot afternoon",
+       "img": "aft-courthouse-clock",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "A long wooden balcony bench with a hat and a paper fan",
+       "img": "aft-recess-balcony",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "Globe lamps lit under a high courtroom ceiling as the window",
+       "img": "aft-lights-on",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "Two children seen from behind, sitting under a great live",
+       "img": "aft-live-oak",
+       "credit": "Illustrations made with AI."
+      }
+     ]
+    },
+    {
+     "name": "Two Accounts: six cards sorted, one fact weighed, one answer on Atticus's questions",
+     "folder": "Sort",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "MAYELLA’S ACCOUNT"
+      },
+      {
+       "type": "sign",
+       "label": "TOM’S ACCOUNT"
+      },
+      {
+       "type": "sign",
+       "label": "BOTH SAY"
+      },
+      {
+       "type": "sign",
+       "label": "WHICH SIDE"
+      },
+      {
+       "type": "sign",
+       "label": "NO DOCTOR"
+      },
+      {
+       "type": "sign",
+       "label": "TOM’S LEFT ARM"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson2-a-plain-case.html",
+   "title": "A Plain Case, Plainly Made",
+   "short": "Plain Case",
+   "week": 6,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Check-in: what wins me over",
+     "folder": "Appeals",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Strong reasons"
+      },
+      {
+       "type": "sign",
+       "label": "A speaker you trust"
+      },
+      {
+       "type": "sign",
+       "label": "A story that moves you"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson1-a-lawyers-child.html",
+   "title": "A Lawyer’s Child",
+   "short": "Lawyers Child",
+   "week": 7,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "The Balcony Rail: seven cards in order, two lines read, one answer",
+     "folder": "Rail",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "AFTERNOON"
+      },
+      {
+       "type": "sign",
+       "label": "SUPPER"
+      },
+      {
+       "type": "sign",
+       "label": "EIGHT"
+      },
+      {
+       "type": "sign",
+       "label": "ELEVEN"
+      },
+      {
+       "type": "sign",
+       "label": "LATE"
+      }
+     ]
+    },
+    {
+     "name": "The Kitchen the Next Morning: seven stops, six choices, six lines, the close",
+     "folder": "Kitchen",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Atticus’s breakfast plate"
+      },
+      {
+       "type": "sign",
+       "label": "A basket of rolls"
+      },
+      {
+       "type": "sign",
+       "label": "The loaded kitchen table"
+      },
+      {
+       "type": "sign",
+       "label": "A bowl of scuppernongs"
+      },
+      {
+       "type": "sign",
+       "label": "A jar of pickled pigs’ knuckles"
+      },
+      {
+       "type": "sign",
+       "label": "The back door and steps"
+      },
+      {
+       "type": "sign",
+       "label": "Atticus’s empty chair"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson2-twelve-reasonable-men.html",
+   "title": "Twelve Reasonable Men",
+   "short": "Twelve Men",
+   "week": 7,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "The Two Rooms: place six pictures and caption them",
+     "folder": "Rooms",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "DINING ROOM"
+      },
+      {
+       "type": "sign",
+       "label": "SWINGING DOOR"
+      },
+      {
+       "type": "sign",
+       "label": "KITCHEN"
+      },
+      {
+       "type": "picture",
+       "label": "A girl in a pink dress, seen from behind, carefully carries",
+       "img": "rooms-cookie-tray",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "A man’s grey felt hat lies on a bare kitchen table near",
+       "img": "rooms-hat-table",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "A silver tray on a lace tablecloth holds a tall molded",
+       "img": "rooms-tea-tray",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "A starched white apron lies folded over the back of a plain",
+       "img": "rooms-apron-chair",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "An old silver coffee pitcher stands at the end of a set",
+       "img": "rooms-coffee-pitcher",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "Women in pastel dresses and small hats sit in a circle",
+       "img": "rooms-ladies-hats",
+       "credit": "Illustrations made with AI."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson4-who-pays.html",
+   "title": "Who Pays",
+   "short": "Who Pays",
+   "week": 7,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Shown or implied?",
+     "folder": "Bill",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "On the page"
+      },
+      {
+       "type": "sign",
+       "label": "Between the lines"
+      }
+     ]
+    },
+    {
+     "name": "Strike or Keep: six lines stamped, one answer",
+     "folder": "Strike",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Fair"
+      },
+      {
+       "type": "sign",
+       "label": "Off the point"
+      },
+      {
+       "type": "sign",
+       "label": "Not true"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson1-what-the-town-says.html",
+   "title": "What the Town Says",
+   "short": "Town",
+   "week": 8,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Miss Gates's Classroom: five stops",
+     "folder": "Stops",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Current-events table"
+      },
+      {
+       "type": "sign",
+       "label": "Corner desk"
+      },
+      {
+       "type": "sign",
+       "label": "Blackboard"
+      },
+      {
+       "type": "sign",
+       "label": "Window"
+      },
+      {
+       "type": "sign",
+       "label": "Scout’s desk"
+      }
+     ]
+    },
+    {
+     "name": "The Current Events Board: pairs, the gap, the check",
+     "folder": "Board",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "SAID ALOUD"
+      },
+      {
+       "type": "sign",
+       "label": "DONE OR MEANT"
+      },
+      {
+       "type": "sign",
+       "label": "CLASSROOM"
+      },
+      {
+       "type": "sign",
+       "label": "COURTHOUSE STEPS"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson2-ordinary-days.html",
+   "title": "Ordinary Days",
+   "short": "Days",
+   "week": 8,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "The Pageant Program: pictures, captions, four rulings, one reason",
+     "folder": "Pageant",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "SETTLED"
+      },
+      {
+       "type": "sign",
+       "label": "NOT SETTLED"
+      },
+      {
+       "type": "picture",
+       "label": "A big house at night with one lit window and a screen door",
+       "img": "order-judge-porch",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "A cellar door open, with parlor furniture piled inside",
+       "img": "order-barber-cellar",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "A country store with a closed sign in the door",
+       "img": "order-store-closed",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "A homemade ham-shaped costume on an armchair",
+       "img": "order-ham-costume",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "A school hallway set up with Halloween booths",
+       "img": "order-auditorium-booths",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "A shop window sticker half peeled off",
+       "img": "order-nra-sticker",
+       "credit": "Illustrations made with AI."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson4-what-conscience-asks.html",
+   "title": "What Conscience Asks",
+   "short": "Conscience",
+   "week": 8,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "The Short Way Home: eight people placed",
+     "folder": "Way",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "THE SHORT WAY"
+      },
+      {
+       "type": "sign",
+       "label": "THE LONG WAY ROUND"
+      }
+     ]
+    },
+    {
+     "name": "Grounded or Beyond: eight statements",
+     "folder": "Ruling",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "GROUNDED"
+      },
+      {
+       "type": "sign",
+       "label": "BEYOND"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w9-lesson1-where-the-story-ends.html",
+   "title": "Where the Story Ends",
+   "short": "Ends",
+   "week": 9,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "The Two Pockets: whose reason, what kind, which is stronger",
+     "folder": "Pockets",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "ATTICUS"
+      },
+      {
+       "type": "sign",
+       "label": "MR. TATE"
+      },
+      {
+       "type": "sign",
+       "label": "A PRINCIPLE"
+      },
+      {
+       "type": "sign",
+       "label": "THE FACTS"
+      },
+      {
+       "type": "sign",
+       "label": "WHAT WILL HAPPEN"
+      },
+      {
+       "type": "sign",
+       "label": "WHO DECIDES"
+      }
+     ]
+    },
+    {
+     "name": "The Last Night in Order",
+     "folder": "Night pictures",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "A dim hallway at night with a half-open bedroom door",
+       "img": "ord-hall-door",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "A lamp glowing beside a bed at night, a closed book",
+       "img": "ord-lamp-book",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "A lamplit front porch at night, a swing in the light",
+       "img": "ord-porch-shadow",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "A man's felt hat left lying on a porch swing in lamplight",
+       "img": "ord-hat-on-swing",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "A quiet street at night seen from a porch, houses in a row",
+       "img": "ord-street-view",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "A street light on a corner at night, with fine rain shining",
+       "img": "ord-corner-light",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "label": "The closed brown front door of an old dark house, a long",
+       "img": "ord-brown-door",
+       "credit": "Illustrations made with AI."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w9-lesson2-in-anothers-shoes.html",
+   "title": "In Another’s Shoes",
+   "short": "Shoes",
+   "week": 9,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "From the Radley Porch: six places, six sentences, one closing sentence",
+     "folder": "Porch",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The sidewalk toward town"
+      },
+      {
+       "type": "sign",
+       "label": "The street light on the corner"
+      },
+      {
+       "type": "sign",
+       "label": "In front of Mrs. Dubose’s"
+      },
+      {
+       "type": "sign",
+       "label": "The oak at the edge of the lot"
+      },
+      {
+       "type": "sign",
+       "label": "The Radley front gate"
+      }
+     ]
+    },
+    {
+     "name": "The Two Mason Jars: ten slips sorted",
+     "folder": "Jars",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "WHAT JUSTICE COST"
+      },
+      {
+       "type": "sign",
+       "label": "WHAT IT GAVE"
+      },
+      {
+       "type": "sign",
+       "label": "NOT TRUE TO THE BOOK"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w9-lesson4-the-last-word.html",
+   "title": "The Last Word",
+   "short": "Last Word",
+   "week": 9,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "The Final Read-Through: every lens run, every row lit",
+     "folder": "Proof",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Comma splices"
+      },
+      {
+       "type": "sign",
+       "label": "Run-ons"
+      },
+      {
+       "type": "sign",
+       "label": "Agreement"
+      },
+      {
+       "type": "sign",
+       "label": "Apostrophes"
+      },
+      {
+       "type": "sign",
+       "label": "Capitals and end marks"
+      },
+      {
+       "type": "sign",
+       "label": "Citations"
+      }
+     ]
+    },
+    {
+     "name": "The Lectern Sheet: passage chosen, marked and practised",
+     "folder": "Lectern",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "SHEET UP"
+      },
+      {
+       "type": "sign",
+       "label": "SHEET OVER"
+      },
+      {
+       "type": "sign",
+       "label": "NO SHEET"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
