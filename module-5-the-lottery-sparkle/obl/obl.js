@@ -445,7 +445,7 @@
   function units(){
     var U = [];
     function add(id, el, label, done, tab){ U.push({ i: U.length, id: id, el: el, label: short(label, 72), done: !!done, tab: tab !== undefined ? tab : tabOf(el) }); }
-    NAV.ids.forEach(function(t){ add('tab:' + t, null, wd('unit', 'Open this tab'), NAV.seen(t), t); });
+    /* opening a tab is not progress (her ruling 2026-12-08): only work done in the tab counts */
     $$('[data-obl-part]').forEach(function(el, i){
       var id = partId(el, i), rule = el.dataset.oblDone || '', done;
       var tas = $$('textarea, input[type="text"]', el).filter(function(x){ return !ours(x); }), cbs = $$('input[type="checkbox"]', el);
