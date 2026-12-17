@@ -2072,7 +2072,7 @@ He gain&rsquo;d from Heaven (&rsquo;twas all he wish&rsquo;d) a friend.</div>
 </div>
 
 </div>
-<script type="application/json" id="page-config">{"week": 6, "weekKey": "ela8-m1-w6", "lesson": 3, "lessons": [{"n": 1, "title": "Everything She Says", "href": "w6-lesson1-everything-she-says.html", "expect": 3}, {"n": 2, "title": "Eight for Dinner", "href": "w6-lesson2-eight-for-dinner.html", "expect": 7}, {"n": 3, "title": "The Writer's Bench", "href": "w6-lesson3-writers-bench.html", "expect": 2}, {"n": 4, "title": "The Same Word", "href": "w6-lesson4-the-same-word.html", "expect": 9}], "book": "Emma", "vocab": ["constancy", "secluded", "glibly", "remiss", "insufferable", "guileless", "penury", "reverie", "urbanity", "vindicated"], "gloss": ["annals", "bounty", "disdainful", "gem", "grandeur", "heraldry", "homely", "ignoble-strife", "inevitable-hour", "madding", "misery", "mock", "obscure", "pomp", "ray-serene", "recompense", "sequester-d", "tenor", "unfathom-d", "vale", "waste"], "logTitle": "8TH GRADE ELA · EMMA · WEEK 6 · THE WRITER'S BENCH"}</script>
+<script type="application/json" id="page-config">{"week": 6, "weekKey": "ela8-m1-w6", "lesson": 3, "lessons": [{"n": 1, "title": "Everything She Says", "href": "w6-lesson1-everything-she-says.html", "expect": 2}, {"n": 2, "title": "Eight for Dinner", "href": "w6-lesson2-eight-for-dinner.html", "expect": 6}, {"n": 3, "title": "The Writer's Bench", "href": "w6-lesson3-writers-bench.html", "expect": 2}, {"n": 4, "title": "The Same Word", "href": "w6-lesson4-the-same-word.html", "expect": 6}], "book": "Emma", "vocab": ["constancy", "secluded", "glibly", "remiss", "insufferable", "guileless", "penury", "reverie", "urbanity", "vindicated"], "gloss": ["annals", "bounty", "disdainful", "gem", "grandeur", "heraldry", "homely", "ignoble-strife", "inevitable-hour", "madding", "misery", "mock", "obscure", "pomp", "ray-serene", "recompense", "sequester-d", "tenor", "unfathom-d", "vale", "waste"], "logTitle": "8TH GRADE ELA · EMMA · WEEK 6 · THE WRITER'S BENCH"}</script>
 <script>
 (function () {
     "use strict";
@@ -3306,7 +3306,9 @@ document.querySelectorAll('.rv').forEach(function(rv){
   });
   if (STORE.get('rv-' + rv.id)) show(false);
   var sp = rv.querySelector('.rv-say');
-  if (sp && 'speechSynthesis' in window) sp.addEventListener('click', function(){ var u = new SpeechSynthesisUtterance(rv.dataset.say); u.rate = .8; speechSynthesis.cancel(); speechSynthesis.speak(u); });
+  var dc = (rv.id === 'dictRv' && LA.dict && LA.dict.audio) ? new Audio(LA.dict.audio) : null;
+  if (sp && dc) sp.addEventListener('click', function(){ dc.currentTime = 0; dc.play(); });
+  else if (sp && 'speechSynthesis' in window) sp.addEventListener('click', function(){ var u = new SpeechSynthesisUtterance(rv.dataset.say); u.rate = .8; speechSynthesis.cancel(); speechSynthesis.speak(u); });
   else if (sp) sp.hidden = true;
 });
 
