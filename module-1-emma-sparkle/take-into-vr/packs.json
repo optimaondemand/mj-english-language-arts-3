@@ -1,0 +1,886 @@
+{
+ "module": "Emma",
+ "lessons": [
+  {
+   "page": "w1-lesson1-the-greatest-amusement-in-the-world.html",
+   "title": "The Greatest Amusement in the World",
+   "week": 1,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "The Likeness",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "characterization"
+      }
+     ]
+    },
+    {
+     "name": "The Album of Likenesses",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art1",
+       "label": "Picture A",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "art3",
+       "label": "Picture C",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "art4",
+       "label": "Picture D",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "art5",
+       "label": "Picture E",
+       "credit": "Illustrations made with AI."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson2-an-evening-at-hartfield.html",
+   "title": "An Evening at Hartfield",
+   "week": 1,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "The Borrowed Voice",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "free indirect style"
+      }
+     ]
+    },
+    {
+     "name": "An Evening at Hartfield",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The Note on the Desk"
+      },
+      {
+       "type": "sign",
+       "label": "The Card-Table"
+      },
+      {
+       "type": "sign",
+       "label": "The Fireside"
+      },
+      {
+       "type": "sign",
+       "label": "The Sofa"
+      },
+      {
+       "type": "sign",
+       "label": "The Supper-Table"
+      },
+      {
+       "type": "sign",
+       "label": "The Door"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson1-three-miles-for-walnuts.html",
+   "title": "Three Miles for Walnuts",
+   "week": 2,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Dialogue",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "dialogue"
+      }
+     ]
+    },
+    {
+     "name": "The Walnut Dish",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art2",
+       "label": "A boy sings in a parlor while a young woman listens from a sofa.",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "art4",
+       "label": "A young man reads aloud by candlelight to three women at a table.",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "art1",
+       "label": "A young man stands at a farmhouse door at dusk, holding out his hat.",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "art3",
+       "label": "Eight cows stand behind a field gate. A young woman reaches toward them.",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "art5",
+       "label": "Two people talk on a country road. A third person stands by herself, nearer to us.",
+       "credit": "Illustrations made with AI."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson2-exactly-so.html",
+   "title": "Exactly So",
+   "week": 2,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Hasty Generalization",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "hasty generalization"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson1-the-broken-boot-lace.html",
+   "title": "The Broken Boot-Lace",
+   "week": 3,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "One Door, Three Ways",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "tone"
+      }
+     ]
+    },
+    {
+     "name": "The Bell-Board",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art5",
+       "label": "A man leans forward, speaking angrily. An old man in a shawl sits across from him. A third man is on his feet.",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "art3",
+       "label": "A tall man and a young woman face each other, with a baby.",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "art1",
+       "label": "A young woman stoops in a lane and throws something. Two people walk ahead of her.",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "art4",
+       "label": "Four people by a fire. Two sit in low chairs and two stand behind.",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "art2",
+       "label": "Two young women look back at a poor cottage. A child stands at the door holding something.",
+       "credit": "Illustrations made with AI."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson2-the-carriages-in-the-snow.html",
+   "title": "The Carriages in the Snow",
+   "week": 3,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "The Tail under the Tablecloth",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "dramatic irony"
+      }
+     ]
+    },
+    {
+     "name": "The Carriages in the Snow",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The Drawing-Room Window"
+      },
+      {
+       "type": "sign",
+       "label": "The Sofa, Through the Window"
+      },
+      {
+       "type": "sign",
+       "label": "The Front Door"
+      },
+      {
+       "type": "sign",
+       "label": "The Footprints"
+      },
+      {
+       "type": "sign",
+       "label": "Mr. Woodhouse’s Carriage"
+      },
+      {
+       "type": "sign",
+       "label": "The Second Carriage"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson4-who-misread-whom.html",
+   "title": "Who Misread Whom?",
+   "week": 3,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Welcome to the Drive",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "tone shift"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson1-the-letter-from-jane.html",
+   "title": "The Letter from Jane",
+   "week": 4,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Across the Lines",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "paraphrase"
+      }
+     ]
+    },
+    {
+     "name": "Miss Bates’s Room",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The Warmest Corner"
+      },
+      {
+       "type": "sign",
+       "label": "The Visitor’s Chair"
+      },
+      {
+       "type": "sign",
+       "label": "The Fireside"
+      },
+      {
+       "type": "sign",
+       "label": "The Door to the Stairs"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson2-a-piece-of-news.html",
+   "title": "A Piece of News",
+   "week": 4,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "What Can You Point To?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "inference"
+      }
+     ]
+    },
+    {
+     "name": "The Drawers at Ford’s",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art3",
+       "label": "A bareheaded man stands in the rain beside a girl outside a lit shop.",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "art1",
+       "label": "A brother and sister have just come in out of the rain.",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "art4",
+       "label": "At Hartfield. The tall man is Mr. Knightley. Emma is in the pale dress with the green sash.",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "art2",
+       "label": "In the shop, a young woman in a dark cape stands and holds out one hand, open, with the palm up.",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "art5",
+       "label": "Mr. Elton is back in Highbury. He is walking past the school.",
+       "credit": "Illustrations made with AI."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson4-the-case-against-jane-fairfax.html",
+   "title": "The Case Against Jane Fairfax",
+   "week": 4,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "How People Talk",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "voice"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson1-merely-to-have-his-hair-cut.html",
+   "title": "Merely to Have His Hair Cut",
+   "week": 5,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Satire",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "satire"
+      }
+     ]
+    },
+    {
+     "name": "The Print-Seller’s Window",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "t5",
+       "label": "A grand pianoforte stands in a fine drawing-room with several things on its lid.",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "t2",
+       "label": "A tall painted folding-screen stands behind an empty armchair in a dining-room.",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "t1",
+       "label": "A young man holds up a hand mirror and smiles while a barber trims his hair.",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "t4",
+       "label": "A young woman serves cake to two old ladies. An old man bends his head beside her.",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "t3",
+       "label": "A young woman stands by a fire with a letter. A man and a woman on a sofa look at her.",
+       "credit": "Illustrations made with AI."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson2-a-random-guess.html",
+   "title": "A Random Guess",
+   "week": 5,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Subtext",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "subtext"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson4-why-are-you-always-so-right.html",
+   "title": "Why Are You Always So Right?",
+   "week": 5,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Mouse or Bear?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "exaggeration"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson1-everything-she-says.html",
+   "title": "Everything She Says",
+   "week": 6,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Does She Mean It?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "verbal irony"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson2-eight-for-dinner.html",
+   "title": "Eight for Dinner",
+   "week": 6,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "From Like to Is",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "simile"
+      },
+      {
+       "type": "sign",
+       "label": "metaphor"
+      }
+     ]
+    },
+    {
+     "name": "Eight for Dinner",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The List of Guests"
+      },
+      {
+       "type": "sign",
+       "label": "The Wet Window"
+      },
+      {
+       "type": "sign",
+       "label": "The Fireside"
+      },
+      {
+       "type": "sign",
+       "label": "The Sofa"
+      },
+      {
+       "type": "sign",
+       "label": "The Round Table"
+      },
+      {
+       "type": "sign",
+       "label": "The Dinner Table"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson4-the-same-word.html",
+   "title": "The Same Word",
+   "week": 6,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "A Jeweler’s Trick",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "foil"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson1-the-ball-at-the-crown.html",
+   "title": "The Ball at the Crown",
+   "week": 7,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "The Days at the Door",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "personification"
+      }
+     ]
+    },
+    {
+     "name": "The Painted Fan",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art4",
+       "label": "A girl in white with a rose sash leaps between two lines of dancers, laughing, with both slippers off the floor.",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "art2",
+       "label": "A girl in white with a rose sash sits on a gilt chair with her head bent and her hands in her lap.",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "art3",
+       "label": "A tall man in a dark coat leads a girl in white by the hand past a gilt chair with a rose shawl lying on it.",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "art5",
+       "label": "A young woman in white sits on a green sofa at the left with a shawl over her arm and a small closed fan in her lap.",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "art1",
+       "label": "Before the guests arrive, in a ballroom with a fire at one side.",
+       "credit": "Illustrations made with AI."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson2-the-box-of-letters.html",
+   "title": "The Box of Letters",
+   "week": 7,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "One Letter’s Difference",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "wordplay"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson4-behind-the-curtain.html",
+   "title": "Behind the Curtain",
+   "week": 7,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "A Basket and a Crown",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "symbol"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson1-only-three-at-once.html",
+   "title": "Only Three at Once",
+   "week": 8,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Mentors",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "archetype"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson2-the-most-unaccountable-business.html",
+   "title": "The Most Unaccountable Business",
+   "week": 8,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Held to the Light",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art2",
+       "label": "A large new pianoforte fills a tiny room.",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "art3",
+       "label": "A young man at a table works on a pair of spectacles.",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "art1",
+       "label": "A young man stands by a fireplace at a party while a lady with a fan speaks to him.",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "art4",
+       "label": "A young woman hurries along a wet street in the rain, holding something small and flat to her chest.",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "art5",
+       "label": "Ivory letters lie in a row on a table. A hand is pushing them away.",
+       "credit": "Illustrations made with AI."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson4-with-the-speed-of-an-arrow.html",
+   "title": "With the Speed of an Arrow",
+   "week": 8,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Welcome",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "climax"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w9-lesson1-if-i-loved-you-less.html",
+   "title": "If I Loved You Less",
+   "week": 9,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "A Basket of Silks",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "resolution"
+      }
+     ]
+    },
+    {
+     "name": "The Shrubbery After Rain",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The Wet Bench"
+      },
+      {
+       "type": "sign",
+       "label": "The Sundial"
+      },
+      {
+       "type": "sign",
+       "label": "The Door of the House"
+      },
+      {
+       "type": "sign",
+       "label": "The Rose Arch"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w9-lesson2-the-child-of-good-fortune.html",
+   "title": "The Child of Good Fortune",
+   "week": 9,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Four Locked Boxes",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "theme"
+      }
+     ]
+    },
+    {
+     "name": "The Second Look",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art5",
+       "label": "A dark library, and a desk with its lid open.",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "art3",
+       "label": "A hot white road at midsummer, and a great house far off.",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "art4",
+       "label": "A picnic on a hilltop above a wide valley.",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "art2",
+       "label": "Frank has come to say goodbye at Hartfield.",
+       "credit": "Illustrations made with AI."
+      },
+      {
+       "type": "picture",
+       "img": "art1",
+       "label": "Three people face an inn; a young man faces the brick house across the street.",
+       "credit": "Illustrations made with AI."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w9-lesson4-one-answer.html",
+   "title": "One Answer",
+   "week": 9,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "The Last Stone",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "thesis"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w9-lesson5-the-world-behind-the-book.html",
+   "title": "The World Behind the Book",
+   "week": 9,
+   "lesson": 5,
+   "activities": [
+    {
+     "name": "The First Page",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "primary source"
+      },
+      {
+       "type": "sign",
+       "label": "secondary source"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w10-lesson1-the-empty-frame.html",
+   "title": "The Empty Frame",
+   "week": 10,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "The Long Gallery",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "A Guess"
+      },
+      {
+       "type": "sign",
+       "label": "A Letter"
+      },
+      {
+       "type": "sign",
+       "label": "A Dislike"
+      },
+      {
+       "type": "sign",
+       "label": "A Hill"
+      },
+      {
+       "type": "sign",
+       "label": "An Arrow"
+      },
+      {
+       "type": "sign",
+       "label": "A Wish"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
