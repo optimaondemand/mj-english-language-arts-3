@@ -1,0 +1,96 @@
+{
+ "module": "When I Heard the Learn'd Astronomer",
+ "lessons": [
+  {
+   "page": "w1-lesson1-in-perfect-silence.html",
+   "title": "In Perfect Silence",
+   "week": 1,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Side by Side",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "juxtaposition"
+      }
+     ]
+    },
+    {
+     "name": "The Lecture-Room",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art1",
+       "label": "A packed lecture hall in the 1860s, lit by gas lamps.",
+       "credit": "AI-generated picture."
+      }
+     ]
+    },
+    {
+     "name": "The Walk Out",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The Lectern"
+      },
+      {
+       "type": "sign",
+       "label": "The Star Chart"
+      },
+      {
+       "type": "sign",
+       "label": "The Blackboard"
+      },
+      {
+       "type": "sign",
+       "label": "Your Bench"
+      },
+      {
+       "type": "sign",
+       "label": "The Door"
+      },
+      {
+       "type": "sign",
+       "label": "The Lawn"
+      },
+      {
+       "type": "sign",
+       "label": "The Open Sky"
+      }
+     ]
+    },
+    {
+     "name": "From the Lawn",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art2",
+       "label": "A lyceum building at night seen from the lawn.",
+       "credit": "AI-generated picture."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-say-the-contrast-then-look-up.html",
+   "title": "Say the Contrast, Then Look Up",
+   "week": 1,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Take It Into VR",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "a3",
+       "label": "A field at night: a place to look up.",
+       "credit": "AI-generated picture."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "version": 1,
+ "module": "When I Heard the Learn'd Astronomer",
+ "made": "2026-12-17",
+ "lessons": [
+  {
+   "page": "w1-lesson1-in-perfect-silence.html",
+   "week": 1,
+   "lesson": 1,
+   "title": "In Perfect Silence",
+   "folder": "Week 1/Lesson 1 - In Perfect Silence",
+   "combined": {
+    "path": "Week 1/Lesson 1 - In Perfect Silence/Lesson 1 - all cards.pdf",
+    "bytes": 391474
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 1 - In Perfect Silence/Side by Side/01 - Sign - juxtaposition.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - In Perfect Silence/Side by Side/01 - Sign - juxtaposition.jpg",
+     "activity": "Side by Side",
+     "label": "juxtaposition",
+     "bytes": 18495
+    },
+    {
+     "path": "Week 1/Lesson 1 - In Perfect Silence/The Lecture-Room/01 - A packed lecture hall.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - In Perfect Silence/The Lecture-Room/01 - A packed lecture hall.jpg",
+     "activity": "The Lecture-Room",
+     "label": "A packed lecture hall in the 1860s, lit by gas lamps.",
+     "bytes": 189519
+    },
+    {
+     "path": "Week 1/Lesson 1 - In Perfect Silence/The Walk Out/01 - Sign - The Lectern.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - In Perfect Silence/The Walk Out/01 - Sign - The Lectern.jpg",
+     "activity": "The Walk Out",
+     "label": "The Lectern",
+     "bytes": 16793
+    },
+    {
+     "path": "Week 1/Lesson 1 - In Perfect Silence/The Walk Out/02 - Sign - The Star Chart.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - In Perfect Silence/The Walk Out/02 - Sign - The Star Chart.jpg",
+     "activity": "The Walk Out",
+     "label": "The Star Chart",
+     "bytes": 17247
+    },
+    {
+     "path": "Week 1/Lesson 1 - In Perfect Silence/The Walk Out/03 - Sign - The Blackboard.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - In Perfect Silence/The Walk Out/03 - Sign - The Blackboard.jpg",
+     "activity": "The Walk Out",
+     "label": "The Blackboard",
+     "bytes": 17766
+    },
+    {
+     "path": "Week 1/Lesson 1 - In Perfect Silence/The Walk Out/04 - Sign - Your Bench.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - In Perfect Silence/The Walk Out/04 - Sign - Your Bench.jpg",
+     "activity": "The Walk Out",
+     "label": "Your Bench",
+     "bytes": 17995
+    },
+    {
+     "path": "Week 1/Lesson 1 - In Perfect Silence/The Walk Out/05 - Sign - The Door.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - In Perfect Silence/The Walk Out/05 - Sign - The Door.jpg",
+     "activity": "The Walk Out",
+     "label": "The Door",
+     "bytes": 16818
+    },
+    {
+     "path": "Week 1/Lesson 1 - In Perfect Silence/The Walk Out/06 - Sign - The Lawn.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - In Perfect Silence/The Walk Out/06 - Sign - The Lawn.jpg",
+     "activity": "The Walk Out",
+     "label": "The Lawn",
+     "bytes": 17000
+    },
+    {
+     "path": "Week 1/Lesson 1 - In Perfect Silence/The Walk Out/07 - Sign - The Open Sky.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - In Perfect Silence/The Walk Out/07 - Sign - The Open Sky.jpg",
+     "activity": "The Walk Out",
+     "label": "The Open Sky",
+     "bytes": 17760
+    },
+    {
+     "path": "Week 1/Lesson 1 - In Perfect Silence/From the Lawn/01 - A lyceum building at nig.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - In Perfect Silence/From the Lawn/01 - A lyceum building at nig.jpg",
+     "activity": "From the Lawn",
+     "label": "A lyceum building at night seen from the lawn.",
+     "bytes": 212345
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-say-the-contrast-then-look-up.html",
+   "week": 1,
+   "lesson": 4,
+   "title": "Say the Contrast, Then Look Up",
+   "folder": "Week 1/Lesson 4 - Say the Contrast, Then Look Up",
+   "combined": {
+    "path": "Week 1/Lesson 4 - Say the Contrast, Then Look Up/Lesson 4 - all cards.pdf",
+    "bytes": 173588
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 4 - Say the Contrast, Then Look Up/Take It Into/01 - A field at ni.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4 - Say the Contrast, Then Look Up/Take It Into/01 - A field at ni.jpg",
+     "activity": "Take It Into VR",
+     "label": "A field at night: a place to look up.",
+     "bytes": 173588
+    }
+   ]
+  }
+ ]
+}
