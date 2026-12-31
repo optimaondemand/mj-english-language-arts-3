@@ -1401,7 +1401,7 @@ body.msr-focus-on { overflow: hidden; }
 <div class="tabs tab-bar" id="tabBar">
   <button class="tab tab-btn active" data-tab="warmup" onclick="switchTab('warmup')">🌅 Warm-Up</button>
   <button class="tab tab-btn" data-tab="reading" onclick="switchTab('reading')">📖 Reread</button>
-  <button class="tab tab-btn" data-tab="walk" onclick="switchTab('walk')">🚶 Walk the Square</button>
+  <button class="tab tab-btn" data-tab="walk" onclick="switchTab('walk')">📰 Keep the Secret</button>
   <button class="tab tab-btn" data-tab="submit" data-gather="1" onclick="switchTab('submit')">📬 Respond</button>
 </div>
 
@@ -1672,91 +1672,37 @@ We wear the mask.</div>
   </div>
 
   <div class="next tab-next-wrap">
-    <p class="tab-transition-voice">You have sorted what the story says. Now walk it.</p>
-    <button class="tab-next-btn" onclick="switchTab('walk')" data-go="walk">Continue to 🚶 Walk the Square →</button>
+    <p class="tab-transition-voice">You have sorted what the story says. Now keep a secret of your own.</p>
+    <button class="tab-next-btn" onclick="switchTab('walk')" data-go="walk">Continue to 📰 Keep the Secret →</button>
   </div>
 </div>
 
-<!-- ════════════ TAB 3: WALK THE SQUARE ════════════ -->
-<div class="panel tab-panel" id="tab-walk" data-gather-title="Walk the Square">
-  <div class="activity bl-org" data-scene="field">
-    <div class="activity-head"><div class="activity-num">1</div><div><div class="activity-title">🚶 Walk the Square</div></div></div>
+<!-- ════════════ TAB 3: KEEP THE SECRET ════════════ -->
+<div class="panel tab-panel" id="tab-walk" data-gather-title="Keep the Secret">
+  <!-- Optima Spatial 3D room: g8-ela-q3-w24-keep-the-secret (Keep the Secret) -->
+  <div class="optima-3d-intro" style="max-width:1200px;margin:28px auto 10px;font-size:17px;line-height:1.5">
+    <p style="margin:0 0 8px">&#128240; <strong>3D activity: Keep the Secret.</strong> You are an elder in a small town, and a newspaper reporter is coming on the one day nobody will explain. Dress the square, place your neighbors, and choose her way through. Send her home with a good story and one or two hints. Three hints, and she stays to find out. Turn your sound on. You will hear what to do.</p>
+    <p style="margin:0"><strong>When you finish, take a screenshot: click the &#9776; button at the top of the room, then click Save a screenshot. Turn it in.</strong></p>
+  </div>
+  <div class="optima-3d" style="max-width:1200px;margin:0 auto 28px;border-radius:14px;overflow:hidden;background:#0e1b41;font-family:system-ui,sans-serif">
+    <div style="aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;color:#fff;padding:20px;text-align:center">
+      <div style="font-size:22px;font-weight:700">&#128240; Keep the Secret</div>
+      <button type="button" onclick="var b=this.closest('.optima-3d');b.innerHTML='<iframe src=&quot;https://optimaondemand.github.io/optima-spatial/app/?world=g8-ela-q3-w24-keep-the-secret&amp;lesson=5.01.02#k=pilot-1bffa4e8d433&quot; title=&quot;Keep the Secret &#8212; 3D room&quot; width=&quot;100%&quot; height=&quot;640&quot; style=&quot;border:0;border-radius:12px;max-width:1200px&quot; allow=&quot;fullscreen; clipboard-write; autoplay&quot; allowfullscreen></iframe>';var i=b.querySelector('iframe');i.style.height='auto';i.style.aspectRatio='16/9';" style="font-size:18px;font-weight:700;padding:12px 26px;border:0;border-radius:999px;background:#f17422;color:#fff;cursor:pointer">&#9654; Start the 3D activity</button>
+      <a href="https://optimaondemand.github.io/optima-spatial/app/?world=g8-ela-q3-w24-keep-the-secret&amp;lesson=5.01.02#k=pilot-1bffa4e8d433" target="_blank" rel="noopener" style="color:#52c8ea;font-size:14px">or open it in a new tab</a>
+    </div>
+  </div>
+
+  <div class="activity bl-org" id="secretAct">
+    <div class="activity-head"><div class="activity-num">1</div><div><div class="activity-title">&#128240; Back to Jackson&rsquo;s Village</div></div></div>
     <div class="activity-body">
-      <div class="lovelore" id="loreWalk">
-        <div class="ll-head">
-          <img class="ll-face" data-img="lovelore" alt="Professor Lovelore, painted like a portrait in an old manuscript">
-          <div class="poet-info">
-            <div class="poet-name">Professor Lovelore <span>How this works</span></div>
-            <div class="poet-controls">
-              <button class="poet-play" type="button">&#9654; Listen to Professor Lovelore</button>
-              <div class="poet-bar"><div class="poet-bar-fill"></div></div>
-              <span class="poet-time">0:27</span>
-            </div>
-            <div class="poet-note">An AI-generated character and voice.</div>
-          </div>
-        </div>
-        <div class="ll-caption" aria-live="polite"></div>
-        <div class="lore-steps lore-steps-3">
-          <div class="lore-card lore-step" data-key="s1"><span><b>1</b>Walk to a place on the map.</span></div>
-          <div class="lore-card lore-step" data-key="s2"><span><b>2</b>Face it and press E, or tap Examine.</span></div>
-          <div class="lore-card lore-step" data-key="s3"><span><b>3</b>Choose, then write one line.</span></div>
-        </div>
-        <button class="ll-showall" type="button">&#128220; See the whole script</button>
-      </div>
-
-      <div class="wk-legend" id="wkLegend" role="group" aria-label="Legend: three stamps and a map key">
-        <div class="wk-stamps">
-          <div class="wk-stamp"><svg viewBox="0 0 56 34" width="56" height="34" aria-hidden="true" focusable="false"><rect x="1.5" y="1.5" width="53" height="31" rx="5" fill="#EEF5E4" stroke="#3F7A1F" stroke-width="3"/><path d="M10 17H38M30 9L40 17L30 25" stroke="#26272B" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><b>HINT</b><span>an arrow pointing ahead</span></div>
-          <div class="wk-stamp"><svg viewBox="0 0 56 34" width="56" height="34" aria-hidden="true" focusable="false"><rect x="1.5" y="1.5" width="53" height="31" rx="5" fill="#EEF5E4" stroke="#3F7A1F" stroke-width="3"/><path d="M10 10H46M10 17H46M10 24H34" stroke="#26272B" stroke-width="3" stroke-linecap="round"/></svg><b>TOLD</b><span>a printed line</span></div>
-          <div class="wk-stamp"><svg viewBox="0 0 56 34" width="56" height="34" aria-hidden="true" focusable="false"><rect x="1.5" y="1.5" width="53" height="31" rx="5" fill="#fff" stroke="#3F7A1F" stroke-width="3" stroke-dasharray="5 4"/></svg><b>BLANK</b><span>an empty dotted box</span></div>
-        </div>
-        <ul class="wk-key">
-          <li><i class="wk-k wk-k-post"></i>Post office</li>
-          <li><i class="wk-k wk-k-bank"></i>Bank</li>
-          <li><i class="wk-k wk-k-box"></i>Stool and black box</li>
-          <li><i class="wk-k wk-k-stones"></i>Pile of stones</li>
-          <li><i class="wk-k wk-k-steps"></i>Wooden steps</li>
-          <li><i class="wk-k wk-k-path"></i>Path in from the west</li>
-        </ul>
-      </div>
-
-      <div class="wk" id="wkRoot" data-practice="Walk the Square: six places, six lines, one closing answer" data-obl-immersive="Walk the Square: a first-person walk around the empty village square, six stops" data-done="0" data-obl-part="Walk the Square: six places, six lines, one closing answer" data-obl-done="class:obl-done"></div>
-
-      <div class="wk-end" id="wkEnd" hidden>
-        <div class="fd-step-head"><span class="fd-no">&#10003;</span> Your hints and blanks so far</div>
-        <div class="rf" id="rfWalk" role="group" aria-label="Your record of the story's hints and blanks, in two columns. Each row says what and why.">
-          <div class="rf-cols">
-            <div class="rf-col rf-hc"><div class="rf-head">HINTS<small>WHAT &middot; WHY</small></div><div class="rf-rows" data-kind="hints"></div></div>
-            <div class="rf-col rf-bc"><div class="rf-head">BLANKS<small>WHAT &middot; WHY</small></div><div class="rf-rows" data-kind="blanks"></div></div>
-          </div>
-        </div>
-        <div class="wr-desk">
-          <div class="textbox-prompt">Which stop would you send a first-time reader to first? Why?</div>
-          <textarea class="journal-box" id="walk-close" data-count="0" data-label="Walk the Square: which stop I would send a first-time reader to first, and why" placeholder="I would send a first-time reader to... because..." oninput="autoSave(this);wkInput(this)" data-obl-skip></textarea>
-        </div>
-      </div>
-      <div class="wk-boxes" id="wkBoxes" hidden>
-        <div class="wk-box" data-stop="square"><div class="textbox-prompt">What do you notice on a second read?</div><textarea class="journal-box" id="walk-square" data-count="0" data-label="Walk the Square, The post office and the bank: what I notice on a second read" placeholder="On a second read I notice..." oninput="autoSave(this);wkInput(this)" data-obl-skip></textarea></div>
-        <div class="wk-box" data-stop="stones"><div class="textbox-prompt">What do you notice on a second read?</div><textarea class="journal-box" id="walk-stones" data-count="0" data-label="Walk the Square, The corner with the stones: what I notice on a second read" placeholder="On a second read I notice..." oninput="autoSave(this);wkInput(this)" data-obl-skip></textarea></div>
-        <div class="wk-box" data-stop="men"><div class="textbox-prompt">What do you notice on a second read?</div><textarea class="journal-box" id="walk-men" data-count="0" data-label="Walk the Square, The bank steps, away from the stones: what I notice on a second read" placeholder="On a second read I notice..." oninput="autoSave(this);wkInput(this)" data-obl-skip></textarea></div>
-        <div class="wk-box" data-stop="box"><div class="textbox-prompt">What do you notice on a second read?</div><textarea class="journal-box" id="walk-box" data-count="0" data-label="Walk the Square, The stool and the black box: what I notice on a second read" placeholder="On a second read I notice..." oninput="autoSave(this);wkInput(this)" data-obl-skip></textarea></div>
-        <div class="wk-box" data-stop="space"><div class="textbox-prompt">What do you notice on a second read?</div><textarea class="journal-box" id="walk-space" data-count="0" data-label="Walk the Square, The space around the stool: what I notice on a second read" placeholder="On a second read I notice..." oninput="autoSave(this);wkInput(this)" data-obl-skip></textarea></div>
-        <div class="wk-box" data-stop="back"><div class="textbox-prompt">What do you notice on a second read?</div><textarea class="journal-box" id="walk-back" data-count="0" data-label="Walk the Square, The back of the crowd, by the path: what I notice on a second read" placeholder="On a second read I notice..." oninput="autoSave(this);wkInput(this)" data-obl-skip></textarea></div>
-      </div>
-
-      <ul class="fd-checks" id="wkChecks" aria-live="polite">
-        <li data-c="places">I visited six places.</li>
-        <li data-c="lines">I wrote six lines.</li>
-        <li data-c="close">I answered the closing question.</li>
-      </ul>
-      <details class="tap-log-wrap"><summary>📜 Your walk in words (goes into this lesson&rsquo;s PDF)</summary>
-        <textarea class="journal-box" id="walk-log" data-label="Walk the Square: my six choices, my six lines and my closing answer" readonly data-obl-skip></textarea>
-      </details>
+      <div class="textbox-prompt">In your article, what did you let the reporter know, and what did you leave blank? Now find one place in &ldquo;The Lottery&rdquo; where Jackson does the same thing. Copy the line, and say what small thing she tells you and what big thing she leaves out.</div>
+      <details class="starter"><summary>Show a starter</summary><p>I told the reporter&hellip; but I left out&hellip; Jackson writes, &ldquo;&hellip;&rdquo; She tells us&hellip; She does not tell us&hellip;</p></details>
+      <textarea class="journal-box" id="secret-blank" data-label="Keep the Secret: what I told, what I left blank, and one line where Jackson does the same" placeholder="Type your answer..." oninput="autoSave(this)"></textarea>
     </div>
   </div>
 
   <div class="next tab-next-wrap">
-    <p class="tab-transition-voice">You have walked the square. Now write.</p>
+    <p class="tab-transition-voice">You kept the secret. Now write.</p>
     <button class="tab-next-btn" onclick="switchTab('submit')" data-go="submit">Continue to 📬 Respond →</button>
   </div>
 </div>
@@ -1819,7 +1765,7 @@ We wear the mask.</div>
       <div class="check-list" id="doneChecks" data-practice="Done-when checklist" data-obl-part="Done-when checklist" data-obl-done="class:obl-done">
         <div class="check-item" data-ck="l2a" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I stamped all ten slips and added two blanks to my record.</div></div>
         <div class="check-item" data-ck="l2b" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I answered the three Questions from Professor Lovelore.</div></div>
-        <div class="check-item" data-ck="l2c" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I walked the square: six places, six lines and one closing answer.</div></div>
+        <div class="check-item" data-ck="l2c" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I sent the reporter home, saved my screenshot of her article, and answered the question about Jackson&rsquo;s blank.</div></div>
         <div class="check-item" data-ck="l2d" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I answered the three Story Thinking questions in full sentences.</div></div>
         <div class="check-item" data-ck="l2e" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I finished the Poetry Corner stanza.</div></div>
         <div class="check-item" data-ck="pdf" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I downloaded this lesson&rsquo;s PDF and uploaded it to this assignment.</div></div>
@@ -2854,7 +2800,7 @@ lorePlayer($('loreOmit'), L2A.loreOmit, { term: /^today/i, hints: /^hints$/i, to
 /* Reread: the three marks */
 lorePlayer($('loreRead'), L2A.loreRead, { tells: /^tells$/i, hints: /^hints$/i, blank: /^blank/i }, 'll-read', 22, null, LORE_SCRIPTS.loreRead);
 /* Walk the Square: the three steps */
-lorePlayer($('loreWalk'), L2A.loreWalk, { s1: /^each$/i, s2: /^press$/i, s3: /^choose/i }, 'll-walk', 27, null, LORE_SCRIPTS.loreWalk);
+if ($('loreWalk')) lorePlayer($('loreWalk'), L2A.loreWalk, { s1: /^each$/i, s2: /^press$/i, s3: /^choose/i }, 'll-walk', 27, null, LORE_SCRIPTS.loreWalk);
 
 /* ───── POETRY CORNER: the poem text is the activity ───── */
 /* Wrap the poem once: each line in .pl (for the highlighter), each word in .pw (for the read-along), in reading order. */

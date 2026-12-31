@@ -1376,7 +1376,7 @@ body.msr-focus-on { overflow: hidden; }
 
 <div class="tabs tab-bar" id="tabBar">
   <button class="tab tab-btn active" data-tab="warmup" onclick="switchTab('warmup')">🌅 Warm-Up</button>
-  <button class="tab tab-btn" data-tab="walk" onclick="switchTab('walk')">🎪 The Fair Green</button>
+  <button class="tab tab-btn" data-tab="walk" onclick="switchTab('walk')">🧵 Bury the Wire</button>
   <button class="tab tab-btn" data-tab="wire" onclick="switchTab('wire')">🧵 The Surface and the Wire</button>
   <button class="tab tab-btn" data-tab="submit" data-gather="1" onclick="switchTab('submit')">✍️ Writer&rsquo;s Desk</button>
 </div>
@@ -1515,70 +1515,30 @@ Where the meanings are.</div>
   </div>
 
   <div class="next tab-next-wrap">
-    <button class="tab-next-btn" onclick="switchTab('walk')" data-go="walk">Continue to 🎪 The Fair Green →</button>
+    <button class="tab-next-btn" onclick="switchTab('walk')" data-go="walk">Continue to 🧵 Bury the Wire →</button>
   </div>
 </div>
 
-<!-- ════════════ TAB 2: THE FAIR GREEN ════════════ -->
-<div class="panel tab-panel" id="tab-walk" data-gather-title="The Fair Green">
-  <div class="activity bl-org" data-scene="field">
-    <div class="activity-head"><div class="activity-num">1</div><div><div class="activity-title">🎪 The Fair Green</div></div></div>
+<!-- ════════════ TAB 2: BURY THE WIRE ════════════ -->
+<div class="panel tab-panel" id="tab-walk" data-gather-title="Bury the Wire">
+  <!-- Optima Spatial 3D room: g8-ela-q3-w25-bury-the-wire (Bury the Wire) -->
+  <div class="optima-3d-intro" style="max-width:1200px;margin:28px auto 10px;font-size:17px;line-height:1.5">
+    <p style="margin:0 0 8px">&#129525; <strong>3D activity: Bury the Wire.</strong> Walk a cheerful summer fair and find the one thing that is not quite right. Then hide an odd thing of your own among the calm ones and send a stranger through. Too loud, and he stops. Too quiet, and he strolls right by. Get it just right, and he looks back once on his way out. Turn your sound on. You will hear what to do.</p>
+    <p style="margin:0"><strong>When you finish, take a screenshot: click the &#9776; button at the top of the room, then click Save a screenshot. Turn it in.</strong></p>
+  </div>
+  <div class="optima-3d" style="max-width:1200px;margin:0 auto 28px;border-radius:14px;overflow:hidden;background:#0e1b41;font-family:system-ui,sans-serif">
+    <div style="aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;color:#fff;padding:20px;text-align:center">
+      <div style="font-size:22px;font-weight:700">&#129525; Bury the Wire</div>
+      <button type="button" onclick="var b=this.closest('.optima-3d');b.innerHTML='<iframe src=&quot;https://optimaondemand.github.io/optima-spatial/app/?world=g8-ela-q3-w25-bury-the-wire&amp;lesson=5.02.02#k=pilot-1bffa4e8d433&quot; title=&quot;Bury the Wire &#8212; 3D room&quot; width=&quot;100%&quot; height=&quot;640&quot; style=&quot;border:0;border-radius:12px;max-width:1200px&quot; allow=&quot;fullscreen; clipboard-write; autoplay&quot; allowfullscreen></iframe>';var i=b.querySelector('iframe');i.style.height='auto';i.style.aspectRatio='16/9';" style="font-size:18px;font-weight:700;padding:12px 26px;border:0;border-radius:999px;background:#f17422;color:#fff;cursor:pointer">&#9654; Start the 3D activity</button>
+      <a href="https://optimaondemand.github.io/optima-spatial/app/?world=g8-ela-q3-w25-bury-the-wire&amp;lesson=5.02.02#k=pilot-1bffa4e8d433" target="_blank" rel="noopener" style="color:#52c8ea;font-size:14px">or open it in a new tab</a>
+    </div>
+  </div>
+
+  <div class="activity bl-org" id="wireAct">
+    <div class="activity-head"><div class="activity-num">1</div><div><div class="activity-title">&#9997;&#65039; Open the Story</div></div></div>
     <div class="activity-body">
-      <div class="lovelore" id="loreWalk">
-        <div class="ll-head">
-          <img class="ll-face" data-img="lovelore" alt="Professor Lovelore, painted like a portrait in an old manuscript">
-          <div class="poet-info">
-            <div class="poet-name">Professor Lovelore <span>How this works</span></div>
-            <div class="poet-controls">
-              <button class="poet-play" type="button">&#9654; Listen to Professor Lovelore</button>
-              <div class="poet-bar"><div class="poet-bar-fill"></div></div>
-              <span class="poet-time">0:25</span>
-            </div>
-            <div class="poet-note">An AI-generated character and voice.</div>
-          </div>
-        </div>
-        <div class="ll-caption" aria-live="polite"></div>
-        <div class="lore-steps lore-steps4">
-          <div class="lore-card lore-step" data-key="s1"><b>1</b><span>Walk: <kbd>W</kbd> <kbd>S</kbd> or the arrows, <kbd>A</kbd> <kbd>D</kbd> to turn</span></div>
-          <div class="lore-card lore-step" data-key="s2"><b>2</b><span>Face a stop and press <kbd>E</kbd></span></div>
-          <div class="lore-card lore-step" data-key="s3"><b>3</b><span>Five stops: surface or wire?</span></div>
-          <div class="lore-card lore-step" data-key="s4"><b>4</b><span>Build an opening from what you saw</span></div>
-        </div>
-        <button class="ll-showall" type="button">&#128220; See the whole script</button>
-      </div>
-
-      <div class="walk-box" id="walkBox" data-obl-immersive="The Fair Green: a first-person walk through a summer fair of our own" data-practice="The Fair Green: five stops and a walk opening" data-done="0" data-obl-part="The Fair Green: five stops and a walk opening" data-obl-done="class:obl-done">
-        <div class="fd-step" id="walkS1">
-          <div class="fd-step-head"><span class="fd-no">1</span> Visit the five stops</div>
-          <div id="l2-walk"></div>
-          <script type="application/json" id="l2-walk-data">{"places": [{"key": "lemonade", "title": "The lemonade table", "text": "Mrs. Hale has set out the lemonade early: two glass pitchers sweating in the sun, a stack of paper cups, a bowl of lemons going soft. She waves to the Carters as they pass with their folding chairs.", "opts": [{"t": "An open warning", "hint": "Does anything here say, out loud, that something is wrong?"}, {"t": "Calm surface", "ok": true, "fb": "Yes. Ordinary and specific: this is the surface."}, {"t": "The quiet wire", "hint": "Is anything here a little too careful, or out of place? Or is it simply a pleasant fair?"}, {"t": "A history lesson", "hint": "Does this stop tell you why the fair exists, or how it began?"}]}, {"key": "band", "title": "The bandstand", "text": "Three men tune a trombone, a tuba and a snare drum. They play the first bars of the same march, stop, laugh, and start again.", "opts": [{"t": "Calm surface", "ok": true, "fb": "Yes. Ordinary and specific: this is the surface."}, {"t": "A history lesson", "hint": "Does this stop tell you why the fair exists, or how it began?"}, {"t": "The quiet wire", "hint": "Is anything here a little too careful, or out of place? Or is it simply a pleasant fair?"}, {"t": "An open warning", "hint": "Does anything here say, out loud, that something is wrong?"}]}, {"key": "pies", "title": "The pie table", "text": "Blue ribbons wait in a cigar box. Each pie sits under a folded paper card with a family\u2019s name on it. A boy chases a wasp away with his hat.", "opts": [{"t": "A history lesson", "hint": "Does this stop tell you why the fair exists, or how it began?"}, {"t": "The quiet wire", "hint": "Is anything here a little too careful, or out of place? Or is it simply a pleasant fair?"}, {"t": "An open warning", "hint": "Does anything here say, out loud, that something is wrong?"}, {"t": "Calm surface", "ok": true, "fb": "Yes. Ordinary and specific: this is the surface."}]}, {"key": "crates", "title": "The crates by the gate", "text": "The older boys stack wooden crates beside the gate, sorting them by size. They count them under their breath, and then they count them again, though no one has asked them to.", "opts": [{"t": "Calm surface", "hint": "Look again at what the boys do. Would anyone count twice if it didn\u2019t matter?"}, {"t": "An open warning", "hint": "Does anything here say, out loud, that something is wrong?"}, {"t": "The quiet wire", "ok": true, "fb": "Yes. One small thing done a little too carefully. That\u2019s the wire."}, {"t": "A history lesson", "hint": "Does this stop tell you why the fair exists, or how it began?"}]}, {"key": "board", "title": "The notice board", "text": "A cork board by the gate lists the day: pie judging at ten, the band at eleven, the sack race at noon. Someone has pinned a lost-mitten notice in the corner.", "opts": [{"t": "The quiet wire", "hint": "Is anything here a little too careful, or out of place? Or is it simply a pleasant fair?"}, {"t": "A history lesson", "hint": "Does this stop tell you why the fair exists, or how it began?"}, {"t": "Calm surface", "ok": true, "fb": "Yes. Ordinary and specific: this is the surface."}, {"t": "An open warning", "hint": "Does anything here say, out loud, that something is wrong?"}]}]}</script>
-          <div id="l2-walk-boxes" hidden>
-<div class="field" data-place="lemonade"><div class="textbox-prompt">One detail here a person could see, hear, smell or touch, in a few words.</div><textarea class="journal-box" id="walk-lemonade" data-count="0" data-label="The Fair Green, the lemonade table: one detail" rows="2" placeholder="A few words..." oninput="autoSave(this);walkSync()" data-obl-skip></textarea></div>
-<div class="field" data-place="band"><div class="textbox-prompt">One detail here a person could see, hear, smell or touch, in a few words.</div><textarea class="journal-box" id="walk-band" data-count="0" data-label="The Fair Green, the bandstand: one detail" rows="2" placeholder="A few words..." oninput="autoSave(this);walkSync()" data-obl-skip></textarea></div>
-<div class="field" data-place="pies"><div class="textbox-prompt">One detail here a person could see, hear, smell or touch, in a few words.</div><textarea class="journal-box" id="walk-pies" data-count="0" data-label="The Fair Green, the pie table: one detail" rows="2" placeholder="A few words..." oninput="autoSave(this);walkSync()" data-obl-skip></textarea></div>
-<div class="field" data-place="crates"><div class="textbox-prompt">One detail here a person could see, hear, smell or touch, in a few words.</div><textarea class="journal-box" id="walk-crates" data-count="0" data-label="The Fair Green, the crates by the gate: one detail" rows="2" placeholder="A few words..." oninput="autoSave(this);walkSync()" data-obl-skip></textarea></div>
-<div class="field" data-place="board"><div class="textbox-prompt">One detail here a person could see, hear, smell or touch, in a few words.</div><textarea class="journal-box" id="walk-board" data-count="0" data-label="The Fair Green, the notice board: one detail" rows="2" placeholder="A few words..." oninput="autoSave(this);walkSync()" data-obl-skip></textarea></div>
-          </div>
-          <div class="g2" id="l2-walk-legend" hidden><svg class="g2-svg" viewBox="0 0 460 240" role="img" aria-label="Map of the fair green with five numbered stops: 1 the lemonade table on the west side, 2 the bandstand at the north, 3 the pie table on the east side, 4 the crates by the gate and 5 the notice board, both at the south wall by the gate."><rect x="8" y="8" width="204" height="224" rx="8" fill="#EEF5E4" stroke="#26272B" stroke-width="3"/><rect x="44" y="60" width="132" height="120" rx="4" fill="none" stroke="#D9D5C6" stroke-width="12"/><path d="M96 180V228M124 180V228" stroke="#D9D5C6" stroke-width="12"/><rect x="76" y="18" width="62" height="32" rx="3" fill="#fff" stroke="#3F7A1F" stroke-width="2.5"/><path d="M72 20L107 8L142 20Z" fill="#76C043" stroke="#3F7A1F" stroke-width="2"/><path d="M92 232V214Q110 200 128 214V232" fill="none" stroke="#26272B" stroke-width="4"/><text x="110" y="198" text-anchor="middle" class="g2-t">GATE</text><g class="g2-chip" data-stop="lemonade"><circle cx="48" cy="120" r="14"/><text x="48" y="126" text-anchor="middle">1</text></g><g class="g2-chip" data-stop="band"><circle cx="104" cy="40" r="14"/><text x="104" y="46" text-anchor="middle">2</text></g><g class="g2-chip" data-stop="pies"><circle cx="172" cy="120" r="14"/><text x="172" y="126" text-anchor="middle">3</text></g><g class="g2-chip" data-stop="crates"><circle cx="160" cy="208" r="14"/><text x="160" y="214" text-anchor="middle">4</text></g><g class="g2-chip" data-stop="board"><circle cx="60" cy="208" r="14"/><text x="60" y="214" text-anchor="middle">5</text></g><g class="g2-chip" data-stop="lemonade"><circle cx="244" cy="34" r="14"/><text x="244" y="40" text-anchor="middle">1</text></g><text x="270" y="40" class="g2-lab">The lemonade table</text><g class="g2-chip" data-stop="band"><circle cx="244" cy="76" r="14"/><text x="244" y="82" text-anchor="middle">2</text></g><text x="270" y="82" class="g2-lab">The bandstand</text><g class="g2-chip" data-stop="pies"><circle cx="244" cy="118" r="14"/><text x="244" y="124" text-anchor="middle">3</text></g><text x="270" y="124" class="g2-lab">The pie table</text><g class="g2-chip" data-stop="crates"><circle cx="244" cy="160" r="14"/><text x="244" y="166" text-anchor="middle">4</text></g><text x="270" y="166" class="g2-lab">The crates by the gate</text><g class="g2-chip" data-stop="board"><circle cx="244" cy="202" r="14"/><text x="244" y="208" text-anchor="middle">5</text></g><text x="270" y="208" class="g2-lab">The notice board</text></svg></div>
-        </div>
-
-        <div class="fd-step locked" id="walkS2">
-          <div class="fd-step-head"><span class="fd-no">2</span> Build from the walk</div>
-          <div class="wr-desk">
-            <div class="textbox-prompt">Write two or three sentences that open a story on this green. Keep three calm details you collected and bury the one wire. Change anything you like.</div>
-            <p class="fd-help">Start late: the fair is already being set up.</p>
-            <textarea class="journal-box" id="walk-opening" data-label="The Fair Green: my opening of two or three sentences" placeholder="The fair was already being set up..." oninput="autoSave(this);walkSync()"></textarea>
-          </div>
-        </div>
-
-        <ul class="fd-checks" id="walkChecks" aria-live="polite">
-          <li data-c="stops">I visited all five stops.</li>
-          <li data-c="opening">I wrote my opening.</li>
-        </ul>
-        <details class="tap-log-wrap"><summary>📜 My walk in words (goes into this lesson&rsquo;s PDF)</summary>
-          <textarea class="journal-box" id="walk-log" data-label="The Fair Green: the five stops, the chip I chose and my note at each" readonly data-obl-skip></textarea>
-        </details>
-      </div>
+      <div class="textbox-prompt">Look at your screenshot. Write two or three sentences that open a story on this green. Use three calm details from the fair, and bury your own wire among them. Do not tell the reader it is there.</div>
+      <textarea class="journal-box" id="walk-opening" data-label="The Fair Green: my opening of two or three sentences" placeholder="The fair was already being set up..." oninput="autoSave(this)"></textarea>
     </div>
   </div>
 
@@ -1813,7 +1773,7 @@ Where the meanings are.</div>
     <div class="turn-in-header"><div class="turn-in-header-icon">✅</div><div><div class="turn-in-header-label">Ready?</div><div class="turn-in-header-title">Done When</div></div></div>
     <div class="turn-in-body">
       <div class="check-list" id="doneChecks" data-practice="Done-when checklist" data-obl-part="Done-when checklist" data-obl-done="class:obl-done">
-        <div class="check-item" data-ck="l2a" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I visited the five stops of the Fair Green and wrote my walk opening.</div></div>
+        <div class="check-item" data-ck="l2a" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I buried my wire at the fair, saved my screenshot of the stranger looking back, and wrote my opening.</div></div>
         <div class="check-item" data-ck="l2b" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I found four wires, judged four openings, and planned my two layers.</div></div>
         <div class="check-item" data-ck="l2c" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I answered the three Story Thinking questions.</div></div>
         <div class="check-item" data-ck="l2d" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">My opening is three or four sentences, with exactly one buried hint.</div></div>
@@ -2854,7 +2814,7 @@ lorePlayer($('loreJux'), L2A.loreJux, { jux: /^juxtaposition/i, surface: /^surfa
 /* Warm-Up: the reread card */
 lorePlayer($('loreRead'), L2A.loreRead, { stop1: /^count/i }, 'll-read', 18, null, LORE_SCRIPTS.loreRead);
 /* The Fair Green and The Surface and the Wire: the steps */
-lorePlayer($('loreWalk'), L2A.loreWalk, { s1: /^walk/i, s2: /^face/i, s3: /^five/i, s4: /^last/i }, 'll-walk', 25, null, LORE_SCRIPTS.loreWalk);
+if ($('loreWalk')) lorePlayer($('loreWalk'), L2A.loreWalk, { s1: /^walk/i, s2: /^face/i, s3: /^five/i, s4: /^last/i }, 'll-walk', 25, null, LORE_SCRIPTS.loreWalk);
 lorePlayer($('loreWire'), L2A.loreWire, { s1: /^find/i, s2: /^judge/i, s3: /^plan/i }, 'll-wire', 22, null, LORE_SCRIPTS.loreWire);
 /* Writer's Desk: her talk lights the four checks on the frame around the opening box */
 lorePlayer($('loreOpening'), L2A.loreOpening, { start: /^start/i, calm: /^calm/i, one: /^bury/i, skim: /^skim/i }, 'll-open', 22, $('g4Frame'), LORE_SCRIPTS.loreOpening);

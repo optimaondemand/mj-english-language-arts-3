@@ -1060,7 +1060,7 @@ body { background: var(--l-sand2); color: var(--l-ink); }
       <div class="intro-card-head"><div class="intro-card-head-icon">🎯</div><div><div class="intro-card-head-label">Objectives</div><div class="intro-card-head-title">By the end of this lesson&hellip;</div></div></div>
       <div class="intro-card-body">
         <div class="obj-line"><span class="obj-icon">🔬</span><span><strong>Craft:</strong> I will name a <em>tone shift</em> and find where Chapter 4 turns.</span></div>
-        <div class="obj-line"><span class="obj-icon">📖</span><span><strong>Reading:</strong> I will place Golding&rsquo;s lines at the dead fire, the new fire or the ship, and explain why the wrong fire is the beautiful one.</span></div>
+        <div class="obj-line"><span class="obj-icon">📖</span><span><strong>Reading:</strong> I will run a signal fire and a feast on the same afternoon, then use Golding&rsquo;s words to explain what changes when the fire goes out.</span></div>
         <div class="obj-line"><span class="obj-icon">🔤</span><span><strong>Words:</strong> I will learn five words from Chapter 4: incursion, detritus, taboo, malevolently, and parody.</span></div>
         <div class="obj-line"><span class="obj-icon">✍️</span><span><strong>Writing:</strong> I will plan a short piece on the island&rsquo;s symbols.</span></div>
       </div>
@@ -1083,7 +1083,7 @@ body { background: var(--l-sand2); color: var(--l-ink); }
 <div class="tab-bar" id="tabBar">
   <button class="tab-btn active" data-tab="warmup" onclick="switchTab('warmup')">🌅 Warm-Up<span class="tab-check">✓</span></button>
   <button class="tab-btn" data-tab="reading" onclick="switchTab('reading')">📖 Read<span class="tab-check">✓</span></button>
-  <button class="tab-btn" data-tab="fires" onclick="switchTab('fires')">🔥 The Two Fires<span class="tab-check">✓</span></button>
+  <button class="tab-btn" data-tab="fires" onclick="switchTab('fires')">🔥 Fire or Feast<span class="tab-check">✓</span></button>
   <button class="tab-btn" data-tab="submit" data-gather="1" onclick="switchTab('submit')">📬 Respond<span class="tab-check">✓</span></button>
 </div>
 
@@ -1305,133 +1305,30 @@ What dread hand? &amp; what dread feet?</div>
   </div>
 
   <div class="tab-next-wrap">
-    <button class="tab-next-btn" onclick="switchTab('fires')">Continue to 🔥 The Two Fires →</button>
+    <button class="tab-next-btn" onclick="switchTab('fires')">Continue to 🔥 Fire or Feast →</button>
   </div>
 </div>
 
-<!-- ════════════ TAB 3: THE TWO FIRES ════════════ -->
-<div class="tab-panel" id="tab-fires" data-gather-title="The Two Fires">
+<!-- ════════════ TAB 3: FIRE OR FEAST (3D room) ════════════ -->
+<div class="tab-panel" id="tab-fires" data-gather-title="Fire or Feast">
+  <!-- Optima Spatial 3D room: g8-ela-q3-w18-fire-or-feast (Fire or Feast) -->
+  <div class="optima-3d-intro" style="max-width:1200px;margin:28px auto 10px;font-size:17px;line-height:1.5">
+    <p style="margin:0 0 8px">&#128293; <strong>3D activity: Fire or Feast.</strong> You are in charge of six stranded kids for one afternoon. A signal fire on the summit could turn a passing ship. Down the trail, a feast is warm and loud. Decide who does what, then run between the two. Notice how the whole place feels when it goes right, and when it goes wrong. Turn your sound on. You will hear what to do.</p>
+    <p style="margin:0"><strong>When you finish, take a screenshot: click the &#9776; button at the top of the room, then click Save a screenshot. Turn it in.</strong></p>
+  </div>
+  <div class="optima-3d" style="max-width:1200px;margin:0 auto 28px;border-radius:14px;overflow:hidden;background:#0e1b41;font-family:system-ui,sans-serif">
+    <div style="aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;color:#fff;padding:20px;text-align:center">
+      <div style="font-size:22px;font-weight:700">&#128293; Fire or Feast</div>
+      <button type="button" onclick="var b=this.closest('.optima-3d');b.innerHTML='<iframe src=&quot;https://optimaondemand.github.io/optima-spatial/app/?world=g8-ela-q3-w18-fire-or-feast&amp;lesson=4.02.02#k=pilot-1bffa4e8d433&quot; title=&quot;Fire or Feast &#8212; 3D room&quot; width=&quot;100%&quot; height=&quot;640&quot; style=&quot;border:0;border-radius:12px;max-width:1200px&quot; allow=&quot;fullscreen; clipboard-write; autoplay&quot; allowfullscreen></iframe>';var i=b.querySelector('iframe');i.style.height='auto';i.style.aspectRatio='16/9';" style="font-size:18px;font-weight:700;padding:12px 26px;border:0;border-radius:999px;background:#f17422;color:#fff;cursor:pointer">&#9654; Start the 3D activity</button>
+      <a href="https://optimaondemand.github.io/optima-spatial/app/?world=g8-ela-q3-w18-fire-or-feast&amp;lesson=4.02.02#k=pilot-1bffa4e8d433" target="_blank" rel="noopener" style="color:#52c8ea;font-size:14px">or open it in a new tab</a>
+    </div>
+  </div>
+
   <div class="activity bl-org">
-    <div class="activity-head"><div class="activity-num" style="background:#F78F1E;">1</div><div><div class="activity-title">🔥 The Two Fires</div></div><span class="score-chip" data-for="fireQs">0 / 2</span></div>
+    <div class="activity-head"><div class="activity-num" style="background:#F78F1E;">1</div><div><div class="activity-title">&#128293; Back to Golding&rsquo;s Mountain</div></div></div>
     <div class="activity-body">
-      <div class="lovelore" id="loreFires">
-        <div class="ll-head">
-          <img class="ll-face" data-img="lovelore" alt="Professor Lovelore, a painted portrait">
-          <div class="poet-info">
-            <div class="poet-name">Professor Lovelore <span>Literature expert</span></div>
-            <div class="poet-controls">
-              <button class="poet-play" type="button">&#9654; Listen to Professor Lovelore</button>
-              <div class="poet-bar"><div class="poet-bar-fill"></div></div>
-              <span class="poet-time">0:30</span>
-            </div>
-            <div class="poet-note">An AI-generated character and voice.</div>
-          </div>
-        </div>
-        <div class="ll-caption" aria-live="polite"></div>
-        <div class="lore-cards as-steps">
-          <div class="lore-card" data-key="a"><div class="socratic-label">One &middot; Place</div><p class="socratic-q">Tap where each line from Chapter 4 belongs.</p></div>
-          <div class="lore-card" data-key="b"><div class="socratic-label">Two &middot; Hear</div><p class="socratic-q">Listen to how the words change from one fire to the other.</p></div>
-          <div class="lore-card" data-key="c"><div class="socratic-label">Three &middot; Find the turn</div><p class="socratic-q">Where does the chapter&rsquo;s tone turn for you?</p></div>
-        </div>
-        <button class="ll-showall" type="button">&#128220; Show everything</button>
-      </div>
-
-      <div class="tf" id="tf" data-practice="The Two Fires: eight lines placed, two questions answered, the turn chosen and written">
-        <div class="tf-nav" id="tfNav" role="group" aria-label="The eight lines"></div>
-        <div class="tf-slip" id="tfSlip"></div>
-        <div class="tf-scene" id="tfScene" data-dead="0" data-new="0" data-ship="0">
-          <svg class="tf-svg" viewBox="0 0 640 400" aria-hidden="true" focusable="false">
-            <defs>
-              <linearGradient id="tfSea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D8EAE8"/><stop offset="1" stop-color="#B5D2D0"/></linearGradient>
-              <linearGradient id="tfRock" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F0C6B6"/><stop offset="1" stop-color="#DDA391"/></linearGradient>
-            </defs>
-            <rect width="640" height="400" fill="#F8F1DE"/>
-            <rect y="70" width="640" height="76" fill="url(#tfSea)"/>
-            <line x1="0" y1="70" x2="640" y2="70" stroke="#0F5560" stroke-width="2"/>
-            <path d="M0 150 C60 128 130 140 200 132 C280 124 360 138 440 130 C520 124 590 136 640 128 L640 400 L0 400Z" fill="url(#tfRock)" stroke="#8A5A4A" stroke-width="3"/>
-            <path d="M80 190 L112 214 L100 246 M300 170 L322 204 L306 236 M560 176 L536 208 L552 240 M236 300 L268 286 L290 306" fill="none" stroke="#B98270" stroke-width="2.5" stroke-linecap="round"/>
-            <g fill="#C99683"><circle cx="210" cy="176" r="3"/><circle cx="400" cy="188" r="3"/><circle cx="600" cy="212" r="3"/><circle cx="40" cy="170" r="3"/><circle cx="350" cy="352" r="3"/><circle cx="560" cy="360" r="3"/><circle cx="90" cy="360" r="3"/></g>
-            <g class="tf-shipg">
-              <path d="M296 72 L364 72 L354 83 L306 83Z" fill="#1F2A2C"/>
-              <rect x="326" y="55" width="10" height="17" fill="#1F2A2C"/>
-              <g class="sm sm0" fill="#fff" stroke="#4A5557" stroke-width="2.4"><circle cx="331" cy="44" r="7"/><circle cx="340" cy="39" r="6"/><circle cx="324" cy="37" r="5.5"/></g>
-              <path class="sm sm1" d="M331 54 C320 40 344 33 348 44 C351 53 338 54 341 46 C356 38 380 46 392 38" fill="none" stroke="#4A5557" stroke-width="5" stroke-linecap="round"/>
-              <path class="sm sm2" d="M331 54 C336 40 366 42 392 36 C424 30 452 38 488 28" fill="none" stroke="#7C8587" stroke-width="5" stroke-linecap="round"/>
-            </g>
-            <g class="tf-dead">
-              <g stroke="#5E4023" stroke-width="2" fill="#C9A06B"><rect x="48" y="264" width="64" height="13"/><rect x="52" y="250" width="56" height="13"/><rect x="56" y="236" width="48" height="13"/></g>
-              <ellipse class="ash" cx="152" cy="272" rx="58" ry="25" stroke="#6B6760" stroke-width="2.5"/>
-              <g stroke="#2B2724" stroke-width="5" stroke-linecap="round"><path d="M122 268 L164 284"/><path d="M138 286 L176 264"/><path d="M130 276 L152 262"/></g>
-            </g>
-            <g class="tf-newg">
-              <g fill="#CFC8BD" stroke="#8A5A4A" stroke-width="2"><ellipse cx="418" cy="274" rx="9" ry="7"/><ellipse cx="432" cy="292" rx="9" ry="7"/><ellipse cx="454" cy="299" rx="9" ry="7"/><ellipse cx="478" cy="300" rx="9" ry="7"/><ellipse cx="502" cy="294" rx="9" ry="7"/><ellipse cx="518" cy="278" rx="9" ry="7"/><ellipse cx="512" cy="258" rx="9" ry="7"/><ellipse cx="490" cy="250" rx="9" ry="7"/><ellipse cx="462" cy="250" rx="9" ry="7"/><ellipse cx="436" cy="256" rx="9" ry="7"/></g>
-              <ellipse cx="468" cy="276" rx="40" ry="18" fill="#6B6760"/>
-              <g class="flame">
-                <path d="M468 280 C440 274 442 244 458 228 C458 244 470 246 474 232 C490 246 500 264 494 280 Z" fill="#C8706A" stroke="#8A3F3A" stroke-width="2"/>
-                <path d="M468 280 C456 276 458 260 468 250 C474 260 482 266 478 280 Z" fill="#F4D49A"/>
-              </g>
-            </g>
-            <g stroke="#5E4023" stroke-width="2.5" fill="none"><path class="tf-ml" d="M152 336 L468 336" stroke-dasharray="3 7"/><path d="M152 326 L152 346 M468 326 L468 346"/></g>
-          </svg>
-          <button class="tf-zone z-ship" data-z="ship" type="button"><span class="tf-zl">The ship</span><span class="tf-zn"></span></button>
-          <button class="tf-zone z-dead" data-z="dead" type="button"><span class="tf-zl">The dead fire</span><span class="tf-zn"></span></button>
-          <button class="tf-zone z-new" data-z="new" type="button"><span class="tf-zl">The new fire</span><span class="tf-zn"></span></button>
-          <div class="tf-measure" aria-hidden="true">three yards</div>
-        </div>
-        <div class="tf-fb" id="tfFb" role="status" aria-live="polite"></div>
-        <div class="tf-nextrow"><button type="button" class="tf-next" id="tfNext" hidden>Next line &rarr;</button></div>
-        <div class="tf-pins" id="tfPins"></div>
-
-        <div class="tf-stage" id="tfQs">
-          <div class="choice-game" id="fireQs" data-practice="The Two Fires: hear the change, and why the wrong fire is beautiful">
-        <div class="choice-item" id="tfQB" data-qid="ft1" data-hint="Put one line from each fire side by side and read them aloud." hidden>
-          <div class="choice-q">Read the three lines at the dead fire, then the three at the new fire. How does Golding’s tone change from one to the other?</div>
-          <div class="choice-opts">
-            <button class="choice-btn" data-ok="1" data-fb="Yes. The dead fire’s lines are bare: unused, ashes, dead. The new fire’s lines are warm: a circle of boys, flowers of violet and red and yellow." onclick="choicePick(this)">From flat and empty to warm, almost beautiful</button>
-            <button class="choice-btn" data-hint="Is the narrator angry about the ashes? Read “smokeless and dead” again: is that anger, or emptiness?" onclick="choicePick(this)">From angry to calm</button>
-            <button class="choice-btn" data-hint="Which fire is “dead”? Which has “flowers of violet and red and yellow”? Turn it around." onclick="choicePick(this)">From hopeful to hopeless</button>
-            <button class="choice-btn" data-hint="Put “A pile of unused fuel” beside “fantastically attractive flowers.” The same?" onclick="choicePick(this)">It does not change; both fires are described in the same way</button>
-          </div><div class="choice-fb"></div>
-        </div>
-        <div class="choice-item" id="tfQC" data-qid="ft2" data-hint="Think about what the boys have just lost, and what they are being given." hidden>
-          <div class="choice-q">Why would Golding make the new fire, where the boys roast the meat, the beautiful one?</div>
-          <div class="choice-opts">
-            <button class="choice-btn" data-ok="1" data-fb="Yes. The warmth arrives just as the ship is gone, so we feel how easy it is for the boys to be drawn in." onclick="choicePick(this)">To show how tempting the feast is just after rescue is lost</button>
-            <button class="choice-btn" data-hint="Is anyone watching the horizon at the new fire?" onclick="choicePick(this)">Because the new fire sends up a better signal than the old one ever did</button>
-            <button class="choice-btn" data-hint="For a while “unkindness melted away.” Read what happens to Piggy’s share of the meat." onclick="choicePick(this)">To show that the boys have truly forgiven Jack</button>
-            <button class="choice-btn" data-hint="Read the next lines: “almost as much boy was roasted as meat.” Does the narrator sound admiring?" onclick="choicePick(this)">Because Golding admires the hunt</button>
-          </div><div class="choice-fb"></div>
-        </div>
-          </div>
-        </div>
-
-        <div class="tf-stage" id="tfD" hidden>
-          <div class="reflect" id="r-turn" data-practice="The Two Fires: where the tone turns">
-            <div class="reflect-q">Where does Chapter 4&rsquo;s tone turn for you?</div>
-            <div class="reflect-opts">
-                <button class="reflect-btn" onclick="reflectPick(this)" data-response="Hold on to that. Now prove it.">The mirages at midday</button>
-                <button class="reflect-btn" onclick="reflectPick(this)" data-response="Hold on to that. Now prove it.">Roger’s stones</button>
-                <button class="reflect-btn" onclick="reflectPick(this)" data-response="Hold on to that. Now prove it.">Jack’s painted face</button>
-                <button class="reflect-btn" onclick="reflectPick(this)" data-response="Hold on to that. Now prove it.">“Smoke! Smoke!”</button>
-                <button class="reflect-btn" onclick="reflectPick(this)" data-response="Hold on to that. Now prove it.">“The fire was dead.”</button>
-            </div>
-            <div class="reflect-fb"></div>
-          </div>
-          <div class="textbox-prompt">Name the moment where the tone turns for you. Copy two or three words from your own book from just before the turn and two or three from just after, and say what changes.</div>
-          <textarea class="journal-box" id="fires-turn" data-label="The Two Fires: where the tone turns, the words just before and just after, and what changes" placeholder="" oninput="autoSave(this)"></textarea>
-        </div>
-
-        <ul class="tf-checks" id="tfChecks" aria-live="polite">
-          <li data-c="slips">All eight lines are placed.</li>
-          <li data-c="qs">You answered the two questions.</li>
-          <li data-c="turn">You chose where the tone turns.</li>
-          <li data-c="typed">You wrote your answer.</li>
-        </ul>
-        <details class="tap-log-wrap"><summary>📜 Your lines and answers in words (saved in this lesson&rsquo;s PDF)</summary>
-          <textarea class="journal-box" id="fires-log" data-label="The Two Fires: my lines and answers" readonly></textarea>
-        </details>
-      </div>
-      <div class="img-credit">The mountain-top is drawn for this lesson from Chapter 4. Every quotation is Golding&rsquo;s own wording.</div>
+      <div class="textbox-prompt">Name the moment where the tone turns for you. Copy two or three words from your own book from just before the turn and two or three from just after, and say what changes.</div>
+          <textarea class="journal-box" id="fires-turn" data-label="Fire or Feast: where the tone turns, the words just before and just after, and what changes" placeholder="" oninput="autoSave(this)"></textarea>
     </div>
   </div>
 
@@ -1541,7 +1438,7 @@ What dread hand? &amp; what dread feet?</div>
     <div class="turn-in-body">
       <div class="check-list" id="doneChecks" data-practice="Done-when checklist">
         <div class="check-item" data-ck="l2a" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I read Chapter 4 to the gate and answered the three questions.</div></div>
-        <div class="check-item" data-ck="l2e" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I placed all eight lines in The Two Fires, answered both questions, chose where the tone turns, and wrote my answer.</div></div>
+        <div class="check-item" data-ck="l2e" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I ran an afternoon in Fire or Feast, saved my screenshot, and wrote where Chapter 4&rsquo;s tone turns.</div></div>
         <div class="check-item" data-ck="l2b" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I answered the four Chapter Thinking questions.</div></div>
         <div class="check-item" data-ck="l2c" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I filled in the three planning boxes for my piece on the island&rsquo;s symbols.</div></div>
         <div class="check-item" data-ck="pdf" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I downloaded this lesson&rsquo;s PDF and uploaded it to this assignment.</div></div>
@@ -2502,7 +2399,7 @@ lorePlayer(document.getElementById('loreShift'), L2A.loreShift,
   { def: /^tone$/i, chapter: /^chapter$/i, watch: /^watch/i, ask: /^question/i }, 'll-shift', 30);
 lorePlayer(document.getElementById('loreRead'), L2A.loreRead,
   { q1: /^first/i, q2: /^second/i }, 'll-read', 36);
-lorePlayer(document.getElementById('loreFires'), L2A.loreFires,
+if (document.getElementById('loreFires')) lorePlayer(document.getElementById('loreFires'), L2A.loreFires,
   { a: /^one:$/i, b: /^two:$/i, c: /^three:$/i }, 'll-fires', 30);
 lorePlayer(document.getElementById('lorePlan'), L2A.lorePlan,
   { a: /^first/i, b: /^then/i, c: /^last/i }, 'll-plan', 27);

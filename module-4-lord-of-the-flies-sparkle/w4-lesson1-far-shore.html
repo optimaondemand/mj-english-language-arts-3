@@ -1144,7 +1144,7 @@ body { background: var(--l-sand2); color: var(--l-ink); }
 <div class="tab-bar" id="tabBar">
   <button class="tab-btn active" data-tab="warmup" onclick="switchTab('warmup')">🌅 Warm-Up<span class="tab-check">✓</span></button>
   <button class="tab-btn" data-tab="reading" onclick="switchTab('reading')">📖 Read<span class="tab-check">✓</span></button>
-  <button class="tab-btn" data-tab="trail" onclick="switchTab('trail')">🐾 The Trail of Hints<span class="tab-check">✓</span></button>
+  <button class="tab-btn" data-tab="trail" onclick="switchTab('trail')">⛵ Read the Signs<span class="tab-check">✓</span></button>
   <button class="tab-btn" data-tab="submit" data-gather="1" onclick="switchTab('submit')">📬 Respond<span class="tab-check">✓</span></button>
 </div>
 
@@ -1196,9 +1196,9 @@ body { background: var(--l-sand2); color: var(--l-ink); }
       <div class="reflect" id="r-foreshadow" data-practice="Check-in: what you do with a hint">
         <div class="reflect-q">When a story drops a hint, I&hellip;</div>
         <div class="reflect-opts">
-          <button class="reflect-btn" onclick="reflectPick(this)" data-response="Hold on to that. You&rsquo;ll test it on the trail.">🧠 remember it and wait</button>
-          <button class="reflect-btn" onclick="reflectPick(this)" data-response="Hold on to that. You&rsquo;ll test it on the trail.">🔮 guess what it points to</button>
-          <button class="reflect-btn" onclick="reflectPick(this)" data-response="Hold on to that. You&rsquo;ll test it on the trail.">⏩ read faster to find out</button>
+          <button class="reflect-btn" onclick="reflectPick(this)" data-response="Hold on to that. You&rsquo;ll test it on the cliffs.">🧠 remember it and wait</button>
+          <button class="reflect-btn" onclick="reflectPick(this)" data-response="Hold on to that. You&rsquo;ll test it on the cliffs.">🔮 guess what it points to</button>
+          <button class="reflect-btn" onclick="reflectPick(this)" data-response="Hold on to that. You&rsquo;ll test it on the cliffs.">⏩ read faster to find out</button>
         </div>
         <div class="reflect-fb"></div>
       </div>
@@ -1382,64 +1382,34 @@ And the Pride of Life that planned her, stilly couches she.</div>
   </div>
 
   <div class="tab-next-wrap">
-    <p class="tab-transition-voice">Now walk the trail.</p>
-    <button class="tab-next-btn" onclick="switchTab('trail')">Continue to 🐾 The Trail of Hints →</button>
+    <p class="tab-transition-voice">Now read some signs of your own.</p>
+    <button class="tab-next-btn" onclick="switchTab('trail')">Continue to ⛵ Read the Signs →</button>
   </div>
 </div>
 
-<!-- ════════════ TAB 3: THE TRAIL OF HINTS ════════════ -->
-<div class="tab-panel" id="tab-trail" data-gather-title="The Trail of Hints">
+<!-- ════════════ TAB 3: READ THE SIGNS (3D room) ════════════ -->
+<div class="tab-panel" id="tab-trail" data-gather-title="Read the Signs">
+
+  <!-- Optima Spatial 3D room: g8-ela-q3-w20-read-the-signs (Read the Signs) -->
+  <div class="optima-3d-intro" style="max-width:1200px;margin:28px auto 10px;font-size:17px;line-height:1.5">
+    <p style="margin:0 0 8px">&#9973; <strong>3D activity: Read the Signs.</strong> Ships pass on the wild side of the island, where the cliffs drop into open ocean. Build a signal station up there, then live the day. Small signs will tell you what is coming. Keep your station standing until a ship goes by. Turn your sound on. You will hear what to do.</p>
+    <p style="margin:0"><strong>When you finish, take a screenshot: click the &#9776; button at the top of the room, then click Save a screenshot. Turn it in.</strong></p>
+  </div>
+  <div class="optima-3d" style="max-width:1200px;margin:0 auto 28px;border-radius:14px;overflow:hidden;background:#0e1b41;font-family:system-ui,sans-serif">
+    <div style="aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;color:#fff;padding:20px;text-align:center">
+      <div style="font-size:22px;font-weight:700">&#9973; Read the Signs</div>
+      <button type="button" onclick="var b=this.closest('.optima-3d');b.innerHTML='<iframe src=&quot;https://optimaondemand.github.io/optima-spatial/app/?world=g8-ela-q3-w20-read-the-signs&amp;lesson=4.04.01#k=pilot-1bffa4e8d433&quot; title=&quot;Read the Signs &#8212; 3D room&quot; width=&quot;100%&quot; height=&quot;640&quot; style=&quot;border:0;border-radius:12px;max-width:1200px&quot; allow=&quot;fullscreen; clipboard-write; autoplay&quot; allowfullscreen></iframe>';var i=b.querySelector('iframe');i.style.height='auto';i.style.aspectRatio='16/9';" style="font-size:18px;font-weight:700;padding:12px 26px;border:0;border-radius:999px;background:#f17422;color:#fff;cursor:pointer">&#9654; Start the 3D activity</button>
+      <a href="https://optimaondemand.github.io/optima-spatial/app/?world=g8-ela-q3-w20-read-the-signs&amp;lesson=4.04.01#k=pilot-1bffa4e8d433" target="_blank" rel="noopener" style="color:#52c8ea;font-size:14px">or open it in a new tab</a>
+    </div>
+  </div>
 
   <div class="activity bl-gold">
-    <div class="activity-head"><div class="activity-num" style="background:#C7922C;">1</div><div><div class="activity-title">🐾 The Trail of Hints</div></div><span class="score-chip" id="trChip">0 / 10</span></div>
+    <div class="activity-head"><div class="activity-num" style="background:#C7922C;">1</div><div><div class="activity-title">&#128062; Back to Golding&rsquo;s Far Shore</div></div></div>
     <div class="activity-body">
-      <div class="lovelore" id="loreTrail">
-        <div class="ll-head">
-          <img class="ll-face" data-img="lovelore" alt="Professor Lovelore, a painted portrait">
-          <div class="poet-info">
-            <div class="poet-name">Professor Lovelore <span>How this works</span></div>
-            <div class="poet-controls">
-              <button class="poet-play" type="button">&#9654; Listen to Professor Lovelore</button>
-              <div class="poet-bar"><div class="poet-bar-fill"></div></div>
-              <span class="poet-time">0:28</span>
-            </div>
-            <div class="poet-note">An AI-generated character and voice.</div>
-          </div>
-        </div>
-        <div class="ll-caption" aria-live="polite"></div>
-        <div class="lore-steps">
-          <div class="lore-card lore-step" data-key="one"><b>1</b>Read the line, then decide: hint, or plain step?</div>
-          <div class="lore-card lore-step" data-key="two"><b>2</b>If it is a hint, choose what it points toward.</div>
-          <div class="lore-card lore-step" data-key="doubles"><b>3</b>At one station the trail doubles back in time.</div>
-          <div class="lore-card lore-step" data-key="top"><b>4</b>At the top, look back down the whole trail.</div>
-        </div>
-        <button class="ll-showall" type="button">&#128220; Show all the steps</button>
-      </div>
-
-      <div class="trail" id="trail" data-practice="The Trail of Hints: ten stations and the loop">
-        <div class="tr-nav" id="trNav"><button type="button" class="tr-arrow" id="trLeft" aria-label="Scroll the trail back toward the start">&#9664; Start</button><span class="tr-nav-note">The trail runs left to right. Scroll it, or use the arrow keys on a station.</span><button type="button" class="tr-arrow" id="trRight" aria-label="Scroll the trail on toward the mountain">Mountain &#9654;</button></div>
-        <div class="tr-frame">
-          <div class="tr-scroll" id="trScroll" role="region" aria-label="The pig-run along the far shore, ten stations from the fruit to the mountain" tabindex="0">
-            <div class="tr-map" id="trMap"></div>
-          </div>
-        </div>
-        <div class="tr-card" id="trCard" role="region" aria-label="The station" aria-live="polite" tabindex="-1"></div>
-        <div class="sl-locked" id="trAfter">
-          <div class="sl-lock-note">🔒 Finish all ten stations to look back down the trail.</div>
-          <div class="sl-after">
-            <div class="mini-label">At the top &middot; Look back down the trail</div>
-            <div class="tr-key" id="trKey"></div>
-            <div class="textbox-prompt">Choose the hint on your trail that worries you most. What do you expect it to lead to, and what in the line makes you expect it?</div>
-            <textarea class="journal-box" id="trail-answer" data-label="The Trail of Hints: the hint that worries me most, what I expect it to lead to, and what in the line makes me expect it" placeholder="Type your answer..." oninput="autoSave(this)"></textarea>
-          </div>
-        </div>
-        <ul class="tr-check" id="trCheck" aria-label="What is left to do">
-          <li data-k="ten"><span class="tr-tick"></span>Ten stations done</li>
-          <li data-k="loop"><span class="tr-tick"></span>The loop&rsquo;s two questions answered</li>
-          <li data-k="answer"><span class="tr-tick"></span>Your answer written</li>
-        </ul>
-        <div hidden><textarea class="journal-box" id="trail-log" data-label="The Trail of Hints: my choice at each station" readonly></textarea></div>
-      </div>
+      <div class="textbox-prompt">Small signs came before your storm. Golding leaves small signs in Chapter 7 too. Choose the one that worries you most and copy it with its page number. What do you expect it to lead to, and what in the line makes you expect it?</div>
+      <textarea class="journal-box" id="trail-answer" data-label="Read the Signs: the hint in Chapter 7 that worries me most, what I expect it to lead to, and what in the line makes me expect it" placeholder="Type your answer..." oninput="autoSave(this)"></textarea>
+      <div class="textbox-prompt" style="margin-top:18px">Chapter 7 is told in order, except once. Just before the boar appears, Ralph remembers a cottage from long before the island. Why might Golding break the order right there?</div>
+      <textarea class="journal-box" id="trail-loop" data-label="Read the Signs: why Golding breaks the order of the story just before the boar" placeholder="Type your answer..." oninput="autoSave(this)"></textarea>
     </div>
   </div>
 
@@ -1536,7 +1506,7 @@ And the Pride of Life that planned her, stilly couches she.</div>
     <div class="turn-in-body">
       <div class="check-list" id="doneChecks" data-practice="Done-when checklist">
         <div class="check-item" data-ck="l1a" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I read Chapter 7, tapped the button, and answered Professor Lovelore&rsquo;s three questions.</div></div>
-        <div class="check-item" data-ck="l1b" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I finished the Trail of Hints, including the loop, and wrote my answer.</div></div>
+        <div class="check-item" data-ck="l1b" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I lived the day in Read the Signs, saved my screenshot, and wrote both answers.</div></div>
         <div class="check-item" data-ck="l1c" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I answered the four Chapter Thinking questions in full sentences.</div></div>
         <div class="check-item" data-ck="l1d" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I copied one sentence exactly and wrote what one mark in it does.</div></div>
         <div class="check-item" data-ck="pdf" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I downloaded this lesson&rsquo;s PDF and uploaded it to this assignment.</div></div>
@@ -2526,7 +2496,7 @@ lorePlayer(document.getElementById('loreForeshadow'), L1A.loreForeshadow,
   { foreshadowing: /^foreshadowing/i, hint: /^hint/i, feel: /^feel/i, question: /^question/i }, 'll-fs', 36);
 lorePlayer(document.getElementById('loreRead'), L1A.loreRead,
   { q1: /^first/i, q2: /^second/i }, 'll-read', 36);
-lorePlayer(document.getElementById('loreTrail'), L1A.loreTrail,
+if (document.getElementById('loreTrail')) lorePlayer(document.getElementById('loreTrail'), L1A.loreTrail,
   { one: /^one/i, two: /^two/i, doubles: /^doubles/i, top: /^top/i }, 'll-trail', 28);
 
 /* the word cards flip with Enter or Space as well as a tap */
@@ -3074,13 +3044,13 @@ var LORE_NOTES = [
 var LORE_THINK = [
   { re: /\b(why|what)\b.*\bsimon\b.*\b(you|we|get back)\b/i, a: 'That\u2019s yours to decide. Read what Simon says to Ralph on the rocks, and notice which word he uses: you or we.' },
   /* a question about what will happen to Simon is a later-chapter question: no hint, just the deflection */
-  { re: /\b(will|is|does|do|did|gonna|going to)\b.*\bsimon\b.*\b(die|dies|dead|death|killed|survive|live|lives|be ok|be okay|be rescued|get rescued|get back|go home|make it)\b|\bsimon\b.*\b(will|going to|gonna)\b.*\b(die|survive|be ok|be okay|get back|go home|make it)\b/i, a: 'My notes only cover the part of the story you have read, so that one will have to wait. Which hint on your trail made you ask?' },
+  { re: /\b(will|is|does|do|did|gonna|going to)\b.*\bsimon\b.*\b(die|dies|dead|death|killed|survive|live|lives|be ok|be okay|be rescued|get rescued|get back|go home|make it)\b|\bsimon\b.*\b(will|going to|gonna)\b.*\b(die|survive|be ok|be okay|get back|go home|make it)\b/i, a: 'My notes only cover the part of the story you have read, so that one will have to wait. Which hint in Chapter 7 made you ask?' },
   { re: /\b(why|does)\b.*\bjack\b.*\bhate\b/i, a: 'That\u2019s yours to decide. Look at how Jack feels \u201Cas soon as he ceased to lead.\u201D' },
   { re: /\bralph\b.*\b(cruel|evil|bad person|as bad as|like jack|turning into)\b/i, a: 'That\u2019s yours to decide. Read how Ralph says \u201CJust a game,\u201D right after the ring.' },
-  { re: /\bwhat\b.*\b(hint|foreshadow\w*)\b.*\b(mean|lead|point|happen)/i, a: 'That\u2019s yours to decide. Which hint on your trail worries you most, and why?' },
+  { re: /\bwhat\b.*\b(hint|foreshadow\w*)\b.*\b(mean|lead|point|happen)/i, a: 'That\u2019s yours to decide. Which hint in Chapter 7 worries you most, and why?' },
   { re: /\b(should|was it smart|was it stupid)\b.*\b(climb|go up)\b/i, a: 'That\u2019s yours to decide. What does Ralph think on the burnt patch, just before Jack goes on alone?' }
 ];
-var LORE_LATER = 'My notes only cover the part of the story you have read, so that one will have to wait. Which hint on your trail made you ask?';
+var LORE_LATER = 'My notes only cover the part of the story you have read, so that one will have to wait. Which hint in Chapter 7 made you ask?';
 function loreAnswer(q){
   var t = ' ' + q.toLowerCase().replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ') + ' ';
   for (var th = 0; th < LORE_THINK.length; th++) if (LORE_THINK[th].re.test(q)) return LORE_THINK[th].a;

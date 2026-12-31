@@ -1087,7 +1087,7 @@ body { background: var(--l-sand2); color: var(--l-ink); }
 <div class="tab-bar" id="tabBar">
   <button class="tab-btn active" data-tab="warmup" onclick="switchTab('warmup')">🌅 Warm-Up<span class="tab-check">✓</span></button>
   <button class="tab-btn" data-tab="reading" onclick="switchTab('reading')">📖 Read<span class="tab-check">✓</span></button>
-  <button class="tab-btn" data-tab="echo" onclick="switchTab('echo')">🪨 Call and Echo<span class="tab-check">✓</span></button>
+  <button class="tab-btn" data-tab="echo" onclick="switchTab('echo')">🗣️ Be Heard<span class="tab-check">✓</span></button>
   <button class="tab-btn" data-tab="submit" data-gather="1" onclick="switchTab('submit')">📬 Respond<span class="tab-check">✓</span></button>
 </div>
 
@@ -1311,89 +1311,33 @@ The eternal note of sadness in.</div>
   </div>
 
   <div class="tab-next-wrap">
-    <button class="tab-next-btn" onclick="switchTab('echo')">Continue to 🪨 Call and Echo →</button>
+    <button class="tab-next-btn" onclick="switchTab('echo')">Continue to 🗣️ Be Heard →</button>
   </div>
 </div>
 
-<!-- ════════════ TAB 3: CALL AND ECHO ════════════ -->
-<div class="tab-panel" id="tab-echo" data-gather-title="Call and Echo">
-  <div class="activity bl-org">
-    <div class="activity-head"><div class="activity-num" style="background:#F78F1E;">1</div><div><div class="activity-title">🪨 Call and Echo</div></div></div>
-    <div class="activity-body">
-      <div class="lovelore" id="loreEcho">
-        <div class="ll-head">
-          <img class="ll-face" data-img="lovelore" alt="Professor Lovelore, a painted portrait">
-          <div class="poet-info">
-            <div class="poet-name">Professor Lovelore <span>Literature expert</span></div>
-            <div class="poet-controls">
-              <button class="poet-play" type="button">&#9654; Listen to Professor Lovelore</button>
-              <div class="poet-bar"><div class="poet-bar-fill"></div></div>
-              <span class="poet-time">0:23</span>
-            </div>
-            <div class="poet-note">An AI-generated character and voice.</div>
-          </div>
-        </div>
-        <div class="ll-caption" aria-live="polite"></div>
-        <div class="lore-cards as-steps">
-          <div class="lore-card" data-key="one"><div class="socratic-label">Step 1</div><p class="socratic-q">Read the call.</p></div>
-          <div class="lore-card" data-key="two"><div class="socratic-label">Step 2</div><p class="socratic-q">Decide what it rests on.</p></div>
-          <div class="lore-card" data-key="three"><div class="socratic-label">Step 3</div><p class="socratic-q">Read the echo.</p></div>
-        </div>
-        <button class="ll-showall" type="button">&#128220; Show everything</button>
-      </div>
+<!-- ════════════ TAB 3: BE HEARD (3D room) ════════════ -->
+<div class="tab-panel" id="tab-echo" data-gather-title="Be Heard">
+  <!-- Optima Spatial 3D room: g8-ela-q3-w22-be-heard (Be Heard) -->
+  <div class="optima-3d-intro" style="max-width:1200px;margin:28px auto 10px;font-size:17px;line-height:1.5">
+    <p style="margin:0 0 8px">&#128483;&#65039; <strong>3D activity: Be Heard.</strong> A crowd on a sea rock has taken your camp&rsquo;s only knife and flint. Choose what to carry, who comes with you, where to stand, and what to say. Then talk them into giving it back. Turn your sound on. You will hear what to do.</p>
+    <p style="margin:0"><strong>When you finish, take a screenshot: click the &#9776; button at the top of the room, then click Save a screenshot. Turn it in.</strong></p>
+  </div>
+  <div class="optima-3d" style="max-width:1200px;margin:0 auto 28px;border-radius:14px;overflow:hidden;background:#0e1b41;font-family:system-ui,sans-serif">
+    <div style="aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;color:#fff;padding:20px;text-align:center">
+      <div style="font-size:22px;font-weight:700">&#128483;&#65039; Be Heard</div>
+      <button type="button" onclick="var b=this.closest('.optima-3d');b.innerHTML='<iframe src=&quot;https://optimaondemand.github.io/optima-spatial/app/?world=g8-ela-q3-w22-be-heard&amp;lesson=4.06.02#k=pilot-1bffa4e8d433&quot; title=&quot;Be Heard &#8212; 3D room&quot; width=&quot;100%&quot; height=&quot;640&quot; style=&quot;border:0;border-radius:12px;max-width:1200px&quot; allow=&quot;fullscreen; clipboard-write; autoplay&quot; allowfullscreen></iframe>';var i=b.querySelector('iframe');i.style.height='auto';i.style.aspectRatio='16/9';" style="font-size:18px;font-weight:700;padding:12px 26px;border:0;border-radius:999px;background:#f17422;color:#fff;cursor:pointer">&#9654; Start the 3D activity</button>
+      <a href="https://optimaondemand.github.io/optima-spatial/app/?world=g8-ela-q3-w22-be-heard&amp;lesson=4.06.02#k=pilot-1bffa4e8d433" target="_blank" rel="noopener" style="color:#52c8ea;font-size:14px">or open it in a new tab</a>
+    </div>
+  </div>
 
-      <div class="ec" id="ec" data-practice="Call and Echo: eight calls placed, the closing card read, and the answer typed">
-        <div class="ec-stage" id="ecStage"></div>
-        <ul class="ec-legend" aria-label="What each echo shape means">
-          <li><svg viewBox="0 0 60 18" aria-hidden="true" focusable="false"><path d="M2 9 L58 9" /></svg><span>Flat line: silence</span></li>
-          <li><svg viewBox="0 0 60 18" aria-hidden="true" focusable="false"><path id="lgRip" d="" /></svg><span>Small quick ripples: laughter</span></li>
-          <li><svg viewBox="0 0 60 18" aria-hidden="true" focusable="false"><path d="M2 9 L24 9 L29 1 L34 17 L38 9 L58 9" /></svg><span>One sharp spike: a blow or a sharp answer</span></li>
-          <li><svg viewBox="0 0 60 18" aria-hidden="true" focusable="false"><path d="M2 9 L9 2 L15 16 L22 3 L29 17 L36 2 L43 15 L50 4 L58 9" /></svg><span>Tall jagged wave: clamor</span></li>
-        </ul>
-        <div class="ec-nav" id="ecNav" role="group" aria-label="The eight calls"></div>
-        <div class="ec-card" id="ecCard"></div>
-        <div class="ec-step" id="ecStep">
-          <div class="ec-step-h">What does this call rest on?</div>
-          <div class="ec-opts" id="ecOpts" role="group" aria-label="What this call rests on"></div>
-          <div class="ec-fb" id="ecFb" role="status" aria-live="polite"></div>
-        </div>
-        <div class="ec-echo" id="ecEcho" hidden></div>
-        <div class="ec-nextrow"><button type="button" class="ec-next" id="ecNext" hidden>Next call &rarr;</button></div>
-        <div class="ec-stack" id="ecStack" hidden>
-          <div class="ec-stack-h">The calls so far</div>
-          <ol class="ec-rows" id="ecRows"></ol>
-        </div>
-        <div class="ec-close" id="ecClose" hidden>
-          <div class="ec-close-h">The last call</div>
-          <p>Ralph shouts one last question: &ldquo;Which is better, law and rescue, or hunting and breaking things up?&rdquo; (Ch. 11)</p>
-          <p>&ldquo;The storm of sound beat at them, an incantation of hatred.&rdquo; (Ch. 11)</p>
-          <p>Then Roger levers the great rock down from the top of the cliff. It strikes Piggy, and Piggy is killed. In the same moment &ldquo;the conch exploded into a thousand white fragments and ceased to exist.&rdquo; (Ch. 11)</p>
-          <p>&ldquo;This time the silence was complete.&rdquo; (Ch. 11)</p>
-          <button type="button" class="ec-readbtn" id="ecReadBtn">I&rsquo;ve read it</button>
-        </div>
-        <div id="ecAfter" hidden>
-          <div class="reflect" id="r-closest" data-practice="Check-in: which call came closest to being heard">
-            <div class="reflect-q">Which call came closest to being heard?</div>
-            <div class="reflect-opts">
-              <button class="reflect-btn" onclick="reflectPick(this)" data-response="Why that one? Say it below.">Ralph&rsquo;s first call with the conch</button>
-              <button class="reflect-btn" onclick="reflectPick(this)" data-response="Why that one? Say it below.">Ralph&rsquo;s case for the signal fire</button>
-              <button class="reflect-btn" onclick="reflectPick(this)" data-response="Why that one? Say it below.">Piggy&rsquo;s &ldquo;I got the conch!&rdquo;</button>
-            </div>
-            <div class="reflect-fb"></div>
-          </div>
-          <div class="textbox-prompt">Piggy&rsquo;s reasons were good ones. Why weren&rsquo;t they enough at Castle Rock? Use one echo in your answer.</div>
-          <textarea class="journal-box" id="echo-answer" data-label="Call and Echo: why Piggy's good reasons were not enough at Castle Rock, using one echo" placeholder="" oninput="autoSave(this)"></textarea>
-        </div>
-        <ul class="ec-checks" id="ecChecks" aria-live="polite">
-          <li data-c="eight">All eight calls are placed.</li>
-          <li data-c="read">You read the last call.</li>
-          <li data-c="typed">You wrote your answer.</li>
-        </ul>
-        <details class="tap-log-wrap"><summary>📜 Your eight calls in words (saved in this lesson&rsquo;s PDF)</summary>
-          <textarea class="journal-box" id="echo-log" data-label="Call and Echo: my eight calls" readonly></textarea>
-        </details>
-      </div>
-      <div class="img-credit">The wave and the rock face are drawn for this lesson from Chapter 11. Every quotation is Golding&rsquo;s own wording.</div>
+  <div class="activity bl-org">
+    <div class="activity-head"><div class="activity-num" style="background:#F78F1E;">1</div><div><div class="activity-title">&#128483;&#65039; Back to Castle Rock</div></div></div>
+    <div class="activity-body">
+      <div class="textbox-prompt">Find two different things that Ralph or Piggy says to the tribe in Chapter 11. Copy each one with its page number. For each, name what it rests on (a reason, a rule, a feeling, a threat, or an insult) and how the tribe answers.</div>
+      <textarea class="journal-box" id="echo-calls" data-label="Be Heard: two things Ralph or Piggy says at Castle Rock, what each rests on, and how the tribe answers" placeholder="Type your answer..." oninput="autoSave(this)"></textarea>
+      <div class="textbox-prompt" style="margin-top:18px">Piggy&rsquo;s reasons were good ones. Why weren&rsquo;t they enough at Castle Rock? Use one of the tribe&rsquo;s answers from the chapter, and one thing that happened when you tried to be heard.</div>
+      <details class="starter"><summary>Show a starter</summary><p>A good reason only works when&hellip;</p></details>
+      <textarea class="journal-box" id="echo-answer" data-label="Be Heard: why Piggy's good reasons were not enough at Castle Rock" placeholder="Type your answer..." oninput="autoSave(this)"></textarea>
     </div>
   </div>
 
@@ -1506,7 +1450,7 @@ The eternal note of sadness in.</div>
       <div class="check-list" id="doneChecks" data-practice="Done-when checklist">
         <div class="check-item" data-ck="l2a" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I read Chapter 11 and tapped the button at the gate.</div></div>
         <div class="check-item" data-ck="l2b" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I answered the three questions from Professor Lovelore.</div></div>
-        <div class="check-item" data-ck="l2e" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I placed all eight calls in Call and Echo and wrote my answer.</div></div>
+        <div class="check-item" data-ck="l2e" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I won back the knife and flint in Be Heard, saved my screenshot, and wrote both answers.</div></div>
         <div class="check-item" data-ck="l2d" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I answered the three Chapter Thinking questions in full sentences.</div></div>
         <div class="check-item" data-ck="l2c" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I filled in the three planning boxes for my argument.</div></div>
         <div class="check-item" data-ck="pdf" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I downloaded this lesson&rsquo;s PDF and uploaded it to this assignment.</div></div>
@@ -2468,7 +2412,7 @@ lorePlayer(document.getElementById('loreOpen'), L2A.loreOpen,
   { castle: /^castle/i, plan: /^plan/i, reasons: /^reasons/i, question: /^question/i }, 'll-open', 26);
 lorePlayer(document.getElementById('loreRead'), L2A.loreRead,
   { q1: /^first/i, q2: /^second/i }, 'll-read', 35);
-lorePlayer(document.getElementById('loreEcho'), L2A.loreEcho,
+if (document.getElementById('loreEcho')) lorePlayer(document.getElementById('loreEcho'), L2A.loreEcho,
   { one: /^one/i, two: /^two/i, three: /^three/i }, 'll-echo', 23);
 lorePlayer(document.getElementById('lorePlan'), L2A.lorePlan,
   { question: /^question/i, ten: /^ten/i, because: /^because/i, claim: /^claim/i }, 'll-plan', 25);

@@ -1598,6 +1598,28 @@ body { background: var(--l-sand2); color: var(--l-ink); }
     </div>
   </div>
 
+  <!-- Optima Spatial 3D room: g8-ela-q3-w23-the-inquiry (The Inquiry) -->
+  <div class="optima-3d-intro" style="max-width:1200px;margin:28px auto 10px;font-size:17px;line-height:1.5">
+    <p style="margin:0 0 8px">&#129506; <strong>3D activity: The Inquiry.</strong> Five navy officers must decide what happened on a burned island. Take a side, choose your evidence, lay it down in the best order, and answer the strongest objection. Win at least three of the five. Turn your sound on. You will hear what to do.</p>
+    <p style="margin:0"><strong>When you finish, take a screenshot: click the &#9776; button at the top of the room, then click Save a screenshot. Turn it in.</strong></p>
+  </div>
+  <div class="optima-3d" style="max-width:1200px;margin:0 auto 28px;border-radius:14px;overflow:hidden;background:#0e1b41;font-family:system-ui,sans-serif">
+    <div style="aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;color:#fff;padding:20px;text-align:center">
+      <div style="font-size:22px;font-weight:700">&#129506; The Inquiry</div>
+      <button type="button" onclick="var b=this.closest('.optima-3d');b.innerHTML='<iframe src=&quot;https://optimaondemand.github.io/optima-spatial/app/?world=g8-ela-q3-w23-the-inquiry&amp;lesson=4.07.03#k=pilot-1bffa4e8d433&quot; title=&quot;The Inquiry &#8212; 3D room&quot; width=&quot;100%&quot; height=&quot;640&quot; style=&quot;border:0;border-radius:12px;max-width:1200px&quot; allow=&quot;fullscreen; clipboard-write; autoplay&quot; allowfullscreen></iframe>';var i=b.querySelector('iframe');i.style.height='auto';i.style.aspectRatio='16/9';" style="font-size:18px;font-weight:700;padding:12px 26px;border:0;border-radius:999px;background:#f17422;color:#fff;cursor:pointer">&#9654; Start the 3D activity</button>
+      <a href="https://optimaondemand.github.io/optima-spatial/app/?world=g8-ela-q3-w23-the-inquiry&amp;lesson=4.07.03#k=pilot-1bffa4e8d433" target="_blank" rel="noopener" style="color:#52c8ea;font-size:14px">or open it in a new tab</a>
+    </div>
+  </div>
+
+  <div class="activity bl-org writers-room" id="inqAct">
+    <div class="activity-head"><div class="activity-num" style="background:#C8706A;">D</div><div><div class="activity-title">&#129506; Back to Your Outline</div></div></div>
+    <div class="activity-body">
+      <div class="textbox-prompt">You just argued a case in front of five people. Which objection to your own thesis worries you most now, and which moment from the novel will answer it? What will you move or change in your outline?</div>
+      <details class="starter"><summary>Show a starter</summary><p>A reader could still say&hellip; I will answer with&hellip; In my outline, I will move&hellip;</p></details>
+      <textarea class="journal-box" id="inq-change" data-label="The Inquiry: the objection that worries me most, my answer, and what I will change in my outline" placeholder="Type your answer..." oninput="autoSave(this)"></textarea>
+    </div>
+  </div>
+
   <div class="week-status" id="weekStatus" data-scope="lesson">
     <div class="ws-rows"></div>
     <div class="ws-notfound">Not found on this device.</div>
@@ -1622,7 +1644,7 @@ body { background: var(--l-sand2); color: var(--l-ink); }
       <p class="pj-next">Everything you typed is saved on this device, and it waits beside each part when you write your essay.</p>
       <div class="check-list" id="doneChecks" data-practice="Done-when checklist">
         <div class="check-item" data-ck="p1d1" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I logged moments from the island and saw which way they lean.</div></div>
-        <div class="check-item" data-ck="p1d2" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I wrote my thesis, chose my two objections, and outlined my essay.</div></div>
+        <div class="check-item" data-ck="p1d2" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I wrote my thesis, chose my two objections, and outlined my essay. I argued my case in The Inquiry, saved my screenshot of the verdict, and wrote what I will change.</div></div>
         <div class="check-item" data-ck="pdf" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I downloaded this lesson&rsquo;s PDF and uploaded it to this assignment.</div></div>
       </div>
     </div>
